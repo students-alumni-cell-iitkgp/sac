@@ -1,6 +1,10 @@
 <?php
 
-    
+    session_start();
+    if (!isset($_SESSION['login_user'])) {
+        header('Location: login_reg.php');
+        exit;
+    }
     include ("credentials.php");
 
     // Create connection
@@ -26,8 +30,9 @@
         $cardgiven=$_POST['card-given'];
 
         print_r($_POST);
-        $sql = "UPDATE `user` SET amount='$amount', payment_status='$payment',room='$room', acco_status='$acco', guest_house='$guesthouse', reg_status='$reg', comment='$comment', accompany='$accompany', `card_made`='$cardmade',`card_given`='$cardgiven' WHERE id=$ids";
-        if ($conn->query($sql)) {
+        $stmt = $conn->prepare("UPDATE `user` SET amount=?, payment_status=?, room=?, acco_status=?, guest_house=?, reg_status=?, comment=?, accompany=?, `card_made`=?, `card_given`=? WHERE id=?");
+        $stmt->bind_param("sssssssssss", $amount, $payment, $room, $acco, $guesthouse, $reg, $comment, $accompany, $cardmade, $cardgiven, $ids);
+        if ($stmt->execute()) {
             echo "Record updated successfully";
         } else {
             echo "Error updating record: " . $conn->error;
