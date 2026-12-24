@@ -238,3 +238,19 @@ body {
     text-align: center;
     color: grey;
 }
+
+/* ==========================================================================
+   Theme Visibility Fix — My Imprint (myimprint.php)
+   Sharpens Light Mode heading & description contrast without altering layout
+   or Dark Mode appearance.
+   ========================================================================== */
+:root:not([data-theme="dark"]) .section-1 .panel h1,
+:root:not([data-theme="dark"]) .section-2 .panel h1 {
+    color: #111418 !important;
+}
+
+:root:not([data-theme="dark"]) .section-1 .panel p,
+:root:not([data-theme="dark"]) .section-2 .panel p {
+    color: #2d3748 !important;
+    opacity: 1;
+}

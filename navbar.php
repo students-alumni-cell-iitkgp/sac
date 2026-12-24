@@ -1,3 +1,13 @@
+<?php
+/*
+OLD SAC NAVBAR IMPLEMENTATION – PRESERVED
+==========================================================================
+The original navbar.php markup is preserved verbatim inside this PHP block
+comment so nothing executes and no bytes are sent to the browser.
+To restore the old navbar, remove the new implementation below and
+uncomment this block (removing the space in any '* /' closer).
+==========================================================================
+
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 
@@ -128,3 +138,268 @@
 </body>
 
 </html>
+*/
+?>
+<?php
+if (!function_exists('sac_nav_esc')) {
+    function sac_nav_esc($value) {
+        return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
+    }
+}
+
+if (!function_exists('sac_nav_icon')) {
+    function sac_nav_icon($name, $size = 18) {
+        $s = (int) $size;
+        $paths = [
+            'menu' => '<line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/>',
+            'x' => '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+            'sun' => '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>',
+            'moon' => '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
+            'chevron-down' => '<path d="m6 9 6 6 6-6"/>',
+        ];
+        $inner = isset($paths[$name]) ? $paths[$name] : '';
+        return '<svg class="sac-icon" width="' . $s . '" height="' . $s . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $inner . '</svg>';
+    }
+}
+
+$sac_current_page = strtolower(basename(isset($_SERVER['PHP_SELF']) ? $_SERVER['PHP_SELF'] : 'index.php'));
+if ($sac_current_page === '') {
+    $sac_current_page = 'index.php';
+}
+$sac_is_home = ($sac_current_page === 'index.php');
+
+$sac_nav_items = [
+    [
+        'label' => 'Home',
+        'href' => 'index.php',
+        'match' => ['index.php', 'home.php'],
+        'children' => [],
+    ],
+    [
+        'label' => 'Events',
+        'href' => 'aam22.php',
+        'match' => [
+            'alumni_talks.php', 'alvida.php', 'aam.php', 'aam18.php', 'aam19.php',
+            'aam20.php', 'aam21.php', 'aam22.php', 'homecoming.php', 'homecoming2022.php',
+            'leadershipsummit.php', 'phonathon.php', 'sam.php', 'reunion.php',
+        ],
+        'children' => [
+            ['label' => 'Alumni Talks', 'href' => 'alumni_talks.php'],
+            ['label' => 'Alvida', 'href' => 'alvida.php'],
+            ['label' => 'Annual Alumni Meet', 'href' => 'aam22.php'],
+            ['label' => 'Homecoming', 'href' => 'homecoming2022.php'],
+            ['label' => 'Leadership Summit', 'href' => 'leadershipsummit.php'],
+            ['label' => 'Phonathon', 'href' => 'phonathon.php'],
+            ['label' => 'Student Alumni Meet', 'href' => 'sam.php'],
+        ],
+    ],
+    [
+        'label' => 'Initiatives',
+        'href' => 'mentorship.php',
+        'match' => ['acap.php', 'acap_registration.php', 'affinity.php', 'myimprint.php', 'mentorship.php', 'mentorship19.php', 'sparc.php', 'samp.php'],
+        'children' => [
+            ['label' => 'ACAP', 'href' => 'acap.php'],
+            ['label' => 'Affinity Programme', 'href' => 'affinity.php'],
+            ['label' => 'Alumni Blog', 'href' => 'https://studentsalumnicell-iitkgp.medium.com/', 'external' => true],
+            ['label' => 'My Imprint', 'href' => 'myimprint.php'],
+            ['label' => 'SAMP', 'href' => 'mentorship.php'],
+            ['label' => 'SPARC', 'href' => 'sparc.php'],
+        ],
+    ],
+    [
+        'label' => 'Publications',
+        'href' => 'yearbook.php',
+        'match' => ['yearbook.php', 'yoy.php'],
+        'children' => [
+            ['label' => 'Tempo Shout', 'href' => 'TempoShout_2026.pdf', 'external' => true],
+            ['label' => 'Yearbook', 'href' => 'yearbook.php'],
+            ['label' => 'YOY', 'href' => 'YOY.php'],
+        ],
+    ],
+    [
+        'label' => 'The Team',
+        'href' => 'team.php',
+        'match' => ['team.php'],
+        'children' => [],
+    ],
+    [
+        'label' => 'Sponsors',
+        'href' => 'sponsors2026.php',
+        'compact' => true,
+        'match' => [
+            'sponsors2026.php', 'sponsors2025.php', 'sponsors2023.php', 'sponsors2021.php',
+            'sponsors.php', 'sponsors2019.php', 'sponsors2018.php', 'sponsors2017.php',
+            'sponsors2016.php', 'sponsors2015.php', 'sponsors2014.php', 'sponsors2013.php',
+            'sponsors2012.php',
+        ],
+        'children' => [
+            ['label' => '2026', 'href' => 'sponsors2026.php'],
+            ['label' => '2025', 'href' => 'sponsors2025.php'],
+            ['label' => '2023', 'href' => 'sponsors2023.php'],
+            ['label' => '2021', 'href' => 'sponsors2021.php'],
+            ['label' => '2020', 'href' => 'sponsors.php'],
+            ['label' => '2019', 'href' => 'sponsors2019.php'],
+            ['label' => '2018', 'href' => 'sponsors2018.php'],
+            ['label' => '2017', 'href' => 'sponsors2017.php'],
+            ['label' => '2016', 'href' => 'sponsors2016.php'],
+            ['label' => '2015', 'href' => 'sponsors2015.php'],
+            ['label' => '2014', 'href' => 'sponsors2014.php'],
+            ['label' => '2013', 'href' => 'sponsors2013.php'],
+            ['label' => '2012', 'href' => 'sponsors2012.php'],
+        ],
+    ],
+];
+?>
+<!-- UNIFIED SAC NAVBAR -->
+<?php if (!$sac_is_home): ?>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+<?php endif; ?>
+<link rel="stylesheet" href="css/sac-navbar.css?v=8">
+<?php if (!$sac_is_home): ?>
+<link rel="stylesheet" href="css/sac-page-theme.css?v=6">
+<script>
+    (function () {
+        try {
+            var saved = window.localStorage.getItem("sac-theme");
+            var theme = (saved === "light" || saved === "dark") ? saved : "light";
+            document.documentElement.setAttribute("data-theme", theme);
+            document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+    })();
+</script>
+<?php endif; ?>
+
+<div class="sac-header" role="banner">
+    <div class="sac-header-inner">
+        <a class="sac-brand" href="index.php" aria-label="Students' Alumni Cell, IIT Kharagpur — Home">
+            <img class="sac-brand-logo" src="img/kgp_logo.webp" alt="IIT Kharagpur Emblem" width="44" height="48">
+            <span class="sac-brand-text">
+                <span class="sac-brand-title">Students' Alumni Cell</span>
+                <span class="sac-brand-subtitle">IIT Kharagpur</span>
+            </span>
+        </a>
+
+        <div class="sac-nav-end">
+            <div class="sac-desktop-nav" role="navigation" aria-label="Primary navigation">
+                <?php foreach ($sac_nav_items as $idx => $item): ?>
+                    <?php
+                        $is_section_active = in_array($sac_current_page, $item['match'], true);
+                    ?>
+                    <?php if (empty($item['children'])): ?>
+                        <div class="sac-nav-item">
+                            <a
+                                class="sac-nav-link"
+                                href="<?php echo sac_nav_esc($item['href']); ?>"
+                                <?php echo $is_section_active ? 'aria-current="page"' : ''; ?>
+                            ><?php echo sac_nav_esc($item['label']); ?></a>
+                        </div>
+                    <?php else: ?>
+                        <div class="sac-nav-item" data-dropdown>
+                            <button
+                                class="sac-nav-trigger<?php echo $is_section_active ? ' is-active' : ''; ?>"
+                                type="button"
+                                aria-expanded="false"
+                                aria-haspopup="true"
+                                aria-controls="sac-dropdown-<?php echo (int) $idx; ?>"
+                            >
+                                <?php echo sac_nav_esc($item['label']); ?>
+                                <span class="sac-nav-caret" aria-hidden="true"><?php echo sac_nav_icon('chevron-down', 14); ?></span>
+                            </button>
+                            <ul
+                                class="sac-dropdown<?php echo !empty($item['compact']) ? ' sac-dropdown--compact' : ''; ?>"
+                                id="sac-dropdown-<?php echo (int) $idx; ?>"
+                            >
+                                <?php foreach ($item['children'] as $child): ?>
+                                    <?php
+                                        $child_page = strtolower(basename($child['href']));
+                                        $is_child_active = empty($child['external']) && ($sac_current_page === $child_page);
+                                    ?>
+                                    <li>
+                                        <a
+                                            class="sac-dropdown-link"
+                                            href="<?php echo sac_nav_esc($child['href']); ?>"
+                                            <?php echo $is_child_active ? 'aria-current="page"' : ''; ?>
+                                            <?php echo !empty($child['external']) ? 'target="_blank" rel="noopener noreferrer"' : ''; ?>
+                                        ><?php echo sac_nav_esc($child['label']); ?></a>
+                                    </li>
+                                <?php endforeach; ?>
+                            </ul>
+                        </div>
+                    <?php endif; ?>
+                <?php endforeach; ?>
+            </div>
+
+            <div class="sac-header-actions">
+                <button
+                    class="sac-theme-toggle"
+                    id="sacThemeToggle"
+                    type="button"
+                    aria-label="Switch to dark theme"
+                    aria-pressed="false"
+                    title="Switch to dark theme"
+                >
+                    <?php echo sac_nav_icon('sun', 14); ?>
+                    <?php echo sac_nav_icon('moon', 14); ?>
+                    <span class="sac-theme-thumb" aria-hidden="true">
+                        <span class="sac-icon-sun"><?php echo sac_nav_icon('sun', 13); ?></span>
+                        <span class="sac-icon-moon"><?php echo sac_nav_icon('moon', 13); ?></span>
+                    </span>
+                </button>
+
+                <button
+                    class="sac-mobile-menu-btn"
+                    id="sacMobileMenuBtn"
+                    type="button"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="sacMobileNav"
+                >
+                    <span class="sac-icon-menu"><?php echo sac_nav_icon('menu', 22); ?></span>
+                    <span class="sac-icon-close"><?php echo sac_nav_icon('x', 22); ?></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="sac-mobile-nav" id="sacMobileNav" role="navigation" aria-label="Mobile navigation" aria-hidden="true" hidden>
+        <?php foreach ($sac_nav_items as $idx => $item): ?>
+            <?php $is_section_active = in_array($sac_current_page, $item['match'], true); ?>
+            <?php if (empty($item['children'])): ?>
+                <a
+                    class="sac-mobile-link"
+                    href="<?php echo sac_nav_esc($item['href']); ?>"
+                    <?php echo $is_section_active ? 'aria-current="page"' : ''; ?>
+                ><?php echo sac_nav_esc($item['label']); ?></a>
+            <?php else: ?>
+                <button
+                    class="sac-mobile-trigger<?php echo $is_section_active ? ' is-active' : ''; ?>"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="sac-mobile-sub-<?php echo (int) $idx; ?>"
+                >
+                    <span><?php echo sac_nav_esc($item['label']); ?></span>
+                    <span class="sac-nav-caret" aria-hidden="true"><?php echo sac_nav_icon('chevron-down', 16); ?></span>
+                </button>
+                <ul class="sac-mobile-submenu" id="sac-mobile-sub-<?php echo (int) $idx; ?>">
+                    <?php foreach ($item['children'] as $child): ?>
+                        <?php
+                            $child_page = strtolower(basename($child['href']));
+                            $is_child_active = empty($child['external']) && ($sac_current_page === $child_page);
+                        ?>
+                        <li>
+                            <a
+                                class="sac-mobile-sublink"
+                                href="<?php echo sac_nav_esc($child['href']); ?>"
+                                <?php echo $is_child_active ? 'aria-current="page"' : ''; ?>
+                                <?php echo !empty($child['external']) ? 'target="_blank" rel="noopener noreferrer"' : ''; ?>
+                            ><?php echo sac_nav_esc($child['label']); ?></a>
+                        </li>
+                    <?php endforeach; ?>
+                </ul>
+            <?php endif; ?>
+        <?php endforeach; ?>
+    </div>
+</div>
+<script src="js/sac-navbar.js?v=3" defer></script>

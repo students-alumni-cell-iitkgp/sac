@@ -356,3 +356,21 @@ main{
     height: 300px;
     object-fit: cover;
 }
+
+/* ==========================================================================
+   Theme Visibility Fix — SPARC (sparc.php)
+   Sharpens Light Mode heading & description contrast without altering layout
+   or Dark Mode appearance.
+   ========================================================================== */
+:root:not([data-theme="dark"]) .section-1 .row .col-md-12 .panel h1,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel h1,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel h4,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel h5 {
+    color: #111418 !important;
+}
+
+:root:not([data-theme="dark"]) .section-1 .row .col-md-12 .panel p,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel p {
+    color: #2d3748 !important;
+    opacity: 1;
+}

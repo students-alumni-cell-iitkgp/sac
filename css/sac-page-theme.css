@@ -1,0 +1,157 @@
+/* ==========================================================================
+   SAC IIT Kharagpur — Subpage Background & Dark/Light Text Contrast Sync
+   (css/sac-page-theme.css)
+   Loaded ONLY on inner pages via navbar.php (never on index.php).
+   Strictly CSS-only harmonisation without modifying any other PHP files.
+   ========================================================================== */
+
+html {
+  background-color: var(--sac-page-bg);
+}
+
+body {
+  background-color: var(--sac-page-bg) !important;
+  background-image: none !important;
+  color: var(--sac-text) !important;
+  padding-top: var(--sac-header-height) !important;
+}
+
+/* Always ensure fixed navbar cannot be overridden or clipped by legacy CSS */
+.sac-header {
+  overflow: visible !important;
+  z-index: 2000 !important;
+  background: var(--sac-header-bg) !important;
+  background-image: none !important;
+}
+
+/* Sections & layout containers match homepage background */
+main,
+section,
+.accordion,
+.accordion-item,
+.accordion-body,
+.section-1,
+.section-2,
+.section-3,
+.section-4,
+.container-fluid:not(.sac-header *),
+.bg-light:not(.sac-header *),
+.bg-white:not(.sac-header *) {
+  background-color: var(--sac-page-bg) !important;
+}
+
+/* Dark-mode text readability across all inner pages */
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] main,
+:root[data-theme="dark"] section,
+:root[data-theme="dark"] .accordion-body,
+:root[data-theme="dark"] .card-body,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] p:not(.sac-header *),
+:root[data-theme="dark"] span:not(.sac-header *):not(.badge):not(.btn *),
+:root[data-theme="dark"] li:not(.sac-header *),
+:root[data-theme="dark"] label:not(.sac-header *),
+:root[data-theme="dark"] td,
+:root[data-theme="dark"] th,
+:root[data-theme="dark"] small:not(.sac-header *),
+:root[data-theme="dark"] strong:not(.sac-header *),
+:root[data-theme="dark"] b:not(.sac-header *),
+:root[data-theme="dark"] em:not(.sac-header *),
+:root[data-theme="dark"] div:not(.sac-header *):not(.btn),
+:root[data-theme="dark"] .text-dark:not(.sac-header *),
+:root[data-theme="dark"] .text-black:not(.sac-header *),
+:root[data-theme="dark"] .text-body:not(.sac-header *),
+:root[data-theme="dark"] .text-secondary:not(.sac-header *),
+:root[data-theme="dark"] .text-muted:not(.sac-header *) {
+  color: #dce4ee !important;
+}
+
+:root[data-theme="dark"] h1:not(.sac-header *),
+:root[data-theme="dark"] h2:not(.sac-header *),
+:root[data-theme="dark"] h3:not(.sac-header *),
+:root[data-theme="dark"] h4:not(.sac-header *),
+:root[data-theme="dark"] h5:not(.sac-header *),
+:root[data-theme="dark"] h6:not(.sac-header *) {
+  color: #f8fafc !important;
+}
+
+:root[data-theme="dark"] a:not(.sac-header *):not(.btn):not(.social-icons a):not(.sac-solid-link) {
+  color: #d4e2f0 !important;
+}
+
+:root[data-theme="dark"] a:not(.sac-header *):not(.btn):not(.sac-solid-link):hover {
+  color: #ffffff !important;
+}
+
+:root[data-theme="dark"] hr {
+  border-color: var(--sac-border) !important;
+  opacity: 0.7;
+}
+
+/* Accordion headers, cards, panels, modals, and tables */
+.accordion-item {
+  border-color: var(--sac-border) !important;
+}
+
+.accordion-button,
+.accordion-button:not(.collapsed) {
+  background-color: var(--sac-surface) !important;
+  color: var(--sac-text) !important;
+  border-color: var(--sac-border) !important;
+  box-shadow: none !important;
+}
+
+:root[data-theme="dark"] .accordion-button::after {
+  filter: invert(1) brightness(1.6);
+}
+
+.card,
+.panel,
+.thumbnail,
+.jumbotron,
+.modal-content,
+.list-group-item {
+  background-color: var(--sac-surface) !important;
+  color: var(--sac-text) !important;
+  border-color: var(--sac-border) !important;
+}
+
+/* Crisp natural light-theme colours matching homepage */
+:root:not([data-theme="dark"]) body,
+:root:not([data-theme="dark"]) main,
+:root:not([data-theme="dark"]) section,
+:root:not([data-theme="dark"]) .accordion,
+:root:not([data-theme="dark"]) .accordion-item,
+:root:not([data-theme="dark"]) .accordion-body,
+:root:not([data-theme="dark"]) .section-1,
+:root:not([data-theme="dark"]) .section-2,
+:root:not([data-theme="dark"]) .section-3,
+:root:not([data-theme="dark"]) .section-4 {
+  background-color: #ffffff !important;
+  color: #111418 !important;
+}
+
+:root:not([data-theme="dark"]) .card,
+:root:not([data-theme="dark"]) .panel,
+:root:not([data-theme="dark"]) .accordion-button,
+:root:not([data-theme="dark"]) .accordion-button:not(.collapsed) {
+  background-color: #ffffff !important;
+  color: #111418 !important;
+  border-color: #d0d5dd !important;
+}
+
+/* Footer matches calm institutional homepage palette */
+#footer,
+.copyright {
+  background-color: var(--sac-section-bg) !important;
+  border-top: 1px solid var(--sac-border) !important;
+  color: var(--sac-text-muted) !important;
+}
+
+#footer h5 {
+  color: var(--sac-text) !important;
+}
+
+#footer a:not(.social-icons a) {
+  color: var(--sac-accent) !important;
+}

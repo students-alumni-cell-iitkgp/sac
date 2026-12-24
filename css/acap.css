@@ -393,3 +393,49 @@ input[type=number] {
         height: initial;
     }
 }
+
+/* ==========================================================================
+   Theme Visibility Fix — ACAP (acap.php)
+   Improves Light Mode text contrast & fixes Dark Mode invisible counters
+   without changing animations, layout, or Dark Mode card aesthetic.
+   ========================================================================== */
+:root:not([data-theme="dark"]) .section-1 .row .col-md-12 .panel h1 {
+    color: #111418 !important;
+}
+
+:root:not([data-theme="dark"]) .section-1 .row .col-md-12 .panel p,
+:root:not([data-theme="dark"]) #y {
+    color: #2d3748 !important;
+    opacity: 1;
+}
+
+:root:not([data-theme="dark"]) section.section-2 .numbers .rect {
+    background-color: #ffffff !important;
+    border: 1px solid #d0d5dd;
+}
+
+:root:not([data-theme="dark"]) section.section-2 .numbers .rect h1 {
+    color: #00416d !important;
+    opacity: 1;
+}
+
+:root:not([data-theme="dark"]) section.section-2 .numbers .rect > p {
+    color: #2d3748 !important;
+    opacity: 1;
+}
+
+:root[data-theme="dark"] section.section-2 .numbers .rect {
+    background-color: var(--sac-surface, #18202a) !important;
+    border: 1px solid var(--sac-border, #334155);
+    box-shadow: 0 10px 34px rgba(0, 65, 109, 0.45);
+}
+
+:root[data-theme="dark"] section.section-2 .numbers .rect h1 {
+    color: #f8fafc !important;
+    opacity: 1;
+}
+
+:root[data-theme="dark"] section.section-2 .numbers .rect > p {
+    color: #cfd8e3 !important;
+    opacity: 1;
+}
