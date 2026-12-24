@@ -267,3 +267,18 @@ section {
   text-align: center;
   color: grey;
 }
+
+/* ==========================================================================
+   Theme Visibility Fix — Alvida (alvida.php)
+   Sharpens Light Mode heading & description contrast.
+   ========================================================================== */
+:root:not([data-theme="dark"]) .section-1 .row .col-md-12 .panel h1,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel h1 {
+  color: #111418 !important;
+}
+
+:root:not([data-theme="dark"]) .section-1 .row .col-md-12 .panel p,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel p {
+  color: #2d3748 !important;
+  opacity: 1;
+}

@@ -319,4 +319,31 @@ main{
       display: none;
     }
   }
+
+/* ==========================================================================
+   Theme Visibility Fix — Phonathon (phonathon.php)
+   Sharpens Light Mode & Dark Mode heading, batch label & description contrast.
+   ========================================================================== */
+:root:not([data-theme="dark"]) .section-1 .row .col-md-6 .panel h1,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel h1,
+:root:not([data-theme="dark"]) .panel h1,
+:root:not([data-theme="dark"]) .panel h2 {
+  color: #111418 !important;
+}
+
+:root:not([data-theme="dark"]) .section-1 .row .col-md-6 .panel p,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel p,
+:root:not([data-theme="dark"]) .panel p,
+:root:not([data-theme="dark"]) .panel .card-text {
+  color: #2d3748 !important;
+  opacity: 1;
+}
+
+:root:not([data-theme="dark"]) .panel h3 {
+  color: #475569 !important;
+}
+
+:root[data-theme="dark"] .panel h3 {
+  color: #cbd5e1 !important;
+}
   

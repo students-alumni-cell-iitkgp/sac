@@ -473,3 +473,26 @@ main{
 .speaker-link i:hover {
   color: #004471;
 }
+
+/* ==========================================================================
+   Theme Visibility Fix — Leadership Summit (leadershipsummit.php)
+   Sharpens Light Mode heading, description & speaker role contrast.
+   ========================================================================== */
+:root:not([data-theme="dark"]) .section-1 .row .col-md-12 .panel h1,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel h1 {
+  color: #111418 !important;
+}
+
+:root:not([data-theme="dark"]) .section-1 .row .col-md-12 .panel p,
+:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel p {
+  color: #2d3748 !important;
+  opacity: 1;
+}
+
+:root:not([data-theme="dark"]) .speaker-role {
+  color: #475569 !important;
+}
+
+:root[data-theme="dark"] .speaker-role {
+  color: #cbd5e1 !important;
+}
