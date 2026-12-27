@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
     <!-- CSS only -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/acap.css">
+    <link rel="stylesheet" href="css/acap.css?v=2">
     <!--<link rel="stylesheet" href="css/SAMP_mobile_style.css">
     <link rel="stylesheet" href="css/mentor.css">-->
     <!-- JS, Popper.js, and jQuery -->
@@ -45,7 +45,7 @@
 
         .img {
             background-image: url(img/dak.webp);
-            background-size: 100% 100%;
+            background-size: cover;
             height: 600px;
         }
 
@@ -61,8 +61,9 @@
         @media only screen and (max-width: 768px) {
             .panel img {
                 padding-top: 30px;
-                height: 250px !important;
-                width: 300px !important;
+                width: 100% !important;
+                max-width: 500px;
+                height: auto !important;
             }
         }
     </style>
@@ -165,7 +166,7 @@
                                     </div>
                                     <!-- Button trigger modal -->
                                     <div class="col-md-6 text-center">
-                                        <img src="img/acap/5.webp" style="height: 315px; width:500px">
+                                        <img src="img/acap/5.webp" style="width:100%; max-width:500px; height:auto">
                                     </div>
                                 </div>
                             </p>

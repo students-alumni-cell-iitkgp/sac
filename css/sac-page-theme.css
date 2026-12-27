@@ -105,6 +105,23 @@ section,
   filter: invert(1) brightness(1.6);
 }
 
+:root[data-theme="dark"] .prev1,
+:root[data-theme="dark"] .next1 {
+  filter: invert(1);
+}
+
+:root[data-theme="dark"] .fa-chevron-circle-left,
+:root[data-theme="dark"] .fa-chevron-circle-right,
+:root[data-theme="dark"] .carousel-control-previ,
+:root[data-theme="dark"] .carousel-control-nexti {
+  color: #f8fafc;
+}
+
+:root[data-theme="dark"] .carousel-control-prev,
+:root[data-theme="dark"] .carousel-control-next {
+  opacity: 0.9;
+}
+
 .card,
 .panel,
 .thumbnail,

@@ -12,7 +12,7 @@
   <style type="text/css">
    .img{
 	   background-image:url(img/hc22.jpg);
-	   background-size:100% 100%;
+	   background-size:cover;
 	   height:700px
    }
    .padding{

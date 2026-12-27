@@ -69,7 +69,7 @@ body {
     background: url(../img/imprint_poster.webp);
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 100% 100%;
+    background-size: cover;
 }
 
 .progress-bar-purple {
@@ -131,6 +131,16 @@ body {
 .section-2 .fa-chevron-circle-right,
 .section-2 .fa-chevron-circle-left {
     color: black;
+}
+
+:root[data-theme="dark"] .section-2 .fa-chevron-circle-right,
+:root[data-theme="dark"] .section-2 .fa-chevron-circle-left {
+    color: #f8fafc;
+}
+
+:root[data-theme="dark"] .section-2 .carousel-control-prev,
+:root[data-theme="dark"] .section-2 .carousel-control-next {
+    opacity: 0.9;
 }
 
 .sticky {

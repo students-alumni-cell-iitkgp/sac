@@ -93,7 +93,7 @@ header {
   background: #ff512f;
   /* fallback for old browsers */
   background: url(../img/mentorship.webp);
-  background-size: 100% 100%;
+  background-size: cover;
   background-position: center;
 }
 

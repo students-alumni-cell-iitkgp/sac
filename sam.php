@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Students' Alumni Cell | Student Alumni Meet</title>
-  <link rel="stylesheet" href="css/SAM_style.css">
+  <link rel="stylesheet" href="css/SAM_style.css?v=2">
   <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
 
   <link rel="stylesheet" href="css/SAM_mobile_style.css">
@@ -30,7 +30,7 @@
   <style>
     .img{
 	   background-image:url(img/sam3.webp);
-	   background-size:100% 100%;
+	   background-size:cover;
        height:600px;
    }
    

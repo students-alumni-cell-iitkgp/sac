@@ -31,6 +31,11 @@ section {
   overflow-x: hidden;
 }
 
+#gallery_row .image {
+  max-width: 100%;
+  height: auto !important;
+}
+
 :root {
   --heading1:'Abril Fatface', cursive;
   --heading2:'Oswald', sans-serif;
@@ -136,7 +141,7 @@ header {
   background: #ff512f;
   /* fallback for old browsers */
   background-image: url(../img/sam3.jpg);
-  background-size: 100% 100%;
+  background-size: cover;
   background-position: center;
   
 }

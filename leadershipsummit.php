@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Leadership Summit</title>
-  <link rel="stylesheet" href="css/leadership.css">
+  <link rel="stylesheet" href="css/leadership.css?v=2">
   <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon">
   <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous"> -->
   <!-- CSS only -->
@@ -22,7 +22,7 @@
   <style>
     .img{
 	   background-image:url(img/summit1.webp);
-	   background-size:100% 100%;
+	   background-size:cover;
        height:600px;
    }
    

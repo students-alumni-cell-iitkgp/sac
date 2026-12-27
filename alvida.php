@@ -27,18 +27,15 @@
 
 <body>
     <?php include 'navbar.php' ?>
-    <!--<div class = "header" style="background-image: url(img/indexslider/alvida.webp);">-->
-    <div class = "header" style="background-image: url(img/Alvida/Alvida_2024/alvida_cover.webp);">
-        <div class="container text-center">
-            <div class="row">
-                <div class="col-md-7 col-sm-12  text-white">
-                  
-                    <h1 style="text-align: left;"></h1>
-                    <br>
-                    <h6 style="text-align: left;"></h6>
-                </div>
-            </div>
-        </div>
+    <div class="header">
+        <img
+            class="alvida-cover alvida-cover-light"
+            src="img/Alvida/Alvida_2026/ALVIDA_2026_Light_Web_Cover_2x.webp"
+            alt="Alvida 2026 — Together Towards What's Next">
+        <img
+            class="alvida-cover alvida-cover-dark"
+            src="img/Alvida/Alvida_2026/ALVIDA_2026_Dark_Web_Cover_2x.webp"
+            alt="Alvida 2026 — Together Towards What's Next">
     </div>
     <main>
         <section class="section-2">

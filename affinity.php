@@ -38,6 +38,7 @@
 <style>
   .card-img-top{
     height: 286px;
+    object-fit: contain;
   }
 </style>
 <body>

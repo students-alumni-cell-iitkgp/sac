@@ -48,9 +48,25 @@ section {
 }
 
 .header {
-  background: url(/img/Alvida/Alvida_2022/Alvida.webp);
-  background-size: 100.7% 100%;
-  background-position: center;
+  background: none;
+}
+
+.alvida-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.alvida-cover-dark {
+  display: none;
+}
+
+:root[data-theme="dark"] .alvida-cover-light {
+  display: none;
+}
+
+:root[data-theme="dark"] .alvida-cover-dark {
+  display: block;
 }
 
 .header .container .col-md-7 {

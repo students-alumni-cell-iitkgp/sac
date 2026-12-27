@@ -228,7 +228,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\varun.png" height=300px; alt="Card image cap">
+                            <img class="card-img-top" src="img\team2025\varun2.png" height=300px; alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Varun Nikam</h6>

@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
     <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
-    <link rel="stylesheet" href="css/sponsors.css">
+    <link rel="stylesheet" href="css/sponsors.css?v=2">
 </head>
 
 <body>
@@ -122,12 +122,12 @@
                 </div>
                 <div class="col-md-6 col-lg-6 col-sm-12" align="center">
                     <a href="#" target="_blank">
-                        <img class="spons" src="img\spons\2026\amblitz.png" width="300px" height="180px" />
+                        <img class="spons" src="img\spons\2026\amblitz.png" width="300" />
                     </a>
                 </div>
                 <div class="col-md-6 col-lg-6 col-sm-12" align="center">
                     <a href="https://neelgagan.com/" target="_blank">
-                        <img class="spons" src="img\spons\2026\Neelgagan.png" width="350px" height="180px" />
+                        <img class="spons" src="img\spons\2026\Neelgagan.png" width="350" />
                     </a>
                 </div>
             </div>
@@ -198,12 +198,12 @@
                 </div>
                 <div class="col-md-6 col-lg-6 col-sm-12" align="center">
                     <a href="https://www.eatmy.news/" target="_blank">
-                        <img class="spons" src="img\spons\2026\eatmynews.png" width="300px" height="180px" />
+                        <img class="spons" src="img\spons\2026\eatmynews.png" width="300" />
                     </a>
                 </div>
                 <div class="col-md-6 col-lg-6 col-sm-12" align="center">
                     <a href="https://www.knowafest.com/explore/events" target="_blank">
-                        <img class="spons" src="img\spons\2026\knowafest.png" width="300px" height="180px" />
+                        <img class="spons" src="img\spons\2026\knowafest.png" width="300" />
                     </a>
                 </div>
             </div>

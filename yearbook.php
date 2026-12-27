@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Students' Alumni Cell | Yearbook</title>
-    <link rel="stylesheet" href="css\yearbook.css">
+    <link rel="stylesheet" href="css/yearbook.css?v=2">
     <link rel="stylesheet" href="css/SAM_mobile-style.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
 
@@ -45,7 +45,6 @@
         }
 
         .swiper-slide {
-            width: 300px;
             height: 350px;
             display: flex;
             flex-direction: column;
@@ -80,6 +79,14 @@
 
         .image {
             border-radius: 10px;
+        }
+
+        .swiper-slide > img.image {
+            display: block;
+            width: 100%;
+            max-height: 260px;
+            height: auto;
+            object-fit: contain;
         }
 
         .swiper-pagination {
@@ -204,12 +211,8 @@
                     <div class="swiper-wrapper">
                         <?php foreach ($slides2 as $slide): ?>
                             <div class="swiper-slide" style="cursor: pointer;">
-                                <img class="image" width="100%" height="260px"
-                                    src="<?php echo $slide['img']; ?>"
-                                    frameborder="0"
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                    allowfullscreen>
-                                >
+                                <img class="image" src="<?php echo $slide['img']; ?>"
+                                    alt="Yearbook <?php echo $slide['year']; ?>">
                                 <h2 class="text-center" style="font-size: 20px;">Yearbook <?php echo $slide['year']; ?>....</h2>
                                 <div class="row ">
                                     <div class="img-txt ">
@@ -547,20 +550,10 @@
     <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
     <script>
         const swiper = new Swiper('.swiper', {
-            slidesPerView: 3, // Show 3 slides at a time
+            slidesPerView: 1,
             spaceBetween: 16, // Space between slides
             centeredSlides: true, // Center the active slide
             breakpoints: {
-                
-                320: {
-                    slidesPerView: 2,
-                    spaceBetween: 20
-                },
-                
-                425: {
-                    slidesPerView: 1,
-                    spaceBetween: 30
-                },
                 768:{
                     slidesPerView: 2,
                     spaceBetween: 30,

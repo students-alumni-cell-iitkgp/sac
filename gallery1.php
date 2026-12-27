@@ -2,6 +2,10 @@
 <head>
 <title>Gallery</title>
 <style type="text/css">
+    .materialboxed {
+        object-fit: cover;
+    }
+
 	.normal{
     margin: 10px;
 	}

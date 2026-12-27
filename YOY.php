@@ -16,22 +16,14 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js"></script>
-    <link rel="stylesheet" href="css/YOY_style.css" />
+    <link rel="stylesheet" href="css/YOY_style.css?v=5" />
     <link rel="stylesheet" href="css/SAM_mobile-style.css">
 </head>
 <body>
     <?php include 'navbar.php' ?>
 
-    <header>
-        <div class="container text-center">
-            <div class="row">
-                <div class="col-md-7 col-sm-12  text-white">
-
-                    <h1 style="text-align: left;"></h1>
-
-                </div>
-            </div>
-        </div>
+    <header class="yoy-page-cover">
+        <img src="img/yoy/YOY_cover.png" alt="Yearnings of Yore - 22nd Annual Alumni Meet">
     </header>
     <main>
         <section class="section-1">
@@ -321,11 +313,11 @@
                                 </div>
                             </div>
                             <a class="carousel-control-prev" href="#inam" data-slide="prev">
-                                <i class="fas fa-chevron-circle-left fa-2x" style="color:black"></i>
+                                <i class="fas fa-chevron-circle-left fa-2x"></i>
                                 <span class="carousel-control-prev-icon" style="visibility:hidden"></span>
                             </a>
                             <a class="carousel-control-next" href="#inam" data-slide="next" style="padding-left:20px">
-                                <i class="fas fa-chevron-circle-right fa-2x" style="color:black"></i>
+                                <i class="fas fa-chevron-circle-right fa-2x"></i>
                                 <span class="carousel-control-next-icon" style="visibility:hidden"></span>
                             </a>
                         </div>
@@ -348,8 +340,6 @@
             $("#one,#two").addClass("progress-bar-purple");
         });
         gsap.from('header', { opacity: 0, duration: 1 })
-        gsap.from('header h1', { opacity: 0, duration: 2, x: -200 })
-        gsap.from('header h6', { opacity: 0, duration: 2, x: -500 })
 
 
         gsap.from('.nav-item', {

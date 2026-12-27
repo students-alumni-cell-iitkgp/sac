@@ -117,12 +117,14 @@ header .row .col-md-5 img {
   width: 90%;
 }
 
-header {
-  background: #ff512f;
-  /* fallback for old browsers */
-  background: url(../img/yoy_slide.webp);
-  background-size:100% 100%;
-  background-position: center;
+.yoy-page-cover {
+  background-color: #ff512f;
+}
+
+.yoy-page-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 header .container .col-md-7 {
@@ -229,9 +231,6 @@ header .container .col-md-7 p {
 		padding : 6px;
 		margin : 8px;
 	}
-	.section-3 .card img{
-        height: 340px;
-    }
   }
   
   /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
@@ -245,9 +244,6 @@ header .container .col-md-7 p {
 		padding : 4px;
 		margin : 4px;
 	}
-	.section-3 .card img{
-        height: 280px;
-    }
   } 
 
   .section-3 {
@@ -302,10 +298,6 @@ header .container .col-md-7 p {
     color:grey;
   }
 
-  svg {
-    height: 200px;
-  }
-
 .section-3 h1{
     font-weight: bold;
 	font-family: 'Raleway', sans-serif;
@@ -339,7 +331,8 @@ header .container .col-md-7 p {
 
 .section-3 .card img{
     width: 100%;
-    height: 450px;
+    height: auto;
+    display: block;
 }
 
 .section-3 .card-text{

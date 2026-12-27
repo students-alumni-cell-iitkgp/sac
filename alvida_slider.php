@@ -2,6 +2,10 @@
 <head>
 	<title>Gallery</title>
 	<style type="text/css">
+		.materialboxed {
+			object-fit: cover;
+		}
+
 	.normal{
 		margin: 10px;
 	}
@@ -76,30 +80,30 @@
 	<center>
 		<div class="row">
                        <div class="col l3 m6 s12">
-				<img class=" materialboxed normal" src="img/Alvida/Alvida_2018/4.jpg" height="200" width="90%">
+				<img class=" materialboxed normal" src="img/Alvida/Alvida_2018/4.webp" height="200" width="90%">
 			</div>
 
 			<div class="col l3 m6 s12">
-				<img class=" materialboxed normal " src="img/Alvida/Alvida_2018/5.jpg" height="200" width="90%">
+				<img class=" materialboxed normal " src="img/Alvida/Alvida_2018/5.webp" height="200" width="90%">
 			</div>
 			<div class="col l3 m6 s12">
-				<img class=" materialboxed normal " src="img/Alvida/Alvida_2018/6.jpg" height="200" width="90%">
+				<img class=" materialboxed normal " src="img/Alvida/Alvida_2018/6.webp" height="200" width="90%">
 			</div>
 			<div class="col l3 m6 s12">
-				<img class=" materialboxed normal side" src="img/Alvida/Alvida_2018/8.jpg" height="200" width="90%">
+				<img class=" materialboxed normal side" src="img/Alvida/Alvida_2018/8.webp" height="200" width="90%">
 			</div>
             <div class="col l6 m6 s12">
-				<img class=" materialboxed normal bigg" src="img/Alvida/Alvida_2018/7.jpg" height="420px" width="95%">
+				<img class=" materialboxed normal bigg" src="img/Alvida/Alvida_2018/7.webp" height="420px" width="95%">
 			</div>
 			<div class="col l6 m6 s12">
-				<img class=" materialboxed normal bigg big_side" src="img/Alvida/Alvida_2018/2.jpg" height="420px" width="95%">
+				<img class=" materialboxed normal bigg big_side" src="img/Alvida/Alvida_2018/2.webp" height="420px" width="95%">
 			</div>
 			<div class="col l6 m6 s12">
-				<img class=" materialboxed normal bigg" src="img/Alvida/Alvida_2018/3.jpg" height="420px" width="95%">
+				<img class=" materialboxed normal bigg" src="img/Alvida/Alvida_2018/3.webp" height="420px" width="95%">
 			</div>
 
 			<div class="col l6 m6 s12">
-				<img class=" materialboxed normal bigg big_side" src="img/Alvida/Alvida_2018/9.jpg" height="420" width="95%">
+				<img class=" materialboxed normal bigg big_side" src="img/Alvida/Alvida_2018/9.webp" height="420" width="95%">
 			</div>
 
 		</div>
@@ -114,28 +118,28 @@
 		<div class="row">
 
 			<div class="col l6 m6 s12">
-				<img class=" materialboxed normal bigg" src="img/Alvida/Alvida_2017/6.jpg" height="420px" width="95%">
+				<img class=" materialboxed normal bigg" src="img/Alvida/Alvida_2017/6.webp" height="420px" width="95%">
 			</div>
 			
 			<div class="col l6 m6 s12">
-				<img class=" materialboxed normal bigg big_side" src="img/Alvida/Alvida_2017/2.jpg" height="420px" width="95%">
+				<img class=" materialboxed normal bigg big_side" src="img/Alvida/Alvida_2017/2.webp" height="420px" width="95%">
 			</div>
 
 			<div class="col l6 m6 s12">
-				<img class=" materialboxed normal bigg " src="img/Alvida/Alvida_2017/10.jpg" height="420" width="95%">
+				<img class=" materialboxed normal bigg " src="img/Alvida/Alvida_2017/10.webp" height="420" width="95%">
 			</div>
 			<div class="col l3 m6 s12">
-				<img class=" materialboxed normal" src="img/Alvida/Alvida_2017/4.jpg" height="200" width="90%">
+				<img class=" materialboxed normal" src="img/Alvida/Alvida_2017/4.webp" height="200" width="90%">
 			</div>
 
 			<div class="col l3 m6 s12">
-				<img class=" materialboxed normal side" src="img/Alvida/Alvida_2017/1.jpg" height="200" width="90%">
+				<img class=" materialboxed normal side" src="img/Alvida/Alvida_2017/1.webp" height="200" width="90%">
 			</div>
 			<div class="col l3 m6 s12">
-				<img class=" materialboxed normal " src="img/Alvida/Alvida_2017/9.jpg" height="200" width="90%">
+				<img class=" materialboxed normal " src="img/Alvida/Alvida_2017/9.webp" height="200" width="90%">
 			</div>
 			<div class="col l3 m6 s12">
-				<img class=" materialboxed normal side" src="img/Alvida/Alvida_2017/5.jpg" height="200" width="90%">
+				<img class=" materialboxed normal side" src="img/Alvida/Alvida_2017/5.webp" height="200" width="90%">
 			</div>
 
 		</div>
@@ -148,40 +152,40 @@
 		</div>
 		<div class="row">
 			<div class="col l3 m6 s12">
-				<img class="materialboxed normal long" src="img/Alvida/three.jpg" height="420" width="95%">
+				<img class="materialboxed normal long" src="img/Alvida/three.webp" height="420" width="95%">
 			</div>
 			<div class="col l6 m6 s12">
-				<img class="materialboxed normal bigg" src="img/Alvida/six.jpg" height="420" width="95%">
+				<img class="materialboxed normal bigg" src="img/Alvida/six.webp" height="420" width="95%">
 			</div>
 			<div class="col l3 m6 s12">
-				<img  class="materialboxed normal long side" src="img/Alvida/five.jpg" height="420" width="95%"/>
+				<img  class="materialboxed normal long side" src="img/Alvida/five.webp" height="420" width="95%"/>
 			</div>
 			<div class="col l6 m6 s12">
-				<img class="materialboxed normal bigg" src="img/Alvida/eight.jpg" height="420" width="95%">
+				<img class="materialboxed normal bigg" src="img/Alvida/eight.webp" height="420" width="95%">
 			</div>
 			<div class="col l3 m6 s12">
-				<img class="materialboxed normal" src="img/Alvida/seven.jpg" height="200">
+				<img class="materialboxed normal" src="img/Alvida/seven.webp" height="200">
 			</div>
 			<div class="col l3 m6 s12">
-				<img  class="materialboxed normal side" src="img/Alvida/four.jpg" height="200" />
+				<img  class="materialboxed normal side" src="img/Alvida/four.webp" height="200" />
 			</div>
 			<div class="col l3 m6 s12">
-				<img class="materialboxed normal" src="img/Alvida/nine.jpg" height="200" >
+				<img class="materialboxed normal" src="img/Alvida/nine.webp" height="200" >
 			</div>
 			<div class="col l3 m6 s12">
-				<img class="materialboxed normal side" src="img/Alvida/ten.jpg" height="200">
+				<img class="materialboxed normal side" src="img/Alvida/ten.webp" height="200">
 			</div>
 			<div class="col l3 m6 s12">
-				<img  class="materialboxed normal" src="img/Alvida/eleven.jpg" height="200" />
+				<img  class="materialboxed normal" src="img/Alvida/eleven.webp" height="200" />
 			</div>
 			<div class="col l3 m6 s12">
-				<img class="materialboxed normal" src="img/Alvida/twelve.jpg" height="200" >
+				<img class="materialboxed normal" src="img/Alvida/twelve.webp" height="200" >
 			</div>
 			<div class="col l3 m6 s12">
-				<img class="materialboxed normal" src="img/Alvida/thirteen.jpg" height="200">
+				<img class="materialboxed normal" src="img/Alvida/thirteen.webp" height="200">
 			</div>
 			<div class="col l3 m6 s12">
-				<img  class="materialboxed normal side" src="img/Alvida/fourteen.jpg" height="200" />
+				<img  class="materialboxed normal side" src="img/Alvida/fourteen.webp" height="200" />
 			</div>
 
 		</div>

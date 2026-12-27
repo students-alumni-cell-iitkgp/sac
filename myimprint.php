@@ -7,7 +7,7 @@
   <title>Students' Alumni Cell | Myimprint</title>
   <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
 
-  <link rel="stylesheet" type="text/css" href="css/imprint.css">
+  <link rel="stylesheet" type="text/css" href="css/imprint.css?v=3">
    <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
 </head>
 
@@ -139,11 +139,9 @@
   <!-- Left and right controls -->
   <a class="carousel-control-prev" href="#demo" data-slide="prev">
   <i class="fas fa-chevron-circle-left fa-2x"></i>
-    <span class="carousel-control-prev-icon"></span>
   </a>
   <a class="carousel-control-next" href="#demo" data-slide="next">
   <i class="fas fa-chevron-circle-right fa-2x"></i>
-    <span class="carousel-control-next-icon"></span>
   </a>
   </div>
 </section>

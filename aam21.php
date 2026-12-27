@@ -7,13 +7,13 @@
 
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
 	<title>Students' Alumni Cell | Annual Alumni Meet</title>
-	<link rel="stylesheet" type="text/css" href="css/AAM.css">
+	<link rel="stylesheet" type="text/css" href="css/AAM.css?v=2">
 	<script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
 	<link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@200&display=swap" rel="stylesheet">
 	<style type="text/css">
 		.img {
 			background-image: url('webcover21.jpg');
-			background-size: 100% 100%;
+			background-size: cover;
 		}
 
 		.padding {
@@ -47,7 +47,7 @@
 			<div class="img">
 			</div>
 		</header> -->
-        <div class="carousel-container"><img src="webcover21.jpg" alt="Alumni Meet Banner" style="width:100vw; height:40vh"></div>
+        <div class="carousel-container"><img src="webcover21.jpg" alt="Alumni Meet Banner" style="display:block; width:100%; height:auto"></div>
 
 	</section>
 	<section class="section-2 pt-0" style="padding-bottom:10rem;">
