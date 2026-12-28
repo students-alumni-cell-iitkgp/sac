@@ -138,4 +138,46 @@ $sac_footer_socials = [
         </div>
     </div>
 </footer>
+<button
+    type="button"
+    class="sac-back-to-top"
+    id="sacBackToTop"
+    aria-label="Back to top"
+    title="Back to top"
+>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m18 15-6-6-6 6"/>
+    </svg>
+</button>
+<script>
+    (function () {
+        var btn = document.getElementById("sacBackToTop");
+        if (!btn) return;
+
+        var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var ticking = false;
+
+        function updateVisibility() {
+            var y = window.scrollY || document.documentElement.scrollTop || 0;
+            btn.classList.toggle("is-visible", y > 300);
+            ticking = false;
+        }
+
+        window.addEventListener("scroll", function () {
+            if (!ticking) {
+                window.requestAnimationFrame(updateVisibility);
+                ticking = true;
+            }
+        }, { passive: true });
+
+        btn.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: reducedMotion ? "auto" : "smooth"
+            });
+        });
+
+        updateVisibility();
+    })();
+</script>
 <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>

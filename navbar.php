@@ -257,7 +257,7 @@ $sac_nav_items = [
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <?php endif; ?>
 <link rel="stylesheet" href="css/sac-navbar.css?v=8">
-<link rel="stylesheet" href="css/sac-footer.css?v=9">
+<link rel="stylesheet" href="css/sac-footer.css?v=10">
 <link rel="stylesheet" href="css/sac-mobile.css?v=1">
 <?php if (!$sac_is_home): ?>
 <link rel="stylesheet" href="css/sac-page-theme.css?v=9">
