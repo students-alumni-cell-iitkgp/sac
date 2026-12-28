@@ -77,9 +77,82 @@ section,
 .section-3,
 .section-4,
 .container-fluid:not(.sac-header *),
+._wrapper,
 .bg-light:not(.sac-header *),
 .bg-white:not(.sac-header *) {
   background-color: var(--sac-page-bg) !important;
+}
+
+/* Keep transparent sponsor logos crisp and readable in dark mode */
+:root[data-theme="dark"] img.spons {
+  background-color: #ffffff;
+  padding: 0.65rem 0.9rem;
+  border-radius: 10px;
+}
+
+/* Sponsors "Associate With Us" ribbon — theme-matched with clean spacing */
+.sac-spons-ribbon {
+  position: sticky;
+  top: var(--sac-header-height);
+  z-index: 1500;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem clamp(1rem, 4vw, 2.5rem);
+  background-color: #f1f5f9 !important;
+  border-bottom: 1px solid #d0d5dd;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.sac-spons-ribbon-title {
+  font-family: var(--sac-font-body) !important;
+  font-size: clamp(1rem, 2.4vw, 1.2rem);
+  font-weight: 600;
+  color: #0f172a !important;
+  letter-spacing: 0.015em;
+}
+
+.sac-spons-ribbon-btn {
+  background-color: #00416d !important;
+  border-color: #00416d !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  padding: 0.4rem 1.15rem;
+  border-radius: 6px;
+}
+
+.sac-spons-ribbon-btn:hover {
+  background-color: #003152 !important;
+  border-color: #003152 !important;
+  color: #ffffff !important;
+}
+
+:root[data-theme="dark"] .sac-spons-ribbon {
+  background-color: #161f2b !important;
+  border-bottom-color: #334155;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+:root[data-theme="dark"] .sac-spons-ribbon-title {
+  color: #f8fafc !important;
+}
+
+:root[data-theme="dark"] .sac-spons-ribbon-btn {
+  background-color: #e2ecf5 !important;
+  border-color: #e2ecf5 !important;
+  color: #0f172a !important;
+}
+
+:root[data-theme="dark"] .sac-spons-ribbon-btn:hover {
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+/* Generous breathing room between the sponsor ribbon and "Title Sponsor" */
+._wrapper {
+  padding-top: 2.5rem;
 }
 
 /* Dark-mode text readability across all inner pages */
