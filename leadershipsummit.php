@@ -63,7 +63,7 @@
               </div>
               <p class="pt-4" style="opacity: 1" align="justify">
                 <strong>Leadership Summit</strong>, organized
-                as a part of Guest Lectures, sees the participation of professionals and corporate tycoons sharing the same stage talking about their experiences and guiding the students to become future world leaders. With IIT Kharagpur’s
+                as a part of Guest Lectures, sees the participation of professionals and corporate tycoons sharing the same stage talking about their experiences and guiding the students to become future world leaders. With IIT Kharagpurâ€™s
                 best minds converging at the this event, we weave together complex, seemingly diverse thoughts into an intricate tapestry and
                 provide a platform for them to share their experiences and guide students to become future world leaders.
               </p>
@@ -383,108 +383,7 @@
 	  <!-- <?php include 'preloader.php' ?> -->
 
     <script src="js/mobile-single-card-carousel.js?v=2"></script>
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
-    <script>
-		$( "#one,#two").each(function( ) {
-   $(this).addClass("progress-bar-purple");
-});
-      gsap.from('header', {
-        opacity: 0,
-        duration: 1
-      })
-      gsap.from('header h1', {
-        opacity: 0,
-        duration: 2,
-        x: -200
-      })
-      gsap.from('header h6', {
-        opacity: 0,
-        duration: 2,
-        x: -500
-      })
-
-
-      gsap.from('.nav-item', {
-        scrollTrigger: {
-          trigger: '.nav-item',
-          toggleActions: "play none none none"
-        },
-        opacity: 0,
-        duration: 1,
-        x: -200
-      });
-
-
-      gsap.from('.section-1 h1', {
-        scrollTrigger: {
-          trigger: '.section-1 h1',
-          toggleActions: "play none none none"
-        },
-        opacity: 0,
-        duration: 1,
-        x: -200
-      });
-
-      gsap.from('.section-1 p', {
-        scrollTrigger: {
-          trigger: '.section-1 p',
-          toggleActions: "play none none none"
-        },
-        opacity: 0,
-        duration: 2.0,
-      });
-
-      gsap.from('.section-1 img', {
-        scrollTrigger: {
-          trigger: '.section-1 img',
-          toggleActions: "play none none none"
-        },
-        opacity: 0,
-        duration: 1.5,
-        x: 200
-      });
-
-      var arr = document.getElementsByClassName("x");
-      for (var i = 0; i < arr.length; i++) {
-
-        gsap.from(arr[i], {
-          scrollTrigger: {
-            trigger: arr[i],
-            toggleActions: "play none none none"
-          },
-          opacity: 0,
-          duration: 1.5,
-          x: -200
-        });
-
-      }
-      var img_arr = document.getElementsByClassName("image");
-      for (var i = 0; i < img_arr.length; i++) {
-
-        gsap.from(img_arr[i], {
-          scrollTrigger: {
-            trigger: img_arr[i],
-            toggleActions: "play none none none",
-            start: "top center"
-          },
-          opacity: 0,
-          duration: 1.5,
-        });
-
-      }
-
-      gsap.registerPlugin(ScrollTrigger);
-
-      gsap.utils.toArray('#panel').forEach((panel, i) => {
-        ScrollTrigger.create({
-          trigger: panel,
-          start: "top top",
-          pin: true,
-          pinSpacing: false
-        });
-      });
-    </script>
+    <script>$("#one,#two").addClass("progress-bar-purple");</script>
 </body>
 
 </html>

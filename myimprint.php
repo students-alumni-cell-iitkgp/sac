@@ -147,54 +147,12 @@
 </section>
     <?php include'footer.php'?>
 	<!-- <?php include 'preloader.php' ?> -->
-  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/ScrollTrigger.min.js"></script>
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
 
-  <script>
-	$( "#one,#two,#three,#four,#five,#six").each(function( ) {
-   $(this).addClass("progress-bar-purple");
-});
-    gsap.from('.two', {
-      scrollTrigger: {
-        trigger: '.two',
-        toggleActions: "restart none none none"
-      },
-      opacity: 0,
-      duration: 1.5,
-      delay: 1.5,
-      x: 200
-    });
-    var arr = document.getElementsByClassName("x");
-    for (var i = 0; i < arr.length; i++) {
-      gsap.from(arr[i], {
-        scrollTrigger: {
-          trigger: arr[i],
-          toggleActions: "restart none none none"
-        },
-        opacity: 0,
-        duration: 1.5,
-        x: -200
-      });
-    }
-    var arr = document.getElementsByClassName(".img-panel");
-    for (var i = 0; i < arr.length; i++) {
-      gsap.from(arr[i], {
-        scrollTrigger: {
-          trigger: arr[i],
-          toggleActions: "restart none none none"
-        },
-        opacity: 0,
-        duration: 2
-      });
-    }
-  </script>
+  <script>$("#one,#two,#three,#four,#five,#six").addClass("progress-bar-purple");</script>
 
 </body>
 

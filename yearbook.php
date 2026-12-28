@@ -554,8 +554,6 @@
     <?php include 'footer.php' ?>
     <!-- <?php include 'preloader.php' ?> -->
     <!--        Footer end -->
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
     <script>
         const swiper = new Swiper('.swiper', {
             slidesPerView: 1,
@@ -592,111 +590,7 @@
     </script>
 
 
-    <script>
-        $("#one,#two").each(function() {
-            $(this).addClass("progress-bar-purple");
-        });
-        gsap.from('header', {
-            opacity: 0,
-            duration: 1
-        })
-        gsap.from('header h1', {
-            opacity: 0,
-            duration: 2,
-            x: -200
-        })
-        gsap.from('header h6', {
-            opacity: 0,
-            duration: 2,
-            x: -500
-        })
-
-
-        gsap.from('.nav-item', {
-            scrollTrigger: {
-                trigger: '.nav-item',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1,
-            x: -200
-        });
-
-
-        gsap.from('.section-1 h1', {
-            scrollTrigger: {
-                trigger: '.section-1 h1',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1,
-            x: -200
-        });
-
-        gsap.from('.section-1 p', {
-            scrollTrigger: {
-                trigger: '.section-1 p',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 2.0,
-        });
-
-        gsap.from('.section-1 img', {
-            scrollTrigger: {
-                trigger: '.section-1 img',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: 200
-        });
-
-        var img_txt = document.getElementsByClassName("img-txt");
-        var card = document.getElementsByClassName("card");
-
-        for (let i = 0; i < card.length; i++) {
-            gsap.from(card[i], {
-                scrollTrigger: {
-                    trigger: card[i],
-                    toggleActions: "play none none none"
-                },
-                opacity: 0,
-                duration: 1.5,
-                x: -200
-            });
-            $(card[i]).on('mouseenter', function(e) {
-                for (let j = 0; j < 3; j++) {
-                    gsap.to($(img_txt[i * 3 + j]), 1, {
-                        opacity: 1,
-                        ease: Sine.easeInOut
-                    });
-                }
-            });
-            $(card[i]).on('mouseleave', function(e) {
-                for (let j = 0; j < 3; j++) {
-                    gsap.to($(img_txt[i * 3 + j]), 1, {
-                        opacity: 0,
-                        ease: Sine.easeInOut
-                    });
-                }
-            });
-        }
-        for (let i = 0; i < img_txt.length; i++) {
-            $(img_txt[i]).on('mouseenter', function(e) {
-                gsap.to($(img_txt[i]), 0.5, {
-                    y: -8,
-                    ease: Sine.easeInOut
-                });
-            });
-            $(img_txt[i]).on('mouseleave', function(e) {
-                gsap.to($(img_txt[i]), 1, {
-                    y: 0,
-                    ease: Sine.easeInOut
-                });
-            });
-        }
-    </script>
+    <script>$("#one,#two").addClass("progress-bar-purple");</script>
 </body>
 
 </html>

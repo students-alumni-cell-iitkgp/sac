@@ -376,7 +376,7 @@
 										<div class="image__overlay image__overlay--primary">
 											<div class="image__title">Campus Tour</div>
 											<p class="image__description text-center">In the progressive world we live in, there are a lot of changes and yet a lot of constants
-												and it’s a pleasure to see the newer developments in harmony with the same old roads.</p>
+												and itâ€™s a pleasure to see the newer developments in harmony with the same old roads.</p>
 										</div>
 									</div>
 								</div>
@@ -556,22 +556,9 @@
 
 	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-	<script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollTrigger/1.0.5/ScrollTrigger.min.js" integrity="sha512-m/n857VfrPYUcRvzCfqfrC9aMT06TQA2V0DcX/Ovovrhswa3038FfYmHlB0l/ZMukVyKWmiwZI4Pnnd7v3FwFQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 	<script>
-		var arr = document.getElementsByClassName("x");
-		for (var i = 0; i < arr.length; i++) {
-			gsap.from(arr[i], {
-				scrollTrigger: {
-					trigger: arr[i],
-					toggleActions: "play none none none"
-				},
-				opacity: 0,
-				duration: 1.5,
-				y: 50
-			});
-		}
+		
 		$(window).on('load', function() {
 			if ($('#preloader').length) {
 				$('#preloader').delay(100).fadeOut('fast', function() {

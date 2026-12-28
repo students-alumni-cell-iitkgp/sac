@@ -8,7 +8,7 @@
   <title>Students' Alumni Cell | Team</title>
 
   <!-- CSS only -->
-  <link rel="stylesheet" href="css/team.css?v=5">
+  <link rel="stylesheet" href="css/team.css?v=6">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
 
   <!--FONT AWESOME-->
@@ -22,8 +22,6 @@
 
   <!-- JavaScript Bundle with Popper -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
-  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
   <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
 </head>
 <?php include 'navbar.php' ?>
@@ -3018,85 +3016,6 @@
 <script>
   $("#one,#two").each(function() {
     $(this).addClass("progress-bar-purple");
-  });
-  gsap.from('header', {
-    opacity: 0,
-    duration: 1
-  })
-  gsap.from('header h1', {
-    opacity: 0,
-    duration: 2,
-    x: -200
-  })
-  gsap.from('header h6', {
-    opacity: 0,
-    duration: 2,
-    x: -500
-  })
-
-  gsap.registerPlugin(ScrollTrigger);
-
-  gsap.from('.nav-item', {
-    scrollTrigger: {
-      trigger: '.nav-item',
-      toggleActions: "play none none none"
-    },
-    opacity: 0,
-    duration: 1,
-    x: -200
-  });
-
-
-  gsap.from('.section-1 h1', {
-    scrollTrigger: {
-      trigger: '.section-1 h1',
-      toggleActions: "play none none none"
-    },
-    opacity: 0,
-    duration: 1,
-    x: -200
-  });
-
-  gsap.from('.section-1 p', {
-    scrollTrigger: {
-      trigger: '.section-1 p',
-      toggleActions: "play none none none"
-    },
-    opacity: 0,
-    duration: 2.0,
-  });
-
-  gsap.from('.section-1 img', {
-    scrollTrigger: {
-      trigger: '.section-1 img',
-      toggleActions: "play none none none"
-    },
-    opacity: 0,
-    duration: 1.5,
-    x: 200
-  });
-
-  var img_arr = document.getElementsByClassName("image");
-  for (var i = 0; i < img_arr.length; i++) {
-
-    gsap.from(img_arr[i], {
-      scrollTrigger: {
-        trigger: img_arr[i],
-        start: "top center",
-        toggleActions: "play none none none",
-      },
-      opacity: 0,
-      duration: 1.5,
-    });
-
-  }
-  gsap.utils.toArray('#panel').forEach((panel, i) => {
-    ScrollTrigger.create({
-      trigger: panel,
-      start: "top top",
-      pin: true,
-      pinSpacing: false
-    });
   });
 </script>
 <script>

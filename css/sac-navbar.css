@@ -225,7 +225,7 @@
   cursor: pointer;
   white-space: nowrap;
   box-shadow: none !important;
-  transition: color 0.18s ease, border-bottom-color 0.18s ease;
+  transition: none;
 }
 
 .sac-header a.sac-nav-link:hover,
@@ -248,7 +248,7 @@
   align-items: center;
   justify-content: center;
   opacity: 0.72;
-  transition: transform 0.18s ease, opacity 0.18s ease;
+  transition: none;
 }
 
 .sac-header button.sac-nav-trigger:hover .sac-nav-caret,
@@ -332,7 +332,7 @@
   text-decoration: none;
   white-space: nowrap;
   background: transparent;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  transition: none;
 }
 
 .sac-header a.sac-dropdown-link:hover,

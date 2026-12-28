@@ -246,3 +246,41 @@ section,
 #footer a:not(.social-icons a) {
   color: var(--sac-accent) !important;
 }
+
+/* ==========================================================================
+   Subtle Fade-Up + Unblur Scroll Reveal (Inner Pages via js/sac-reveal.js)
+   ========================================================================== */
+.sac-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  filter: blur(4px);
+  will-change: opacity, transform, filter;
+  transition: opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sac-reveal.is-sac-visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+/* Release stacking context once animation finishes so hovers & modals stay clean */
+.sac-reveal.is-sac-settled {
+  transform: none;
+  filter: none;
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sac-reveal,
+  .sac-reveal.is-sac-visible,
+  .sac-reveal.is-sac-settled {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+}

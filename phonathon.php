@@ -16,25 +16,12 @@
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
         integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
 </head>
 
 <body>
     <?php include 'navbar.php' ?>
     <img class="page-hero-image" src="img/phonathon2019.webp" alt="Phonathon banner">
-    <script>
-        gsap.registerPlugin(ScrollTrigger);
-        gsap.from(".gsapx", {
-            scrollTrigger: {
-                trigger: ".gsapx",
-                start: "top center",
-                toggleActions: "play play play play"
-            },
-            opacity: 0,
-            duration: 2
-        });
-    </script>
+    <script>$("#one,#two,#three,#four").addClass("progress-bar-purple");</script>
     <section class="section-2">
         <div class="container text-center">
             <div class="row">
@@ -46,7 +33,7 @@
                                 aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="height: 0.4rem;"></div>
                         </div>
                         <p class="pt-3 gsap1" style="opacity: 1" align="justify">
-                            Phonathon is an initiative of Students’ Alumni Cell which helps in Institute development
+                            Phonathon is an initiative of Studentsâ€™ Alumni Cell which helps in Institute development
                             under the Endowment Campaign while serving as a platform for the alumni to give back to
                             the alma mater. In various avenues like developing centers of excellence for innovative
                             research, recruiting world-class faculties, students scholarships etc; this event
@@ -61,18 +48,7 @@
         </div>
     </section>
     <!--Scroll animations for above section-->
-    <script>
-        gsap.registerPlugin(ScrollTrigger);
-        gsap.from(".gsap1", {
-            scrollTrigger: {
-                trigger: ".gsap1",
-                start: "top center",
-                toggleActions: "play play play play"
-            },
-            opacity: 0,
-            duration: 2
-        });
-    </script>
+    
     <section class="section-2">
       <div class="container text-center">
         <div class="row">
@@ -97,19 +73,7 @@
       </div>
     </section>
     <!--animations of Phonathon 4.0-->
-    <script>
-        gsap.registerPlugin(ScrollTrigger);
-        gsap.from(".gsap2", {
-            scrollTrigger: {
-                trigger: ".gsap2",
-                start: "top center",
-                toggleActions: "play play play play"
-            },
-            opacity: 0,
-            duration: 2
-        });
-
-    </script>
+    
      <section class="section-2">
       <div class="container text-center">
         <div class="row">
@@ -277,79 +241,8 @@
         integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous">
         </script>
     <script src="js/mobile-single-card-carousel.js?v=2"></script>
-    <script src="js/SAMP.js"></script>
-    <script>
-        $("#one,#two,#three,#four").each(function () {
-            $(this).addClass("progress-bar-purple");
-        });
-        gsap.registerPlugin(ScrollTrigger);
-        gsap.from(".testimonial_images", {
-            scrollTrigger: {
-                trigger: ".testimonial_images",
-                start: "top center",
-                toggleActions: "play play play play"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: -200,
-            stagger: 0.4
-        });
-        gsap.from(".testimonial2-images1", {
-            scrollTrigger: {
-                trigger: ".testimonial2-images1",
-                start: "top center",
-                toggleActions: "play play play play"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: 1200,
-            stagger: 0.4
-        });
-        gsap.from(".testimonial2-images1b", {
-            scrollTrigger: {
-                trigger: ".testimonial2-images1b",
-                start: "top center",
-                toggleActions: "play play play play"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: 1200,
-            stagger: 0.4
-        });
-        gsap.from(".testimonial3_images", {
-            scrollTrigger: {
-                trigger: ".testimonial3_images",
-                start: "top center",
-                toggleActions: "play play play play"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: -200,
-            stagger: 0.1
-        });
-        gsap.from(".testimonial3-images1", {
-            scrollTrigger: {
-                trigger: ".testimonial3-images1",
-                start: "top center",
-                toggleActions: "play play play play"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: 1200,
-            stagger: 0.1
-        });
-        gsap.from(".testimonial3-images1b", {
-            scrollTrigger: {
-                trigger: ".testimonial3-images1b",
-                start: "top center",
-                toggleActions: "play play play play"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: 1200,
-            stagger: 0.1
-        });
-    </script>
+    <script src="js/SAMP.js?v=2"></script>
+    
 
 </body>
 

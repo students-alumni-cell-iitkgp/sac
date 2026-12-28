@@ -228,24 +228,19 @@ main {
 
 .service-card {
   text-align: center;
-  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
-  -moz-transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 0.1);
-  -o-transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 0.1);
-  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 0.1);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
   margin: 0 auto 10%;
   width: 70%;
   position: relative;
   left: auto;
+  border-radius: 10px;
+  overflow: hidden;
 }
 
 .service-card:hover {
-  box-shadow: 4px 4px 4px rgba(58, 105, 243, 0.3);
-  -webkit-transform: translate(0, -8px);
-  -moz-transform: translate(0, -8px);
-  -ms-transform: translate(0, -8px);
-  -o-transform: translate(0, -8px);
-  transform: translate(0, -8px);
-  box-shadow: 0 40px 40px rgba(0, 0, 0, 0.2);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.16);
 }
 
 .card-img-top {
@@ -262,7 +257,33 @@ main {
 }
 
 #teamAccordion .accordion-collapse.collapsing {
-  transition: height 0.2s ease-out;
+  transition: height 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes teamCardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#teamAccordion .accordion-collapse.show .service-card {
+  animation: teamCardFadeIn 0.28s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #teamAccordion .accordion-collapse.collapsing,
+  .service-card {
+    transition: none !important;
+  }
+
+  #teamAccordion .accordion-collapse.show .service-card {
+    animation: none !important;
+  }
 }
 
 .contact-icon {
