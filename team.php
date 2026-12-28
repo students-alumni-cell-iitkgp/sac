@@ -8,7 +8,7 @@
   <title>Students' Alumni Cell | Team</title>
 
   <!-- CSS only -->
-  <link rel="stylesheet" href="css/team.css">
+  <link rel="stylesheet" href="css/team.css?v=5">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
 
   <!--FONT AWESOME-->
@@ -27,7 +27,7 @@
   <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
 </head>
 <?php include 'navbar.php' ?>
-<div class="accordion" id="headingOne">
+<div class="accordion" id="teamAccordion">
 
 <!-- Head Team 2026 -->
 <div class="accordion-item">
@@ -36,7 +36,7 @@
       Head Team 2026
     </button>
   </h2>
-  <div id="collapseTeam2026" class="accordion-collapse collapse show" aria-labelledby="headingTeam2026" data-bs-parent="#headingOne">
+  <div id="collapseTeam2026" class="accordion-collapse collapse show" aria-labelledby="headingTeam2026" data-bs-parent="#teamAccordion">
     <div class="accordion-body">
       <section class="section-2">
         <div class="container text-center">
@@ -48,7 +48,7 @@
                       <div class="col-12 col-sm-6 align-items-center">
                         <div class="service-card">
                           <div class="card">
-                            <img class="card-img-top" src="img/team2026/201815.jpg" height="300px" alt="Mohit Yadav">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img/team2026/201815.jpg" alt="Mohit Yadav">
                             <div class="card-body">
                               <h6 class="x">Mohit Yadav</h6>
                               <p class="x">General Secretary</p>
@@ -65,7 +65,7 @@
                       <div class="col-12 col-sm-6 align-items-center">
                         <div class="service-card">
                           <div class="card">
-                            <img class="card-img-top" src="img/team2026/201830.jpg" height="300px" alt="Monika Raj">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img/team2026/201830.jpg" alt="Monika Raj">
                             <div class="card-body">
                               <h6 class="x">Monika Raj</h6>
                               <p class="x">General Secretary</p>
@@ -84,7 +84,7 @@
                       <div class="col-12 col-sm-6 align-items-center">
                         <div class="service-card">
                           <div class="card">
-                            <img class="card-img-top" src="img/team2026/201845.jpg" height="300px" alt="Boddeti Veera Ganesh">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img/team2026/201845.jpg" alt="Boddeti Veera Ganesh">
                             <div class="card-body">
                               <h6 class="x">Boddeti Veera Ganesh</h6>
                               <p class="x">Web Head</p>
@@ -101,7 +101,7 @@
                       <div class="col-12 col-sm-6 align-items-center">
                         <div class="service-card">
                           <div class="card">
-                            <img class="card-img-top" src="img/team2026/201842.jpg" height="300px" alt="Thilak R">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img/team2026/201842.jpg" alt="Thilak R">
                             <div class="card-body">
                               <h6 class="x">Thilak R</h6>
                               <p class="x">Web Head</p>
@@ -120,9 +120,7 @@
                       <div class="col-12 col-sm-6 align-items-center">
                         <div class="service-card" style="left:0;margin-left:auto;margin-right:auto;">
                           <div class="card">
-                            <div class="card-img-top" style="height:300px;overflow:hidden;">
-                              <img class="card-img-top" src="img/team2026/201863.jpg" height="300px" style="object-position:50% 49%;transform:scale(1.55);" alt="Chenelli Sai Bhargav">
-                            </div>
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img/team2026/201863.jpg" style="object-position:50% 49%;" alt="Chenelli Sai Bhargav">
                             <div class="card-body">
                               <h6 class="x">Chenelli Sai Bhargav</h6>
                               <p class="x">Coordinator</p>
@@ -150,12 +148,12 @@
 <!-- Head Team 2025 -->
 
 <div class="accordion-item">
-      <h2 class="accordion-header" id="headingFour">
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+      <h2 class="accordion-header" id="headingTeam2025">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTeam2025" aria-expanded="false" aria-controls="collapseTeam2025">
           Head Team 2025
         </button>
       </h2>
-      <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
+      <div id="collapseTeam2025" class="accordion-collapse collapse" aria-labelledby="headingTeam2025" data-bs-parent="#teamAccordion">
         
         <div class="accordion-body">
           <section class="section-2">
@@ -169,11 +167,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\rajas.jpeg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\rajas.jpeg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Rajas Sangekar</h6>
-                              <p class="x">General Secretary</p>
+                              <p class="x">(Former General Secretary)</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/share/1BoKtLC7K6/?mibextid=wwXIfr' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -198,11 +196,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\aditi.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\aditi.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Aditi Singh</h6>
-                              <p class="x">General Secretary</p>
+                              <p class="x">(Former General Secretary)</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/profile.php?id=100069848537122' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -228,11 +226,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\varun2.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\varun2.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Varun Nikam</h6>
-                              <p class="x">Coordinator, Sponsorship</p>
+                              <p class="x">(Former Coordinator, Sponsorship)</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/profile.php?id=61552390014027' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -256,11 +254,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\sruthi2.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\sruthi2.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Sruthi Killi</h6>
-                              <p class="x">Coordinator, Sponsorship</p>
+                              <p class="x">(Former Coordinator, Sponsorship)</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/profile.php?id=61552238520779' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -287,11 +285,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\anshu.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\anshu.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Anshu Sirigineedi</h6>
-                              <p class="x">Coordinator, Public Relations and Sponsorship</p>
+                              <p class="x">(Former Coordinator, Public Relations and Sponsorship)</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/profile.php?id=61555018897993' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -315,11 +313,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\soumya.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\soumya.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Soumya Kanta Das</h6>
-                              <p class="x">Coordinator, Networking and Public Relations</p>
+                              <p class="x">(Former Coordinator, Networking and Public Relations)</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/profile.php?id=61552393645644' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -346,11 +344,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\nirmal1.png" height=300px; alt="Card image cap"ls>
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\nirmal1.png" alt="Card image cap"ls>
 
                             <div class="card-body">
                               <h6 class="x">Nirmal Patidar</h6>
-                              <p class="x">Web Head</p>
+                              <p class="x">(Former Web Head)</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/nirml2512' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -374,11 +372,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\rupesh.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\rupesh.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Rupesh Sahoo</h6>
-                              <p class="x">Web Head</p>
+                              <p class="x">(Former Web Head)</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -405,11 +403,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\rohith02.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\rohith02.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Rohith Kumar</h6>
-                              <p class="x">Public Relations Head (Design)</p>
+                              <p class="x">(Former Public Relations Head (Design))</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/profile.php?id=61564309301770' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -433,11 +431,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\srinu.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\srinu.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Srinu Meda</h6>
-                              <p class="x">Public Relations Head (Design)</p>
+                              <p class="x">(Former Public Relations Head (Design))</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/profile.php?id=100081013013472' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -465,11 +463,11 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2025\srujan.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2025\srujan.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Srujan Shyam Perumalla</h6>
-                              <p class="x">Public Relations Head (Videography)</p>
+                              <p class="x">(Former Public Relations Head (Videography))</p>
                               <div class='row'>
                                 <div class="col-3">
                                   <a href='https://www.facebook.com/profile.php?id=61557064743623' class='contact-link' target="_blank"><i class="contact-icon fab fa-facebook"></i></a>
@@ -495,7 +493,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\nischay.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\nischay.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Nischay Gothwal</h6>
@@ -533,12 +531,12 @@
 
 <!-- Head Team 2024 -->
 <div class="accordion-item">
-      <h2 class="accordion-header" id="headingTwo">
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+      <h2 class="accordion-header" id="headingTeam2024">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTeam2024" aria-expanded="false" aria-controls="collapseTeam2024">
           Head Team 2024
         </button>
       </h2>
-      <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+      <div id="collapseTeam2024" class="accordion-collapse collapse" aria-labelledby="headingTeam2024" data-bs-parent="#teamAccordion">
         <div class="accordion-body">
           <section class="section-2">
             <div class="container text-center">
@@ -551,7 +549,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Suhani.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Suhani.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Suhani Mandliya</h6>
@@ -580,7 +578,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Amish.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Amish.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Amish Bhatnagar</h6>
@@ -610,7 +608,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Pradyumna.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Pradyumna.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Pradyumna Sakinala</h6>
@@ -638,7 +636,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Akshat.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Akshat.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Akshat Verma</h6>
@@ -669,7 +667,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Yash.jpg" height=300px; alt="Card image cap" style="object-position: left;">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Yash.jpg" alt="Card image cap" style="object-position: left;">
 
                             <div class="card-body">
                               <h6 class="x">Yash Gupta</h6>
@@ -697,7 +695,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Shrirang.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Shrirang.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Shrirang Elkunchwar</h6>
@@ -728,7 +726,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Prakash.JPG" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Prakash.JPG" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Bhukya Prakash</h6>
@@ -756,7 +754,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Soumya.jpeg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Soumya.jpeg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Soumya Ranjan Jena</h6>
@@ -786,7 +784,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Veda.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Veda.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Beemagani Veda</h6>
@@ -814,7 +812,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2024\Omkar.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2024\Omkar.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Omkar Sai</h6>
@@ -844,7 +842,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\nischay.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\nischay.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Nischay Gothwal</h6>
@@ -885,12 +883,12 @@
 
     <!-- head team 2023 -->
   <div class="accordion-item">
-    <h2 class="accordion-header" id="heading">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+    <h2 class="accordion-header" id="headingTeam2023">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTeam2023" aria-expanded="false" aria-controls="collapseTeam2023">
         Head Team 2023
       </button>
     </h2>
-    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+    <div id="collapseTeam2023" class="accordion-collapse collapse" aria-labelledby="headingTeam2023" data-bs-parent="#teamAccordion">
       <div class="accordion-body">
         <section class="section-2">
           <div class="container text-center">
@@ -903,7 +901,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\aryan.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\aryan.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Aryan Garg</h6>
@@ -932,7 +930,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\ahmed.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\ahmed.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Syed Ahmad Hasan</h6>
@@ -962,7 +960,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\bhuvan.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\bhuvan.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Bhuvan Jambhulkar</h6>
@@ -990,7 +988,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\khyati.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\khyati.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Khyati Gupta</h6>
@@ -1021,7 +1019,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\muskan.webp" height=300px; alt="Card image cap" style="object-position: left;">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\muskan.webp" alt="Card image cap" style="object-position: left;">
 
                           <div class="card-body">
                             <h6 class="x">Muskan Turaha</h6>
@@ -1049,7 +1047,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\vivek.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\vivek.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Vivek Unadkat</h6>
@@ -1080,7 +1078,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\debayan.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\debayan.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Debayan Biswas</h6>
@@ -1108,7 +1106,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\puspendra.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\puspendra.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Puspendra Kumar</h6>
@@ -1138,7 +1136,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\tushar.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\tushar.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Tushar Mondal</h6>
@@ -1166,7 +1164,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2023\zeeshan.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2023\zeeshan.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Syed Zeeshan Razvi</h6>
@@ -1196,7 +1194,7 @@
                                 <div class="service-card">
                                   <div class="card">
                                     
-                                    <img class="card-img-top" src="img\team2022\Aditi.webp" height=300px; alt="Card image cap" >
+                                    <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Aditi.webp" alt="Card image cap" >
                                     
                                     <div class="card-body">
                                       <h6 class="x">Aditi Pasi</h6>
@@ -1224,7 +1222,7 @@
                                 <div class="service-card">
                                   <div class="card">
                                     
-                                    <img class="card-img-top" src="img\team2022\Chesta.jpg" height=300px; alt="Card image cap">
+                                    <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Chesta.jpg" alt="Card image cap">
                                     
                                     <div class="card-body">
                                       <h6 class="x">Chesta Srivastava</h6>
@@ -1257,7 +1255,7 @@
                       <div class="service-card last-card">
                         <div class="card ">
 
-                          <img class="card-img-top" src="./ananya.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="./ananya.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Ananya Singh</h6>
@@ -1295,12 +1293,12 @@
 
 <!-- head team 2022 -->
   <div class="accordion-item">
-    <h2 class="accordion-header" id="headingTwo">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+    <h2 class="accordion-header" id="headingTeam2022">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTeam2022" aria-expanded="false" aria-controls="collapseTeam2022">
         Head Team 2022
       </button>
     </h2>
-    <div id="collapseTwo" class="accordion-collapse collapse " aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+    <div id="collapseTeam2022" class="accordion-collapse collapse" aria-labelledby="headingTeam2022" data-bs-parent="#teamAccordion">
       <div class="accordion-body">
         <section class="section-2">
           <div class="container text-center">
@@ -1313,7 +1311,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Prerit.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Prerit.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Prerit Goyal</h6>
@@ -1342,7 +1340,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Rohan.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Rohan.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Rohan Sachan</h6>
@@ -1372,7 +1370,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Abhisha.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Abhisha.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Abhisha Shrivastava</h6>
@@ -1400,7 +1398,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Athul.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Athul.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Athul P M</h6>
@@ -1431,7 +1429,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Ashish.png" height=300px; alt="Card image cap" style="object-position: left;">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Ashish.png" alt="Card image cap" style="object-position: left;">
 
                           <div class="card-body">
                             <h6 class="x">Ashish Kumar Shah</h6>
@@ -1459,7 +1457,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Anurakt.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Anurakt.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Anurakt Kumar</h6>
@@ -1490,7 +1488,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Monish.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Monish.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Monish Pappula</h6>
@@ -1518,7 +1516,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Shreyansh.jpg" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Shreyansh.jpg" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Shreyansh Jha</h6>
@@ -1548,7 +1546,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Anjani.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Anjani.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Anjani Kumar</h6>
@@ -1576,7 +1574,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Kajol.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Kajol.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Kajol Sahu</h6>
@@ -1606,7 +1604,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Aditi.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Aditi.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Aditi Pasi</h6>
@@ -1634,7 +1632,7 @@
                       <div class="service-card">
                         <div class="card">
 
-                          <img class="card-img-top" src="img\team2022\Chesta.jpg" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Chesta.jpg" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Chesta Srivastava</h6>
@@ -1667,7 +1665,7 @@
                       <div class="service-card last-card">
                         <div class="card ">
 
-                          <img class="card-img-top" src="img\team2022\Gourav.webp" height=300px; alt="Card image cap">
+                          <img loading="lazy" decoding="async" class="card-img-top" src="img\team2022\Gourav.webp" alt="Card image cap">
 
                           <div class="card-body">
                             <h6 class="x">Gourav Parashar</h6>
@@ -1702,12 +1700,12 @@
       </div>
     </div>
     <div class="accordion-item">
-      <h2 class="accordion-header" id="headingThree">
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+      <h2 class="accordion-header" id="headingTeam2021">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTeam2021" aria-expanded="false" aria-controls="collapseTeam2021">
           Head Team 2021
         </button>
       </h2>
-      <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+      <div id="collapseTeam2021" class="accordion-collapse collapse" aria-labelledby="headingTeam2021" data-bs-parent="#teamAccordion">
         <div class="accordion-body">
           <section class="section-2">
             <div class="container text-center">
@@ -1720,7 +1718,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2021\Tarun.webp" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2021\Tarun.webp" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Tarun Majety</h6>
@@ -1749,7 +1747,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2021\Vikas.webp" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2021\Vikas.webp" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Vikas Ahlawat</h6>
@@ -1779,7 +1777,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2021\Satyam.webp" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2021\Satyam.webp" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Satyam Jha</h6>
@@ -1807,7 +1805,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2021\Shikha.webp" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2021\Shikha.webp" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Shikha Bagaria</h6>
@@ -1838,7 +1836,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2021\Namya.webp" height=300px; alt="Card image cap" style="object-position: left;">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2021\Namya.webp" alt="Card image cap" style="object-position: left;">
 
                             <div class="card-body">
                               <h6 class="x">Namya Swarnker</h6>
@@ -1866,7 +1864,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2021\Brahmjot.webp" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2021\Brahmjot.webp" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Brahmjot Singh</h6>
@@ -1897,7 +1895,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2021\Aryan.webp" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2021\Aryan.webp" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Aryan Raj Lohani</h6>
@@ -1925,7 +1923,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2021\Tanwir.webp" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2021\Tanwir.webp" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Tanwir Singh</h6>
@@ -1955,7 +1953,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img/team2021/SUMANTH.webp" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img/team2021/SUMANTH.webp" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">D Sumanth</h6>
@@ -1983,7 +1981,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2021\Viraj.webp" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2021\Viraj.webp" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Viraj Madke</h6>
@@ -2035,7 +2033,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\jena.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\jena.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Subhadra Jena</h6>
@@ -2064,7 +2062,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\akash.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\akash.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Akash Srivastava</h6>
@@ -2094,7 +2092,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\mayank.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\mayank.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Mayank Arora</h6>
@@ -2122,7 +2120,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\nitika.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\nitika.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Nitika Shrof</h6>
@@ -2153,7 +2151,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\sanjay.jpg" height=300px; alt="Card image cap" style="object-position: left;">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\sanjay.jpg" alt="Card image cap" style="object-position: left;">
 
                             <div class="card-body">
                               <h6 class="x">Sanjay Motwani</h6>
@@ -2181,7 +2179,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\vishav_.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\vishav_.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Visahw Kashyap</h6>
@@ -2212,7 +2210,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\anuja.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\anuja.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Anuja Raj Verma</h6>
@@ -2240,7 +2238,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\yukta.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\yukta.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Yukta Bagdi</h6>
@@ -2270,7 +2268,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\prasang.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\prasang.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Prasang Kumar</h6>
@@ -2298,7 +2296,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\ritish.png" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\ritish.png" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Ritish Dutt</h6>
@@ -2328,7 +2326,7 @@
                         <div class="service-card">
                           <div class="card">
 
-                            <img class="card-img-top" src="img\team2020\nischay.jpg" height=300px; alt="Card image cap">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img\team2020\nischay.jpg" alt="Card image cap">
 
                             <div class="card-body">
                               <h6 class="x">Nischay Gothwal</h6>
@@ -2381,7 +2379,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\shishir.jpg" height=300px; alt="Card image cap">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\shishir.jpg" alt="Card image cap">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Shishir Shahi</h6>
@@ -2410,7 +2408,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\swaraj.jpg" height=300px; alt="Card image cap">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\swaraj.jpg" alt="Card image cap">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Swaraj Prakash</h6>
@@ -2440,7 +2438,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\avi.jpg" height=300px; alt="Card image cap">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\avi.jpg" alt="Card image cap">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Avi Singh Raghuwanshi</h6>
@@ -2468,7 +2466,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\atharva.jpg" height=300px; alt="Card image cap">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\atharva.jpg" alt="Card image cap">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Atharva Wagle</h6>
@@ -2499,7 +2497,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\eknoor.jpg" height=300px; alt="Card image cap" style="object-position: left;">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\eknoor.jpg" alt="Card image cap" style="object-position: left;">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Eknoor Malhotra</h6>
@@ -2527,7 +2525,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\madhumita.jpg" height=300px; alt="Card image cap">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\madhumita.jpg" alt="Card image cap">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Madhumita Paul</h6>
@@ -2558,7 +2556,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\ayush.jpg" height=300px; alt="Card image cap">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\ayush.jpg" alt="Card image cap">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Ayush Jain</h6>
@@ -2586,7 +2584,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\kunal.jpg" height=300px; alt="Card image cap">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\kunal.jpg" alt="Card image cap">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Kunal Das </h6>
@@ -2616,7 +2614,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\shubham.jpg" height=300px; alt="Card image cap">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\shubham.jpg" alt="Card image cap">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Shubham Kendre</h6>
@@ -2644,7 +2642,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\tanmay.jpg" height=300px; alt="Card image cap">
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\tanmay.jpg" alt="Card image cap">
                                 
                                 <div class="card-body">
                                   <h6 class="x">Tanmay Das</h6>
@@ -2674,7 +2672,7 @@
                             <div class="service-card">
                               <div class="card">
                                 
-                                <img class="card-img-top" src="img\team\acellteam19\raman.jpg" height=300px; alt="Card image cap" >
+                                <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam19\raman.jpg" alt="Card image cap" >
                                 
                                 <div class="card-body">
                                   <h6 class="x">Raman Shaw</h6>
@@ -2702,7 +2700,7 @@
                             <div class="service-card">
                               <div class="card">
                                  <i class="fab fa-codepen" style='font-size:10rem;'></i> -->
-    <!-- <img class="card-img-top" src="img\team\acellteam18\harsh.jpg" height=300px; alt="Card image cap"> -->
+    <!-- <img loading="lazy" decoding="async" class="card-img-top" src="img\team\acellteam18\harsh.jpg" alt="Card image cap"> -->
 
     <!-- <div class="card-body">
                                   <h6 class="x">Harsh Yadav</h6>
@@ -3078,20 +3076,6 @@
     x: 200
   });
 
-  var arr = document.getElementsByClassName("x");
-  for (var i = 0; i < arr.length; i++) {
-
-    gsap.from(arr[i], {
-      scrollTrigger: {
-        trigger: arr[i],
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1.5,
-      x: -200
-    });
-
-  }
   var img_arr = document.getElementsByClassName("image");
   for (var i = 0; i < img_arr.length; i++) {
 
@@ -3114,6 +3098,166 @@
       pinSpacing: false
     });
   });
+</script>
+<script>
+(function () {
+  var accordion = document.getElementById("teamAccordion");
+  if (!accordion) return;
+
+  var storageKey = "sac-team-open-panel";
+  var panels = Array.prototype.slice.call(accordion.querySelectorAll(".accordion-collapse[id]"));
+  var savedPanelId = null;
+  var navigationEntry = window.performance.getEntriesByType("navigation")[0];
+  var isReload = navigationEntry && navigationEntry.type === "reload";
+
+  try {
+    savedPanelId = isReload ? window.sessionStorage.getItem(storageKey) : null;
+    if (!isReload) {
+      window.sessionStorage.removeItem(storageKey);
+    }
+  } catch (error) {
+    console.warn("Unable to restore the selected team year.", error);
+  }
+
+  try {
+    window.localStorage.removeItem(storageKey);
+  } catch (error) {
+    console.warn("Unable to clear the previous team year preference.", error);
+  }
+
+  var savedPanel = panels.find(function (panel) {
+    return panel.id === savedPanelId;
+  });
+
+  function setOpenPanel(panelId) {
+    panels.forEach(function (panel) {
+      var isOpen = panel.id === panelId;
+      panel.classList.toggle("show", isOpen);
+
+      var trigger = accordion.querySelector('[aria-controls="' + panel.id + '"]');
+      if (trigger) {
+        trigger.classList.toggle("collapsed", !isOpen);
+        trigger.setAttribute("aria-expanded", String(isOpen));
+      }
+    });
+  }
+
+  if (savedPanel) {
+    setOpenPanel(savedPanel.id);
+  }
+
+  var scrollAnimationFrame = null;
+  var previousScrollBehavior = "";
+  var scrollBehaviorChanged = false;
+
+  function restoreScrollBehavior() {
+    if (!scrollBehaviorChanged) {
+      return;
+    }
+
+    document.documentElement.style.scrollBehavior = previousScrollBehavior;
+    scrollBehaviorChanged = false;
+  }
+
+  function cancelScrollAnimation() {
+    if (scrollAnimationFrame !== null) {
+      window.cancelAnimationFrame(scrollAnimationFrame);
+      scrollAnimationFrame = null;
+    }
+
+    restoreScrollBehavior();
+  }
+
+  function scrollHeadingIntoView(trigger) {
+    var bounds = trigger.getBoundingClientRect();
+    var header = document.querySelector(".sac-header");
+    var margin = header && window.getComputedStyle(header).position === "fixed"
+      ? header.getBoundingClientRect().bottom + 12
+      : 12;
+    var startY = window.scrollY;
+    var targetY = startY;
+
+    if (bounds.top < margin) {
+      targetY += bounds.top - margin;
+    } else if (bounds.bottom > window.innerHeight - margin) {
+      targetY += bounds.bottom - (window.innerHeight - margin);
+    } else {
+      return;
+    }
+
+    targetY = Math.max(0, Math.min(targetY, document.documentElement.scrollHeight - window.innerHeight));
+    if (targetY === startY) {
+      return;
+    }
+
+    cancelScrollAnimation();
+    previousScrollBehavior = document.documentElement.style.scrollBehavior;
+    document.documentElement.style.scrollBehavior = "auto";
+    scrollBehaviorChanged = true;
+    var startTime = null;
+    var duration = Math.min(450, Math.max(200, Math.abs(targetY - startY) * 0.12));
+
+    function animateScroll(timestamp) {
+      if (startTime === null) {
+        startTime = timestamp;
+      }
+
+      var progress = Math.min((timestamp - startTime) / duration, 1);
+      var easedProgress = 1 - Math.pow(1 - progress, 3);
+      window.scrollTo(0, startY + (targetY - startY) * easedProgress);
+
+      if (progress < 1) {
+        scrollAnimationFrame = window.requestAnimationFrame(animateScroll);
+      } else {
+        scrollAnimationFrame = null;
+        restoreScrollBehavior();
+      }
+    }
+
+    scrollAnimationFrame = window.requestAnimationFrame(animateScroll);
+  }
+
+  window.addEventListener("wheel", cancelScrollAnimation, { passive: true });
+  window.addEventListener("touchstart", cancelScrollAnimation, { passive: true });
+  window.addEventListener("keydown", cancelScrollAnimation);
+
+  panels.forEach(function (panel) {
+    panel.addEventListener("show.bs.collapse", function () {
+      cancelScrollAnimation();
+
+      try {
+        window.sessionStorage.setItem(storageKey, panel.id);
+      } catch (error) {
+        console.warn("Unable to save the selected team year.", error);
+      }
+    });
+
+    panel.addEventListener("shown.bs.collapse", function () {
+      var trigger = accordion.querySelector('[aria-controls="' + panel.id + '"]');
+      if (!trigger) {
+        return;
+      }
+
+      scrollHeadingIntoView(trigger);
+    });
+  });
+
+  window.addEventListener("pageshow", function (event) {
+    if (!event.persisted) {
+      return;
+    }
+
+    cancelScrollAnimation();
+
+    try {
+      window.sessionStorage.removeItem(storageKey);
+    } catch (error) {
+      console.warn("Unable to clear the selected team year.", error);
+    }
+
+    setOpenPanel("collapseTeam2026");
+  });
+})();
 </script>
 </body>
 

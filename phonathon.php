@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Students' Alumni Cell | Phonathon</title>
-    <link rel="stylesheet" href="css/phonathon.css">
+    <link rel="stylesheet" href="css/phonathon.css?v=2">
     <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
 
     <!--FONT AWESOME-->
@@ -22,17 +22,7 @@
 
 <body>
     <?php include 'navbar.php' ?>
-    <div class="header" style="background-image: url(img/phonathon2019.webp);background-size: cover;background-position: center">
-        <div class="container text-center">
-            <div class="row">
-                <div class="col-md-7 col-sm-12  text-white">
-                    <h1 style="text-align: left;"></h1>
-                    <!--spacing for any headimg if needed-->
-                    <h6 style="text-align: left;"></h6>
-                </div>
-            </div>
-        </div>
-    </div>
+    <img class="page-hero-image" src="img/phonathon2019.webp" alt="Phonathon banner">
     <script>
         gsap.registerPlugin(ScrollTrigger);
         gsap.from(".gsapx", {
@@ -154,7 +144,7 @@
                                 aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="height:0.4rem;"></div>
                         </div>
                         <br>
-                        <div id="carouselExampleIndicators2" class="carousel slide" data-ride="carousel">
+                        <div id="carouselExampleIndicators2" class="carousel slide" data-ride="carousel" data-mobile-card-selector=".row > .col-12.col-sm-6">
                             <ol class="carousel-indicators">
                                 <li data-target="#carouselExampleIndicators2" data-slide-to="0" class="active"></li>
                                 <li data-target="#carouselExampleIndicators2" data-slide-to="1"></li>
@@ -286,6 +276,7 @@
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
         integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous">
         </script>
+    <script src="js/mobile-single-card-carousel.js?v=2"></script>
     <script src="js/SAMP.js"></script>
     <script>
         $("#one,#two,#three,#four").each(function () {

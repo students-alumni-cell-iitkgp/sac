@@ -7,7 +7,7 @@
   <title>Students' Alumni Cell | Myimprint</title>
   <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
 
-  <link rel="stylesheet" type="text/css" href="css/imprint.css?v=3">
+  <link rel="stylesheet" type="text/css" href="css/imprint.css?v=4">
    <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
 </head>
 

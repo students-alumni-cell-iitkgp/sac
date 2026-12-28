@@ -5,6 +5,11 @@
    Strictly CSS-only harmonisation without modifying any other PHP files.
    ========================================================================== */
 
+:root {
+  --sac-font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --sac-font-body: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
 html {
   background-color: var(--sac-page-bg);
 }
@@ -13,7 +18,44 @@ body {
   background-color: var(--sac-page-bg) !important;
   background-image: none !important;
   color: var(--sac-text) !important;
+  font-family: var(--sac-font-body) !important;
+  -webkit-font-smoothing: antialiased;
   padding-top: var(--sac-header-height) !important;
+}
+
+/* Match homepage typography across all inner pages without affecting icon fonts */
+body main,
+body section,
+body .panel,
+body .card,
+body .card-body,
+body .accordion-button,
+body .accordion-body,
+body .modal-content,
+body .jumbotron,
+body .list-group-item,
+body p:not(.sac-header *):not(.sac-footer *),
+body li:not(.sac-header *):not(.sac-footer *),
+body td,
+body th,
+body label:not(.sac-header *),
+body input:not(.sac-header *),
+body select:not(.sac-header *),
+body textarea:not(.sac-header *),
+body button:not(.sac-header *):not(.fa):not(.fas):not(.far):not(.fab):not(.fal):not([class*="fa-"]),
+body .btn:not(.sac-header *),
+body a:not(.sac-header *):not(.fa):not(.fas):not(.far):not(.fab):not(.fal):not([class*="fa-"]):not(.socicon),
+body h3:not(.sac-header *):not(.sac-footer *),
+body h4:not(.sac-header *):not(.sac-footer *),
+body h5:not(.sac-header *):not(.sac-footer *),
+body h6:not(.sac-header *):not(.sac-footer *) {
+  font-family: var(--sac-font-body) !important;
+}
+
+body h1:not(.sac-header *):not(.sac-footer *),
+body h2:not(.sac-header *):not(.sac-footer *) {
+  font-family: var(--sac-font-display) !important;
+  letter-spacing: 0.02em;
 }
 
 /* Always ensure fixed navbar cannot be overridden or clipped by legacy CSS */
@@ -131,6 +173,38 @@ section,
   background-color: var(--sac-surface) !important;
   color: var(--sac-text) !important;
   border-color: var(--sac-border) !important;
+}
+
+:root[data-theme="dark"] .btn-outline-primary {
+  color: #93c5fd !important;
+  border-color: #60a5fa !important;
+}
+
+:root[data-theme="dark"] .btn-outline-primary:hover,
+:root[data-theme="dark"] .btn-outline-primary:focus,
+:root[data-theme="dark"] .btn-outline-primary:active,
+:root[data-theme="dark"] .btn-outline-dark:hover,
+:root[data-theme="dark"] .btn-outline-dark:focus,
+:root[data-theme="dark"] .btn-outline-dark:active {
+  color: #0b1220 !important;
+  background-color: #93c5fd !important;
+  border-color: #93c5fd !important;
+}
+
+:root[data-theme="dark"] .btn-outline-secondary {
+  color: #cbd5e1 !important;
+  border-color: #94a3b8 !important;
+}
+
+:root[data-theme="dark"] .btn-outline-dark {
+  color: #dce4ee !important;
+  border-color: #94a3b8 !important;
+}
+
+:root[data-theme="dark"] .btn-dark {
+  color: #f8fafc !important;
+  background-color: #334155 !important;
+  border-color: #64748b !important;
 }
 
 /* Crisp natural light-theme colours matching homepage */

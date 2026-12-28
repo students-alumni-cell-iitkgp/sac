@@ -146,12 +146,11 @@ header .container .col-md-7 p {
 main{
   background: #ff512f;
   /* fallback for old browsers */
-  /* background-attachment: fixed;*/
-  background: url(../img/yearbook/main-building-with-stars.webp);
- 
-  background-size: cover;
+  background-image: url(../img/yearbook/main-building-with-stars.webp);
+  background-color: #ff512f;
+  background-size: contain;
   background-position: bottom;
-  
+  background-repeat: no-repeat;
 
   /* background-position: bottom; */
 }

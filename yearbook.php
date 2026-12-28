@@ -5,8 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Students' Alumni Cell | Yearbook</title>
-    <link rel="stylesheet" href="css/yearbook.css?v=2">
-    <link rel="stylesheet" href="css/SAM_mobile-style.css">
+    <link rel="stylesheet" href="css/yearbook.css?v=3">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
 
     <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
@@ -119,6 +118,15 @@
         .swiper-slide:not(.swiper-slide-active):not(.swiper-slide-prev):not(.swiper-slide-next) {
             opacity: 0;
             transform: scale(0.8);
+        }
+
+        @media screen and (max-width: 767.98px) {
+            .swiper-slide-prev,
+            .swiper-slide-next {
+                visibility: hidden;
+                opacity: 0;
+                pointer-events: none;
+            }
         }
 
         @media screen and (max-width: 426px) {

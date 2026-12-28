@@ -7,22 +7,26 @@
 
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
 	<title>Students' Alumni Cell | Annual Alumni Meet</title>
-	<link rel="stylesheet" type="text/css" href="css/AAM.css?v=2">
+	<link rel="stylesheet" type="text/css" href="css/AAM.css?v=4">
 	<script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
 	<link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@200&display=swap" rel="stylesheet">
 	<style type="text/css">
 		.img {
 			background-image: url('img/AAM-Web-Cover-Stretched-new-71-72.webp');
-			background-size: cover;
+			background-size: contain;
+			background-position: center;
+			background-repeat: no-repeat;
+			height: auto;
+			aspect-ratio: 1440 / 665;
 		}
 
 		.padding {
-			padding: 5rem 9rem;
+			padding: clamp(2rem, 5vw, 4rem) clamp(1rem, 5vw, 3rem);
 		}
 
 		.c {
-			margin-left: 23px;
-			margin-right: 80px;
+			margin-left: clamp(0.5rem, 3vw, 1.5rem);
+			margin-right: clamp(0.5rem, 3vw, 1.5rem);
 			color: darkblue;
 			font-weight: bold;
 		}
@@ -41,7 +45,7 @@
 			</div>
 		</header>
 	</section>
-	<section class="section-2 pt-0" style="padding-bottom:10rem;">
+	<section class="section-2 pt-0" style="padding-bottom:clamp(2rem, 4vw, 4rem);">
 		<div class="padding">
 			<div class="row">
 

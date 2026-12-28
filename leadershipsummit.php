@@ -22,15 +22,18 @@
   <style>
     .img{
 	   background-image:url(img/summit1.webp);
-	   background-size:cover;
-       height:600px;
+	   background-size:contain;
+       background-position:center;
+       background-repeat:no-repeat;
+       width:100%;
+       height:auto;
+       aspect-ratio:4096 / 1365;
    }
    
 
    @media only screen and (max-width:500px){
 
    .img{
-	  height:300px;
 	  margin-bottom:0px;
    }
 
@@ -91,7 +94,7 @@
       </div>
     </section>
     
-    <div id="carouselExampleControls" class="carousel slide" data-ride="carousel" data-pause="hover">
+    <div id="carouselExampleControls" class="carousel slide" data-ride="carousel" data-pause="hover" data-mobile-card-selector=".row > .image">
       <div class="carousel-inner">
         
         <div class="carousel-item active">
@@ -379,6 +382,7 @@
     <!-- 	Footer end	 -->
 	  <!-- <?php include 'preloader.php' ?> -->
 
+    <script src="js/mobile-single-card-carousel.js?v=2"></script>
     <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
     <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
     <script>

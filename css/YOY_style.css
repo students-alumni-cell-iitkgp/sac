@@ -1,5 +1,4 @@
-@import url("https://fonts.googleapis.com/css?family=Acme|Lobster|Patua+One|Rubik|Sniglet");
-@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap");
 /* 
 * {
   box-sizing: border-box;
@@ -27,10 +26,10 @@ section {
 }
 
 :root {
-  --Sniglet-font: "Sniglet", cursive;
-  --Rubik: "Rubik", cursive;
-  --Patua: "Patua One", cursive;
-  --Lobster: "lobster", cursive;
+  --Sniglet-font: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --Rubik: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --Patua: "Cinzel", Georgia, "Times New Roman", serif;
+  --Lobster: "Cinzel", Georgia, "Times New Roman", serif;
   --light-black: #2e2c2caf;
   --bggradient: linear-gradient(to bottom, #3fcef1, #e9e3e3);
   --light-gray: rgba(255, 255, 255, 0.877);
@@ -348,4 +347,127 @@ header .container .col-md-7 p {
 
 .section-3 .card:hover .card-text{
     top: 80px;
+}
+
+/* ==========================================================================
+   Mobile-Only Card Sizing & Spacing Fix (<= 767.98px)
+   Desktop (> 767.98px) remains completely untouched.
+   ========================================================================== */
+@media (max-width: 767.98px) {
+    .section-3 {
+        padding: 1.5rem 0 2rem;
+    }
+
+    #inam .carousel-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        align-items: stretch;
+    }
+
+    #inam .carousel-inner::after {
+        display: none;
+    }
+
+    #inam .carousel-inner > .carousel-item {
+        grid-area: 1 / 1;
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+        float: none !important;
+        width: 100%;
+        height: 100%;
+        margin-right: 0 !important;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: none !important;
+        transition: opacity 0.28s ease !important;
+    }
+
+    #inam .carousel-inner > .carousel-item.active,
+    #inam .carousel-inner > .carousel-item-next.carousel-item-left,
+    #inam .carousel-inner > .carousel-item-prev.carousel-item-right {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        z-index: 2;
+    }
+
+    #inam .carousel-inner > .carousel-item-next:not(.carousel-item-left),
+    #inam .carousel-inner > .carousel-item-prev:not(.carousel-item-right) {
+        opacity: 0;
+        visibility: visible;
+        pointer-events: none;
+        z-index: 2;
+    }
+
+    #inam .carousel-inner > .active.carousel-item-left,
+    #inam .carousel-inner > .active.carousel-item-right {
+        opacity: 0;
+        visibility: visible;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    #inam .carousel-item .container > .row {
+        justify-content: center;
+    }
+
+    #inam .carousel-item .container > .row > .col-sm-12 {
+        display: flex;
+        justify-content: center;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    #inam .card {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 230px;
+        height: 100% !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        border-radius: 10px;
+        box-shadow: 0 6px 18px rgba(15, 23, 42, 0.14);
+    }
+
+    #inam .card-img-top {
+        width: 100%;
+        aspect-ratio: 3 / 4;
+        height: auto !important;
+        object-fit: cover;
+        display: block;
+    }
+
+    #inam .card-body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3.75rem;
+        padding: 0.65rem 0.75rem !important;
+        text-align: center;
+    }
+
+    #inam .card-title {
+        font-size: 0.92rem !important;
+        line-height: 1.3 !important;
+        margin: 0;
+    }
+
+    #inam .carousel-control-prev,
+    #inam .carousel-control-next {
+        width: 2.5rem;
+        padding-left: 0 !important;
+    }
+
+    #inam .carousel-control-prev-icon,
+    #inam .carousel-control-next-icon {
+        width: 1.25rem;
+        height: 1.25rem;
+        background-size: 100%;
+    }
 }

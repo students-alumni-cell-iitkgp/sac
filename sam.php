@@ -30,15 +30,18 @@
   <style>
     .img{
 	   background-image:url(img/sam3.webp);
-	   background-size:cover;
-       height:600px;
+	   background-size:contain;
+       background-position:center;
+       background-repeat:no-repeat;
+       width:100%;
+       height:auto;
+       aspect-ratio:1200 / 400;
    }
    
 
    @media only screen and (max-width:500px){
 
    .img{
-	  height:300px;
 	  margin-bottom:0px;
    }
 

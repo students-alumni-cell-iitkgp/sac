@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Students' Alumni Cell | Yearnings of Yore</title>
-    <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="img/favicon_io/Logo2.2.ico" type="image/x-icon" />
 
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
         integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous" />
@@ -16,8 +16,7 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js"></script>
-    <link rel="stylesheet" href="css/YOY_style.css?v=5" />
-    <link rel="stylesheet" href="css/SAM_mobile-style.css">
+    <link rel="stylesheet" href="css/YOY_style.css?v=10" />
 </head>
 <body>
     <?php include 'navbar.php' ?>
@@ -67,7 +66,7 @@
                 <br>
                 <div class="row">
                     <div class="col-sm-12">
-                        <div id="inam" class="carousel slide" data-ride="carousel" data-interval="false">
+                        <div id="inam" class="carousel slide" data-ride="carousel" data-interval="false" data-mobile-card-selector=".container > .row > .col-sm-12.col-lg-4">
                             <div class="carousel-inner">
 
                                 <div class="carousel-item active">
@@ -78,7 +77,7 @@
                                                 <div class="card" style="height: 100% !important;"> <a
                                                         href="https://drive.google.com/file/d/1Ib9PzF_ttWVSwzMOlGlwZ7OfTxI5CUqM/view?usp=sharing"
                                                         target="_blank" style="color: black"> <img
-                                                            src="img\yoy\YOY2026.jpg" class="card-img-top"></a>
+                                                            src="img/yoy/YOY2026.jpg" class="card-img-top"></a>
                                                     <div class="card-body">
                                                         <h4 class="card-title"> <a
                                                                 href="https://drive.google.com/file/d/1Ib9PzF_ttWVSwzMOlGlwZ7OfTxI5CUqM/view?usp=sharing"
@@ -113,7 +112,7 @@
                                                             src="img/yoy/yoy23.webp" class="card-img-top"></a>
                                                     <div class="card-body">
                                                         <h4 class="card-title"> <a
-                                                                href="https://drive.google.com/file/d/1ev5JlYWSK8FgCzsRp3fVH3S1jRcbxXsJ/view?ts=632df1d7"
+                                                                href="https://drive.google.com/file/d/19uqf_cA5LmSar7CuXX_CLqAUipBUJFpj/view"
                                                                 target="_blank" style="color: black">Yearnings Of Yore
                                                                 2023....</a></h4>
 
@@ -333,6 +332,7 @@
 
     <?php include 'footer.php' ?>
     <!-- <?php include 'preloader.php' ?> -->
+    <script src="js/mobile-single-card-carousel.js?v=2"></script>
     <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
     <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
     <script>

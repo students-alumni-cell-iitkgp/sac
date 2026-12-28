@@ -1,0 +1,52 @@
+@media (max-width: 767.98px) {
+  body :is(h1, h2, h3, h4, h5, h6):not(.sac-header *):not(.sac-footer *) {
+    line-height: 1.2 !important;
+  }
+
+  body :is(h1):not(.sac-header *):not(.sac-footer *),
+  body section:is(.section-1, .section-2, .section-3, .section-4)
+    .row .col-md-12 .panel h1,
+  body main :is(.section-1, .section-2, .section-3, .section-4) h1,
+  body section.section-2 h1.one,
+  body header h1:not(.sac-header *) {
+    font-size: clamp(1.5rem, 7vw, 2rem) !important;
+  }
+
+  body :is(h2):not(.sac-header *):not(.sac-footer *) {
+    font-size: clamp(1.3rem, 6vw, 1.75rem) !important;
+  }
+
+  body :is(h3):not(.sac-header *):not(.sac-footer *) {
+    font-size: clamp(1.15rem, 5vw, 1.5rem) !important;
+  }
+
+  body :is(h4, h5, h6):not(.sac-header *):not(.sac-footer *) {
+    font-size: clamp(1rem, 4.6vw, 1.25rem) !important;
+  }
+
+  body p:not(.sac-header *):not(.sac-footer *),
+  body li:not(.sac-header *):not(.sac-footer *) {
+    font-size: clamp(0.8125rem, 3.6vw, 0.9rem) !important;
+    line-height: 1.5 !important;
+  }
+
+  body button:not(.sac-header *),
+  body .btn:not(.sac-header *),
+  body input:not(.sac-header *),
+  body select:not(.sac-header *),
+  body textarea:not(.sac-header *) {
+    font-size: clamp(0.8125rem, 3.6vw, 0.9rem) !important;
+  }
+
+  body .accordion-button:not(.sac-header *) {
+    font-size: clamp(0.8125rem, 3.6vw, 0.9rem) !important;
+    line-height: 1.2 !important;
+    min-height: 44px;
+    padding: 0.65rem 1rem !important;
+  }
+
+  body .panel:not(.sac-header *),
+  body .card-body:not(.sac-header *) {
+    padding: clamp(0.75rem, 4vw, 1rem) !important;
+  }
+}

@@ -104,9 +104,16 @@ section {
 }
 .header {
   /* fallback for old browsers */
-  background-size: cover;
+  background-size: contain;
+  background-repeat: no-repeat;
   background-position: center;
   
+}
+
+.page-hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .header .container .col-md-7 {

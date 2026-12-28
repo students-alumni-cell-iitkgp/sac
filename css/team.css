@@ -232,10 +232,10 @@ main {
   -moz-transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 0.1);
   -o-transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 0.1);
   transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 0.1);
-  margin-bottom: 10%;
+  margin: 0 auto 10%;
   width: 70%;
   position: relative;
-  left: 4rem;
+  left: auto;
 }
 
 .service-card:hover {
@@ -251,6 +251,18 @@ main {
 .card-img-top {
   object-fit: cover;
   object-position: top;
+}
+
+.service-card .card-img-top {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+#teamAccordion .accordion-collapse.collapsing {
+  transition: height 0.2s ease-out;
 }
 
 .contact-icon {
@@ -317,6 +329,12 @@ main {
 
 .accordion-button:focus{
   box-shadow: none !important;
+}
+
+@media (max-width: 767.98px) {
+  .service-card {
+    width: 85%;
+  }
 }
 /* .accordion-button:not(.collapsed){
   color: #000000;

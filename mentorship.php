@@ -12,7 +12,7 @@
     <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
         integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
     <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
-    <link rel="stylesheet" href="css/SAMP_style.css?v=2" />
+    <link rel="stylesheet" href="css/SAMP_style.css?v=3" />
     <link rel="stylesheet" href="css/SAMP_mobile-style.css">
     <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon">
     <style>
@@ -43,17 +43,7 @@
 <body>
     <?php include 'navbar.php' ?>
     <header>
-        <div class="container text-center">
-            <div class="row">
-                <div class="col-md-7 col-sm-12  text-white">
-
-                    <h1></h1>
-                    
-                    <h1 style="text-align: left;"></h1>
-
-                </div>
-            </div>
-        </div>
+        <img class="page-hero-image" src="img/mentorship.webp" alt="Students and alumni during a mentorship session">
     </header>
 
     <main>

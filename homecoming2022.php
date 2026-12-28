@@ -7,13 +7,17 @@
   <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
 
   <title>Students' Alumni Cell | Homecoming</title>
-  <link rel="stylesheet" type="text/css" href="css/homecoming.css">
+  <link rel="stylesheet" type="text/css" href="css/homecoming.css?v=7">
   <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@200&display=swap" rel="stylesheet">
   <style type="text/css">
    .img{
 	   background-image:url(img/hc22.jpg);
-	   background-size:cover;
-	   height:700px
+	   background-size:contain;
+       background-position:center;
+       background-repeat:no-repeat;
+       width:100%;
+       height:auto;
+       aspect-ratio:3236 / 1295;
    }
    .padding{
 	   padding:0 9rem;
@@ -28,12 +32,11 @@
 	   padding:0 1rem;
    } 
    .img{
-	  height:330px;
 	  margin-bottom:0px;
    }
    .section-2{
-	   margin-top:-250px;
-	   margin-bottom:-100px;
+	   margin-top:0;
+	   margin-bottom:0;
    }
    .marleft{
 	margin-left:2.5rem;
@@ -41,7 +44,7 @@
    }
   </style>
 </head>
-<body>
+<body class="homecoming-page">
 <section class="section-1">
       <?php include'navbar.php' ?>
     <header>
@@ -51,13 +54,13 @@
   </section>
   
 
-    <section class="section-2 pt-0 pe-1" style="padding-bottom:10rem;">
+    <section class="section-2 pe-1 homecoming-about">
 	<div class="container-fluid" >
 		<div class="row">
 			<div class="col-md-7">
 				<h1 class="one">ABOUT US</h1>
 				<div class="row">
-					<div class="col-md-10 ml-4 col-12 ml-1 justify-content-left">
+					<div class="col-md-10 col-12">
 				<p class="pt-3 x">
 				We live our day to day lives oblivious to the beauty that surrounds us and by the time we do realise what
 				exactly it is that we've been blessed with, it's generally too late. However when the good ol' days call

@@ -897,7 +897,7 @@ function sac_icon($name, $size = 18) {
     </script>
 
     <!-- Isolated Homepage Stylesheet -->
-    <link rel="stylesheet" href="css/sac-home.css?v=9">
+    <link rel="stylesheet" href="css/sac-home.css?v=13">
 </head>
 <body class="sac-home">
     <a class="sac-skip-link" href="#main-content">Skip to main content</a>
