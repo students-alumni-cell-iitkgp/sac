@@ -553,6 +553,8 @@
                   <li data-target="#alumniArchiveCarousel" data-slide-to="4" aria-label="Slide 5"></li>
                   <li data-target="#alumniArchiveCarousel" data-slide-to="5" aria-label="Slide 6"></li>
                   <li data-target="#alumniArchiveCarousel" data-slide-to="6" aria-label="Slide 7"></li>
+                  <li data-target="#alumniArchiveCarousel" data-slide-to="7" aria-label="Slide 8"></li>
+                  <li data-target="#alumniArchiveCarousel" data-slide-to="8" aria-label="Slide 9"></li>
                 </ol>
                 <div class="carousel-inner">
                   <div class="carousel-item active">
@@ -645,7 +647,7 @@
                   <div class="carousel-item">
                     <h4 class="talk-slide-title">Speakers from McKinsey &amp; Company</h4>
                     <div class="row talk-grid">
-                      <div class="col-12 col-sm-6 col-md-4">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/aditya_agarwal.webp" alt="Aditya Agarwal" loading="lazy">
@@ -656,7 +658,7 @@
                           </div>
                         </article>
                       </div>
-                      <div class="col-12 col-sm-6 col-md-4">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/abhishek_narain.webp" alt="Abhishek Narain" loading="lazy">
@@ -667,7 +669,7 @@
                           </div>
                         </article>
                       </div>
-                      <div class="col-12 col-sm-6 col-md-4">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/jitesh_khanna.webp" alt="Jitesh Khanna" loading="lazy">
@@ -678,7 +680,12 @@
                           </div>
                         </article>
                       </div>
-                      <div class="col-12 col-sm-6 col-md-4">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <h4 class="talk-slide-title">Speakers from McKinsey &amp; Company</h4>
+                    <div class="row talk-grid">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/amit_gupta.webp" alt="Amit Gupta" loading="lazy">
@@ -689,7 +696,7 @@
                           </div>
                         </article>
                       </div>
-                      <div class="col-12 col-sm-6 col-md-4">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/kanakvi_aggarwal.webp" alt="Kanakvi Aggarwal" loading="lazy">
@@ -705,7 +712,7 @@
                   <div class="carousel-item">
                     <h4 class="talk-slide-title">Speakers from Boston Consulting Group</h4>
                     <div class="row talk-grid">
-                      <div class="col-12 col-sm-6 col-md-4">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/Saumyata.webp" alt="Saumyata Khandelwala" loading="lazy">
@@ -715,7 +722,7 @@
                           </div>
                         </article>
                       </div>
-                      <div class="col-12 col-sm-6 col-md-4">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/Pallav.webp" alt="Pallav Bhutani" loading="lazy">
@@ -725,7 +732,7 @@
                           </div>
                         </article>
                       </div>
-                      <div class="col-12 col-sm-6 col-md-4">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/Divyam.webp" alt="Divyam Sharma" loading="lazy">
@@ -735,7 +742,12 @@
                           </div>
                         </article>
                       </div>
-                      <div class="col-12 col-sm-6 col-md-4">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <h4 class="talk-slide-title">Speakers from Boston Consulting Group</h4>
+                    <div class="row talk-grid">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/Anusha.webp" alt="Anusha Sharan" loading="lazy">
@@ -745,7 +757,7 @@
                           </div>
                         </article>
                       </div>
-                      <div class="col-12 col-sm-6 col-md-4">
+                      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                         <article class="speaker-card">
                           <div class="speaker-card-media">
                             <img src="img/guest-lecture/Pranjali.webp" alt="Pranjali Rastogi" loading="lazy">
@@ -1017,11 +1029,11 @@
                 <div class="progress-bar progress-bar-purple" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
               <div class="row video-grid">
-                <div class="col-12 col-md-6 col-lg-4">
+                <!-- <div class="col-12 col-md-6 col-lg-4">
                   <div class="video-card">
                     <iframe src="https://drive.google.com/file/d/1Qtk0vtIcwo8Hd3vYCbPkCxIPDdTyzcm3/preview?usp=sharing" title="Alumni Talk video 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                   </div>
-                </div>
+                </div> -->
                 <div class="col-12 col-md-6 col-lg-4">
                   <div class="video-card">
                     <iframe src="https://youtube.com/embed/JVKgACVJfxI" title="Alumni Talk video 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

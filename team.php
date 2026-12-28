@@ -78,6 +78,25 @@
                         </div>
                       </div>
                     </div>
+                    <div class="row justify-content-center">
+                      <div class="col-12 col-sm-6 align-items-center">
+                        <div class="service-card" style="left:0;margin-left:auto;margin-right:auto;">
+                          <div class="card">
+                            <img loading="lazy" decoding="async" class="card-img-top" src="img/team2026/201863.jpg" style="object-position:50% 49%;" alt="Chenelli Sai Bhargav">
+                            <div class="card-body">
+                              <h6 class="x">Chenelli Sai Bhargav</h6>
+                              <p class="x">Coordinator, Public Relations and Sponsorship</p>
+                              <div class="row">
+                                  <div class="col-3"><a href="https://www.facebook.com/saibhargav.chennelli" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook for Chenelli Sai Bhargav"><i class="contact-icon fab fa-facebook"></i></a></div>
+                                  <div class="col-3"><a href="https://www.linkedin.com/in/saibhargav-chenelli-7aa994325/?isSelfProfile" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn for Chenelli Sai Bhargav"><i class="contact-icon fab fa-linkedin-in"></i></a></div>
+                                  <div class="col-3"><a href="mailto:saibhargavchennelli@gmail.com" class="contact-link"  aria-label="Email for Chenelli Sai Bhargav"><i class="contact-icon fas fa-envelope"></i></a></div>
+                                  <div class="col-3"><a href="tel:+917330817420" class="contact-link" title="+91 7330817420" aria-label="Phone for Chenelli Sai Bhargav: +91 7330817420"><i class="contact-icon fas fa-phone"></i></a></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
                     <div class="row">
                       <div class="col-12 col-sm-6 align-items-center">
                         <div class="service-card">
@@ -108,25 +127,6 @@
                                   <div class="col-3"><a href="https://www.linkedin.com/in/thilak-r-047996333" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn for Thilak R"><i class="contact-icon fab fa-linkedin-in"></i></a></div>
                                   <div class="col-3"><a href="mailto:thilak.rk06@gmail.com" class="contact-link"  aria-label="Email for Thilak R"><i class="contact-icon fas fa-envelope"></i></a></div>
                                   <div class="col-3"><a href="tel:+918951256626" class="contact-link"  aria-label="Phone for Thilak R"><i class="contact-icon fas fa-phone"></i></a></div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="row justify-content-center">
-                      <div class="col-12 col-sm-6 align-items-center">
-                        <div class="service-card" style="left:0;margin-left:auto;margin-right:auto;">
-                          <div class="card">
-                            <img loading="lazy" decoding="async" class="card-img-top" src="img/team2026/201863.jpg" style="object-position:50% 49%;" alt="Chenelli Sai Bhargav">
-                            <div class="card-body">
-                              <h6 class="x">Chenelli Sai Bhargav</h6>
-                              <p class="x">Coordinator</p>
-                              <div class="row">
-                                  <div class="col-3"><a href="https://www.facebook.com/saibhargav.chennelli" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook for Chenelli Sai Bhargav"><i class="contact-icon fab fa-facebook"></i></a></div>
-                                  <div class="col-3"><a href="https://www.linkedin.com/in/saibhargav-chenelli-7aa994325/?isSelfProfile" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn for Chenelli Sai Bhargav"><i class="contact-icon fab fa-linkedin-in"></i></a></div>
-                                  <div class="col-3"><a href="mailto:saibhargavchennelli@gmail.com" class="contact-link"  aria-label="Email for Chenelli Sai Bhargav"><i class="contact-icon fas fa-envelope"></i></a></div>
-                                  <div class="col-3"><a href="tel:+917330817420" class="contact-link" title="+91 7330817420" aria-label="Phone for Chenelli Sai Bhargav: +91 7330817420"><i class="contact-icon fas fa-phone"></i></a></div>
                               </div>
                             </div>
                           </div>
