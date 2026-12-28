@@ -2,6 +2,9 @@
 <head>
   <title>Gallery</title>
   <style type="text/css">
+    .materialboxed {
+        object-fit: cover;
+    }
 
   @media only screen and (max-width: 1350px) {
 

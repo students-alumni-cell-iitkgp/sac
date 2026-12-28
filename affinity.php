@@ -19,8 +19,6 @@
     <!--<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
         integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-	        <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-        <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
   <style>
     	.section-1 .row .col-md-12 .panel {
         box-shadow: 0px 25px 42px rgba(0, 0, 0, 0.2);
@@ -38,6 +36,7 @@
 <style>
   .card-img-top{
     height: 286px;
+    object-fit: contain;
   }
 </style>
 <body>
@@ -192,7 +191,7 @@
                         
                         <ul style="font-size: 0.8rem; text-align: left;  text-align: justify; text-justify: inter-word;padding-left:1rem">
                           <li style="text-align: justify; text-justify: inter-word;">Visit Boult Audio website and add your desired products to your cart.</li>
-                          <li>Visit Your Cart by clicking on the top right corner and then click on ‘Proceed to Checkout’</li>
+                          <li>Visit Your Cart by clicking on the top right corner and then click on â€˜Proceed to Checkoutâ€™</li>
                           <li>Add your institute email id (e.g xyz@kgpian.iitkgp.ac.in or xyz@iitkgp.ac.in ) and enter the code IITKGP15BA </li>
                         </ul>
                         <a href='https://www.boultaudio.com/' target='_blank'>CLICK HERE</a>
@@ -354,92 +353,6 @@
         <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
             integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous">
             </script>
-  <script>
-  	$( "#one,#two,#three").each(function( ) {
-   $(this).addClass("progress-bar-purple");
-});
-    gsap.from('header', { opacity: 0, duration: 1 })
-    gsap.from('header h1', { opacity: 0, duration: 2, x: -200 })
-    gsap.from('header h6', { opacity: 0, duration: 2, x: -500 })
-
-    gsap.registerPlugin(ScrollTrigger);
-
-    gsap.from('.nav-item', {
-      scrollTrigger: {
-        trigger: '.nav-item',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1,
-      x: -200
-    });
-
-
-    gsap.from('.section-1 h1', {
-      scrollTrigger: {
-        trigger: '.section-1 h1',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1,
-      x: -200
-    });
-
-    gsap.from('.section-1 p', {
-      scrollTrigger: {
-        trigger: '.section-1 p',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 2.0,
-    });
-
-    gsap.from('.section-1 img', {
-      scrollTrigger: {
-        trigger: '.section-1 img',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1.5,
-      x: 200
-    });
-
-    var arr = document.getElementsByClassName("x");
-    for (var i = 0; i < arr.length; i++) {
-
-      gsap.from(arr[i], {
-        scrollTrigger: {
-          trigger: arr[i],
-          toggleActions: "play none none none"
-        },
-        opacity: 0,
-        duration: 1.5,
-        x: -200
-      });
-
-    }
-    var img_arr = document.getElementsByClassName("image");
-    for (var i = 0; i < img_arr.length; i++) {
-
-      gsap.from(img_arr[i], {
-        scrollTrigger: {
-          trigger: img_arr[i],
-          start: "top center",
-          toggleActions: "play none none none",
-        },
-        opacity: 0,
-        duration: 1.5,
-      });
-
-    }
-    gsap.utils.toArray('#panel').forEach((panel, i) => {
-      ScrollTrigger.create({
-        trigger: panel,
-        start: "top top",
-        pin: true,
-        pinSpacing: false
-      });
-    });
-  </script>
+  <script>$("#one,#two,#three").addClass("progress-bar-purple");</script>
 </body>
 </html>

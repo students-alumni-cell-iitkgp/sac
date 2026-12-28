@@ -2,6 +2,10 @@
     <head>
         <title>Gallery</title>
         <style type="text/css">
+            .materialboxed {
+                object-fit: cover;
+            }
+
             @media only screen and (max-width: 1350px) {
             .normal{
             margin: 10px;
@@ -81,19 +85,19 @@
                 <br>
                 <div class="row">
                     <div class="col l6 offset-m1 m5 s12">
-                        <img class="materialboxed normal bigg" src="img/sam/kolkata19/7.jpg" width="100%" height="420">
+                        <img class="materialboxed normal bigg" src="img/sam/kolkata19/7.webp" width="100%" height="420">
                     </div>
                     <div class="col l3 m5 s12">
-                        <img class="materialboxed normal" src="img/sam/kolkata19/4.jpg" width="100%" height="200">
+                        <img class="materialboxed normal" src="img/sam/kolkata19/4.webp" width="100%" height="200">
                     </div>
                     <div class="col l3 m4 s12">
-                        <img class="materialboxed normal" src="img/sam/kolkata19/5.jpg" width="100%" height="200">
+                        <img class="materialboxed normal" src="img/sam/kolkata19/5.webp" width="100%" height="200">
                     </div>
                     <div class="col l3 m4 s12" id="top">
-                        <img class="materialboxed normal" src="img/sam/kolkata19/1.jpg" width="100%" height="200">
+                        <img class="materialboxed normal" src="img/sam/kolkata19/1.webp" width="100%" height="200">
                     </div>
                     <div class="col l3 m4 s12" id="top">
-                        <img class="materialboxed normal" src="img/sam/kolkata19/3.jpg" width="100%" height="200">
+                        <img class="materialboxed normal" src="img/sam/kolkata19/3.webp" width="100%" height="200">
                     </div>
                 </div>
             </center>
@@ -110,23 +114,23 @@
                     <div class="col l6 m8 s12">
                         <div class="row">
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img\sam\kolkata18\2.jpg" width="300">
+                                <img class="materialboxed normal" src="img\sam\kolkata18\2.webp" width="300">
                             </div>
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img\sam\kolkata18\4.jpg" width="300">
+                                <img class="materialboxed normal" src="img\sam\kolkata18\4.webp" width="300">
                             </div>
                         </div>
                         <div class="row">
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img\sam\kolkata18\6.jpg" width="300">
+                                <img class="materialboxed normal" src="img\sam\kolkata18\6.webp" width="300">
                             </div>
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img\sam\kolkata18\3.jpg" width="300">
+                                <img class="materialboxed normal" src="img\sam\kolkata18\3.webp" width="300">
                             </div>
                         </div>
                     </div>
                     <div class="col l6 m4 s12">
-                        <img class="materialboxed normal bigg" src="img\sam\kolkata18\1.jpg" width="630">
+                        <img class="materialboxed normal bigg" src="img\sam\kolkata18\1.webp" width="630">
                     </div>
                 </div>
             </center>
@@ -141,19 +145,19 @@
                 <br>
                 <div class="row">
                     <div class="col l6 offset-m1 m5 s12">
-                        <img class="materialboxed normal bigg" src="img/sam/singapore 18/singapore (2).jpg" width="100%" height="420">
+                        <img class="materialboxed normal bigg" src="img/sam/singapore 18/singapore (2).webp" width="100%" height="420">
                     </div>
                     <div class="col l3 m5 s12">
-                        <img class="materialboxed normal" src="img/sam/singapore 18/singapore (3).jpg" width="100%" height="200">
+                        <img class="materialboxed normal" src="img/sam/singapore 18/singapore (3).webp" width="100%" height="200">
                     </div>
                     <div class="col l3 m4 s12">
-                        <img class="materialboxed normal" src="img/sam/singapore 18/singapore (6).jpg" width="100%" height="200">
+                        <img class="materialboxed normal" src="img/sam/singapore 18/singapore (6).webp" width="100%" height="200">
                     </div>
                     <div class="col l3 m4 s12" id="top">
-                        <img class="materialboxed normal" src="img/sam/singapore 18/singapore (4).jpg" width="100%" height="200">
+                        <img class="materialboxed normal" src="img/sam/singapore 18/singapore (4).webp" width="100%" height="200">
                     </div>
                     <div class="col l3 m4 s12" id="top">
-                        <img class="materialboxed normal" src="img/sam/singapore 18/singapore (8).jpg" width="100%" height="200">
+                        <img class="materialboxed normal" src="img/sam/singapore 18/singapore (8).webp" width="100%" height="200">
                     </div>
                 </div>
             </center>
@@ -169,21 +173,21 @@
                 <div class="row">
                     <div class="col l3 m4 s12">
                         <div class="row">
-                            <img class="materialboxed normal" src="img/sam/bang18/2.jpg" height="230px" width="100%" >
+                            <img class="materialboxed normal" src="img/sam/bang18/2.webp" height="230px" width="100%" >
                         </div>
                         <div class="row">
-                            <img class="materialboxed normal" src="img/sam/bang18/5.jpg" height="230px" width="100%">
+                            <img class="materialboxed normal" src="img/sam/bang18/5.webp" height="230px" width="100%">
                         </div>
                     </div>
                     <div class="col l6 m4 s12">
-                        <img class="materialboxed normal bigg" src="img/sam/bang18/1.jpg" height="480px" width="100%">
+                        <img class="materialboxed normal bigg" src="img/sam/bang18/1.webp" height="480px" width="100%">
                     </div>
                     <div class="col l3 m4 s12">
                         <div class="row">
-                            <img class="materialboxed normal" src="img/sam/bang18/3.jpg" height="230px" width="100%">
+                            <img class="materialboxed normal" src="img/sam/bang18/3.webp" height="230px" width="100%">
                         </div>
                         <div class="row">
-                            <img class="materialboxed normal" src="img/sam/bang18/4.jpg" height="230px" width="100%">
+                            <img class="materialboxed normal" src="img/sam/bang18/4.webp" height="230px" width="100%">
                         </div>
                     </div>
                 </div>
@@ -201,23 +205,23 @@
                     <div class="col l6 m8 s12">
                         <div class="row">
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img/sam/hyderabad17/2.jpg" width="300">
+                                <img class="materialboxed normal" src="img/sam/hyderabad17/2.webp" width="300">
                             </div>
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img/sam/hyderabad17/3.jpg" width="300">
+                                <img class="materialboxed normal" src="img/sam/hyderabad17/3.webp" width="300">
                             </div>
                         </div>
                         <div class="row">
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img/sam/hyderabad17/4.jpg" width="300">
+                                <img class="materialboxed normal" src="img/sam/hyderabad17/4.webp" width="300">
                             </div>
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img/sam/hyderabad17/5.jpg" width="300">
+                                <img class="materialboxed normal" src="img/sam/hyderabad17/5.webp" width="300">
                             </div>
                         </div>
                     </div>
                     <div class="col l6 m4 s12">
-                        <img class="materialboxed normal bigg" src="img/sam/hyderabad17/1.jpg" width="630">
+                        <img class="materialboxed normal bigg" src="img/sam/hyderabad17/1.webp" width="630">
                     </div>
                 </div>
             </center>
@@ -232,23 +236,23 @@
                 <br>
                 <div class="row">
                     <div class="col l6 m4 s12">
-                        <img class="materialboxed normal bigg" src="img/sam/kolkata17/2.jpg" width="630">
+                        <img class="materialboxed normal bigg" src="img/sam/kolkata17/2.webp" width="630">
                     </div>
                     <div class="col l6 m8 s12">
                         <div class="row">
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img/sam/kolkata17/1.jpg" width="300">
+                                <img class="materialboxed normal" src="img/sam/kolkata17/1.webp" width="300">
                             </div>
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img/sam/kolkata17/3.jpg" width="300">
+                                <img class="materialboxed normal" src="img/sam/kolkata17/3.webp" width="300">
                             </div>
                         </div>
                         <div class="row">
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img/sam/kolkata17/4.jpg" width="300">
+                                <img class="materialboxed normal" src="img/sam/kolkata17/4.webp" width="300">
                             </div>
                             <div class="col l6 m6 s12" id="left">
-                                <img class="materialboxed normal" src="img/sam/kolkata17/5.jpg" width="300">
+                                <img class="materialboxed normal" src="img/sam/kolkata17/5.webp" width="300">
                             </div>
                         </div>
                     </div>
@@ -263,13 +267,13 @@
         <br>
         <div class="row">
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Mumbai/1.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Mumbai/1.webp" width="430">
             </div>
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Mumbai/2.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Mumbai/2.webp" width="430">
             </div>
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Mumbai/3.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Mumbai/3.webp" width="430">
             </div>
         </div>
         <div class="row">
@@ -281,7 +285,7 @@
                 </center>
                 <div >
                     <center>
-                        <img style="margin-top: 15px;" class="materialboxed normal" src="img/sam/bangalore17/1.jpg" width="750">
+                        <img style="margin-top: 15px;" class="materialboxed normal" src="img/sam/bangalore17/1.webp" width="750">
                     </center>
                 </div>
             </center>
@@ -295,21 +299,21 @@
         <div class="row">
             <div class="col l3 m4 s12">
                 <div class="row">
-                    <img class="materialboxed normal" src="img/sam/samh/2.jpg" height="230px" >
+                    <img class="materialboxed normal" src="img/sam/samh/2.webp" height="230px" >
                 </div>
                 <div class="row">
-                    <img class="materialboxed normal" src="img/sam/samh/5.jpg" height="230px">
+                    <img class="materialboxed normal" src="img/sam/samh/5.webp" height="230px">
                 </div>
             </div>
             <div class="col l6 m4 s12">
-                <img class="materialboxed normal bigg" src="img/sam/samh/samh.jpg" height="480px" width="100%">
+                <img class="materialboxed normal bigg" src="img/sam/samh/samh.webp" height="480px" width="100%">
             </div>
             <div class="col l3 m4 s12">
                 <div class="row">
-                    <img class="materialboxed normal" src="img/sam/samh/3.jpg" height="230px">
+                    <img class="materialboxed normal" src="img/sam/samh/3.webp" height="230px">
                 </div>
                 <div class="row">
-                    <img class="materialboxed normal" src="img/sam/samh/4.jpg" height="230px">
+                    <img class="materialboxed normal" src="img/sam/samh/4.webp" height="230px">
                 </div>
             </div>
         </div>
@@ -321,27 +325,27 @@
         <br>
         <div class="row">
             <div class="col l3 offset-m1 m5 s12">
-                <img class="materialboxed normal side" src="img/sam/Kolkata/sam.jpg" width="310px" height="420px"   >
+                <img class="materialboxed normal side" src="img/sam/Kolkata/sam.webp" width="310px" height="420px"   >
             </div>
             <div class="col l6 m5 s12">
-                <img  class="materialboxed normal side" id="wid" src="img/sam/Kolkata/sam2.jpg" height="420px" style="margin-left: 3px">
+                <img  class="materialboxed normal side" id="wid" src="img/sam/Kolkata/sam2.webp" height="420px" style="margin-left: 3px">
             </div>
             <div class="col l3 offset-m1 m5 s12">
-                <img class="materialboxed normal" src="img/sam/Kolkata/sam1.jpg" height="200px" style="margin-bottom: 10px;" />
+                <img class="materialboxed normal" src="img/sam/Kolkata/sam1.webp" height="200px" style="margin-bottom: 10px;" />
             </div>
             <div class="col l3 m5 s12">
-                <img class="materialboxed normal" src="img/sam/Kolkata/sam3.jpg" height="200px" style="margin-top: 10px;" />
+                <img class="materialboxed normal" src="img/sam/Kolkata/sam3.webp" height="200px" style="margin-top: 10px;" />
             </div>
         </div>
         <div class="row">
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Kolkata/sam6.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Kolkata/sam6.webp" width="430">
             </div>
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Kolkata/sam4.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Kolkata/sam4.webp" width="430">
             </div>
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Kolkata/sam5.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Kolkata/sam5.webp" width="430">
             </div>
         </div>
         <center>
@@ -352,15 +356,15 @@
         <br>
         <div class="row" >
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Bangalore/a.jpg" width="430"><br>
-                <img class="materialboxed normal" src="img/sam/Bangalore/e.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Bangalore/a.webp" width="430"><br>
+                <img class="materialboxed normal" src="img/sam/Bangalore/e.webp" width="430">
             </div>
             <div class="col l4 m4 s12" >
-                <img class="materialboxed normal" src="img/sam/Bangalore/b.jpg" width="430"><br>
-                <img class="materialboxed normal" src="img/sam/Bangalore/d.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Bangalore/b.webp" width="430"><br>
+                <img class="materialboxed normal" src="img/sam/Bangalore/d.webp" width="430">
             </div>
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Bangalore/c.jpg" width="410" >
+                <img class="materialboxed normal" src="img/sam/Bangalore/c.webp" width="410" >
             </div>
         </div>
         <center>
@@ -371,13 +375,13 @@
         <br>
         <div class="row">
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Delhi/one.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Delhi/one.webp" width="430">
             </div>
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Delhi/two.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Delhi/two.webp" width="430">
             </div>
             <div class="col l4 m4 s12">
-                <img class="materialboxed normal" src="img/sam/Delhi/three.jpg" width="430">
+                <img class="materialboxed normal" src="img/sam/Delhi/three.webp" width="430">
             </div>
         </div>
         <script type="text/javascript">

@@ -90,11 +90,13 @@ header .row .col-md-5 img {
 }
 
 header {
-  background: #ff512f;
-  /* fallback for old browsers */
-  background: url(../img/mentorship.webp);
-  background-size: 100% 100%;
-  background-position: center;
+  background: transparent;
+}
+
+.page-hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 header .container .col-md-7 {

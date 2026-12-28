@@ -53,19 +53,11 @@ section {
 }
 
 header .img {
-    height: 86vh;
+    height: auto;
     width: 100%;
-    /*background-size:contain;
-    background-position: center;*/
-    /*background-position: top;*/
     background-repeat: no-repeat;
-    background-size: 100% 100%;
-}
-
-@media only screen and (max-width: 768px) {
-    header .img {
-        height: 40vh;
-    }
+    background-size: contain;
+    background-position: center;
 }
 
 
@@ -154,7 +146,7 @@ iframe{
 }
 
 .section-2 .container-fluid {
-    padding: 0 5rem 0 5rem;
+    padding: 0 clamp(1rem, 5vw, 3rem);
 }
 
 .section-2 .one {
@@ -380,6 +372,7 @@ iframe {
         padding: 0 0 0 0!important; 
         
     }
+
     .pt-0{
         margin:auto;
         padding: 0 0 0 0!important;
@@ -408,6 +401,13 @@ iframe {
         font-weight:bold;  
     }		
  }
+
+@media (max-width: 991.98px) {
+    .section-3 .container-fluid > div[style*="padding"] {
+        padding-left: clamp(0.75rem, 3vw, 1.5rem) !important;
+        padding-right: clamp(0.75rem, 3vw, 1.5rem) !important;
+    }
+}
 
 /* ==========================================================================
    Theme Visibility Fix — Annual Alumni Meet (aam22.php)

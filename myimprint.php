@@ -7,7 +7,7 @@
   <title>Students' Alumni Cell | Myimprint</title>
   <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
 
-  <link rel="stylesheet" type="text/css" href="css/imprint.css">
+  <link rel="stylesheet" type="text/css" href="css/imprint.css?v=4">
    <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
 </head>
 
@@ -139,64 +139,20 @@
   <!-- Left and right controls -->
   <a class="carousel-control-prev" href="#demo" data-slide="prev">
   <i class="fas fa-chevron-circle-left fa-2x"></i>
-    <span class="carousel-control-prev-icon"></span>
   </a>
   <a class="carousel-control-next" href="#demo" data-slide="next">
   <i class="fas fa-chevron-circle-right fa-2x"></i>
-    <span class="carousel-control-next-icon"></span>
   </a>
   </div>
 </section>
     <?php include'footer.php'?>
 	<!-- <?php include 'preloader.php' ?> -->
-  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/ScrollTrigger.min.js"></script>
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
 
-  <script>
-	$( "#one,#two,#three,#four,#five,#six").each(function( ) {
-   $(this).addClass("progress-bar-purple");
-});
-    gsap.from('.two', {
-      scrollTrigger: {
-        trigger: '.two',
-        toggleActions: "restart none none none"
-      },
-      opacity: 0,
-      duration: 1.5,
-      delay: 1.5,
-      x: 200
-    });
-    var arr = document.getElementsByClassName("x");
-    for (var i = 0; i < arr.length; i++) {
-      gsap.from(arr[i], {
-        scrollTrigger: {
-          trigger: arr[i],
-          toggleActions: "restart none none none"
-        },
-        opacity: 0,
-        duration: 1.5,
-        x: -200
-      });
-    }
-    var arr = document.getElementsByClassName(".img-panel");
-    for (var i = 0; i < arr.length; i++) {
-      gsap.from(arr[i], {
-        scrollTrigger: {
-          trigger: arr[i],
-          toggleActions: "restart none none none"
-        },
-        opacity: 0,
-        duration: 2
-      });
-    }
-  </script>
+  <script>$("#one,#two,#three,#four,#five,#six").addClass("progress-bar-purple");</script>
 
 </body>
 

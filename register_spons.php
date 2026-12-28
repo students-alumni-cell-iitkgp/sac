@@ -1,37 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-<!-- <link rel="stylesheet" href="css/login.css"> -->
-    <title>Registration</title>
-    <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon">
-    <style>
-     @media (max-width:426px){
-          .navbar-light{
-               width: 100vw;
-          }
-     }
-    </style>
-</head>
-      <body>
-          <nav class="navbar navbar-light "style="background-color: #bbbfca;position: fixed;top: 98px;width: 100%;z-index: 2;">
-                    <ul class="navbar-nav header">
-                    <li class="nav-item active">
-                         <h3 class="navbar-brand" style="margin:0;">Associate With Us </h3>
-                    </li>
-
-                    </ul>
-                    <button type="button" name="login" id="login" class="btn btn-primary" data-toggle="modal" data-target="#loginModal"style="background-color:#00416d;">Login</button>
-          </nav>
-      </body>
- </html>
- <div id="loginModal" class="modal" role="dialog" style="padding-left:5%;">
-      <div class="modal-dialog modal-dialog-centered" style="min-width:400px;">
+<nav class="navbar navbar-light sac-spons-ribbon">
+    <span class="sac-spons-ribbon-title">Associate With Us</span>
+    <button type="button" name="login" id="login" class="btn sac-spons-ribbon-btn" data-toggle="modal" data-target="#loginModal">Login</button>
+</nav>
+<div id="loginModal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: min(92vw, 460px); min-width: 0;">
            <div class="modal-content">
              <div class="body">
                <div class="modal-header">
@@ -66,69 +38,5 @@
            </div>
       </div>
  </div>
- <script>
- /*$(document).ready(function(){
-      $('#login_button').click(function(){
-           var username = $('#username').val();
-           var designation = $('#designation').val();
-           var details = $('#details').val();
-           var email = $('#email').val();
-           var phonenumber = $('#number').val();
-           var address = $('#Address').val();
-           if(username != '' && designation != '' && email!='' && phonenumber!=''&&address!=''&&details!='')
-           {
-                $.ajax({
-                     url:"action.php",
-                     method:"POST",
-                     data: {username:username, designation:designation ,details:details,email:email,phonenumber:phonenumber,address:address},
-                     success:function(data)
-                     {
-                          //alert(data);
-                          if(data == 'No')
-                          {
-                               alert("Wrong Data");
-                          }
-                          else
-                          {
-                               $('#loginModal').hide();
-                               location.reload();
-                          }
-                     }
-                });
-           }
-           else
-           {
-                alert("Every field is required");
-           }
-      });
-      $('#logout').click(function(){
-           var action = "logout";
-           $.ajax({
-                url:"action.php",
-                method:"POST",
-                data:{action:action},
-                success:function()
-                {
-                     location.reload();
-                }
-           });
-      });
- });*/
- // When the user scrolls the page, execute myFunction
-window.onscroll = function() {myFunction()};
-
-// Get the navbar
-var navbar = document.getElementById("navbar");
-
-// Get the offset position of the navbar
-var sticky = navbar.offsetTop;
-
-// Add the sticky class to the navbar when you reach its scroll position. Remove "sticky" when you leave the scroll position
-function myFunction() {
-  if (window.pageYOffset >= sticky) {
-    navbar.classList.add("sticky")
-  } else {
-    navbar.classList.remove("sticky");
-  }
-}
- </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>

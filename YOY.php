@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Students' Alumni Cell | Yearnings of Yore</title>
-    <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="img/favicon_io/Logo2.2.ico" type="image/x-icon" />
 
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
         integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous" />
@@ -16,22 +16,13 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js"></script>
-    <link rel="stylesheet" href="css/YOY_style.css" />
-    <link rel="stylesheet" href="css/SAM_mobile-style.css">
+    <link rel="stylesheet" href="css/YOY_style.css?v=10" />
 </head>
 <body>
     <?php include 'navbar.php' ?>
 
-    <header>
-        <div class="container text-center">
-            <div class="row">
-                <div class="col-md-7 col-sm-12  text-white">
-
-                    <h1 style="text-align: left;"></h1>
-
-                </div>
-            </div>
-        </div>
+    <header class="yoy-page-cover">
+        <img src="img/yoy/YOY_cover.png" alt="Yearnings of Yore - 22nd Annual Alumni Meet">
     </header>
     <main>
         <section class="section-1">
@@ -47,7 +38,7 @@
                             </div>
                             <p class="pt-4">
                                 Yearnings of Yore is a magical treasury of memoirs and photographs, which provides us an
-                                insight to the life lived by the alumni in KGP. It’s aimed to create a sense of
+                                insight to the life lived by the alumni in KGP. Itâ€™s aimed to create a sense of
                                 nostalgia amongst the alumni community who relive their beautiful old memories through
                                 literary pieces related to their presence in the institute. This magazine is gifted as a
                                 souvenir to the alumni who attended the grand reunion as well as those who were not able
@@ -75,7 +66,7 @@
                 <br>
                 <div class="row">
                     <div class="col-sm-12">
-                        <div id="inam" class="carousel slide" data-ride="carousel" data-interval="false">
+                        <div id="inam" class="carousel slide" data-ride="carousel" data-interval="false" data-mobile-card-selector=".container > .row > .col-sm-12.col-lg-4">
                             <div class="carousel-inner">
 
                                 <div class="carousel-item active">
@@ -86,7 +77,7 @@
                                                 <div class="card" style="height: 100% !important;"> <a
                                                         href="https://drive.google.com/file/d/1Ib9PzF_ttWVSwzMOlGlwZ7OfTxI5CUqM/view?usp=sharing"
                                                         target="_blank" style="color: black"> <img
-                                                            src="img\yoy\YOY2026.jpg" class="card-img-top"></a>
+                                                            src="img/yoy/YOY2026.jpg" class="card-img-top"></a>
                                                     <div class="card-body">
                                                         <h4 class="card-title"> <a
                                                                 href="https://drive.google.com/file/d/1Ib9PzF_ttWVSwzMOlGlwZ7OfTxI5CUqM/view?usp=sharing"
@@ -121,7 +112,7 @@
                                                             src="img/yoy/yoy23.webp" class="card-img-top"></a>
                                                     <div class="card-body">
                                                         <h4 class="card-title"> <a
-                                                                href="https://drive.google.com/file/d/1ev5JlYWSK8FgCzsRp3fVH3S1jRcbxXsJ/view?ts=632df1d7"
+                                                                href="https://drive.google.com/file/d/19uqf_cA5LmSar7CuXX_CLqAUipBUJFpj/view"
                                                                 target="_blank" style="color: black">Yearnings Of Yore
                                                                 2023....</a></h4>
 
@@ -321,11 +312,11 @@
                                 </div>
                             </div>
                             <a class="carousel-control-prev" href="#inam" data-slide="prev">
-                                <i class="fas fa-chevron-circle-left fa-2x" style="color:black"></i>
+                                <i class="fas fa-chevron-circle-left fa-2x"></i>
                                 <span class="carousel-control-prev-icon" style="visibility:hidden"></span>
                             </a>
                             <a class="carousel-control-next" href="#inam" data-slide="next" style="padding-left:20px">
-                                <i class="fas fa-chevron-circle-right fa-2x" style="color:black"></i>
+                                <i class="fas fa-chevron-circle-right fa-2x"></i>
                                 <span class="carousel-control-next-icon" style="visibility:hidden"></span>
                             </a>
                         </div>
@@ -341,99 +332,8 @@
 
     <?php include 'footer.php' ?>
     <!-- <?php include 'preloader.php' ?> -->
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
-    <script>
-        $(function () {
-            $("#one,#two").addClass("progress-bar-purple");
-        });
-        gsap.from('header', { opacity: 0, duration: 1 })
-        gsap.from('header h1', { opacity: 0, duration: 2, x: -200 })
-        gsap.from('header h6', { opacity: 0, duration: 2, x: -500 })
-
-
-        gsap.from('.nav-item', {
-            scrollTrigger: {
-                trigger: '.nav-item',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1,
-            x: -200
-        });
-
-
-        gsap.from('.section-1 h1', {
-            scrollTrigger: {
-                trigger: '.section-1 h1',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1,
-            x: -200
-        });
-
-        gsap.from('.section-1 p', {
-            scrollTrigger: {
-                trigger: '.section-1 p',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 2.0,
-        });
-
-        gsap.from('.section-1 img', {
-            scrollTrigger: {
-                trigger: '.section-1 img',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: 200
-        });
-
-        var arr = document.getElementsByClassName("x");
-        for (var i = 0; i < arr.length; i++) {
-
-            gsap.from(arr[i], {
-                scrollTrigger: {
-                    trigger: arr[i],
-                    toggleActions: "play none none none"
-                },
-                opacity: 0,
-                duration: 1.5,
-                x: -200
-            });
-
-        }
-        var img_arr = document.getElementsByClassName("image");
-        for (var i = 0; i < img_arr.length; i++) {
-
-            gsap.from(img_arr[i], {
-                scrollTrigger: {
-                    trigger: img_arr[i],
-                    toggleActions: "play none none none",
-                    start: "top center"
-                },
-                opacity: 0,
-                duration: 1.5,
-            });
-
-        }
-
-        gsap.registerPlugin(ScrollTrigger);
-
-        gsap.utils.toArray('#panel').forEach((panel, i) => {
-            ScrollTrigger.create({
-                trigger: panel,
-                start: "top top",
-                pin: true,
-                pinSpacing: false
-            });
-        });
-
-
-    </script>
+    <script src="js/mobile-single-card-carousel.js?v=2"></script>
+    <script>$(function () { $("#one,#two").addClass("progress-bar-purple"); });</script>
 
 </body>
 

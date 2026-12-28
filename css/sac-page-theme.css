@@ -5,6 +5,11 @@
    Strictly CSS-only harmonisation without modifying any other PHP files.
    ========================================================================== */
 
+:root {
+  --sac-font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --sac-font-body: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
 html {
   background-color: var(--sac-page-bg);
 }
@@ -13,7 +18,44 @@ body {
   background-color: var(--sac-page-bg) !important;
   background-image: none !important;
   color: var(--sac-text) !important;
+  font-family: var(--sac-font-body) !important;
+  -webkit-font-smoothing: antialiased;
   padding-top: var(--sac-header-height) !important;
+}
+
+/* Match homepage typography across all inner pages without affecting icon fonts */
+body main,
+body section,
+body .panel,
+body .card,
+body .card-body,
+body .accordion-button,
+body .accordion-body,
+body .modal-content,
+body .jumbotron,
+body .list-group-item,
+body p:not(.sac-header *):not(.sac-footer *),
+body li:not(.sac-header *):not(.sac-footer *),
+body td,
+body th,
+body label:not(.sac-header *),
+body input:not(.sac-header *),
+body select:not(.sac-header *),
+body textarea:not(.sac-header *),
+body button:not(.sac-header *):not(.fa):not(.fas):not(.far):not(.fab):not(.fal):not([class*="fa-"]),
+body .btn:not(.sac-header *),
+body a:not(.sac-header *):not(.fa):not(.fas):not(.far):not(.fab):not(.fal):not([class*="fa-"]):not(.socicon),
+body h3:not(.sac-header *):not(.sac-footer *),
+body h4:not(.sac-header *):not(.sac-footer *),
+body h5:not(.sac-header *):not(.sac-footer *),
+body h6:not(.sac-header *):not(.sac-footer *) {
+  font-family: var(--sac-font-body) !important;
+}
+
+body h1:not(.sac-header *):not(.sac-footer *),
+body h2:not(.sac-header *):not(.sac-footer *) {
+  font-family: var(--sac-font-display) !important;
+  letter-spacing: 0.02em;
 }
 
 /* Always ensure fixed navbar cannot be overridden or clipped by legacy CSS */
@@ -35,9 +77,82 @@ section,
 .section-3,
 .section-4,
 .container-fluid:not(.sac-header *),
+._wrapper,
 .bg-light:not(.sac-header *),
 .bg-white:not(.sac-header *) {
   background-color: var(--sac-page-bg) !important;
+}
+
+/* Keep transparent sponsor logos crisp and readable in dark mode */
+:root[data-theme="dark"] img.spons {
+  background-color: #ffffff;
+  padding: 0.65rem 0.9rem;
+  border-radius: 10px;
+}
+
+/* Sponsors "Associate With Us" ribbon — theme-matched with clean spacing */
+.sac-spons-ribbon {
+  position: sticky;
+  top: var(--sac-header-height);
+  z-index: 1500;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem clamp(1rem, 4vw, 2.5rem);
+  background-color: #f1f5f9 !important;
+  border-bottom: 1px solid #d0d5dd;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.sac-spons-ribbon-title {
+  font-family: var(--sac-font-body) !important;
+  font-size: clamp(1rem, 2.4vw, 1.2rem);
+  font-weight: 600;
+  color: #0f172a !important;
+  letter-spacing: 0.015em;
+}
+
+.sac-spons-ribbon-btn {
+  background-color: #00416d !important;
+  border-color: #00416d !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  padding: 0.4rem 1.15rem;
+  border-radius: 6px;
+}
+
+.sac-spons-ribbon-btn:hover {
+  background-color: #003152 !important;
+  border-color: #003152 !important;
+  color: #ffffff !important;
+}
+
+:root[data-theme="dark"] .sac-spons-ribbon {
+  background-color: #161f2b !important;
+  border-bottom-color: #334155;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+:root[data-theme="dark"] .sac-spons-ribbon-title {
+  color: #f8fafc !important;
+}
+
+:root[data-theme="dark"] .sac-spons-ribbon-btn {
+  background-color: #e2ecf5 !important;
+  border-color: #e2ecf5 !important;
+  color: #0f172a !important;
+}
+
+:root[data-theme="dark"] .sac-spons-ribbon-btn:hover {
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+/* Generous breathing room between the sponsor ribbon and "Title Sponsor" */
+._wrapper {
+  padding-top: 2.5rem;
 }
 
 /* Dark-mode text readability across all inner pages */
@@ -105,6 +220,23 @@ section,
   filter: invert(1) brightness(1.6);
 }
 
+:root[data-theme="dark"] .prev1,
+:root[data-theme="dark"] .next1 {
+  filter: invert(1);
+}
+
+:root[data-theme="dark"] .fa-chevron-circle-left,
+:root[data-theme="dark"] .fa-chevron-circle-right,
+:root[data-theme="dark"] .carousel-control-previ,
+:root[data-theme="dark"] .carousel-control-nexti {
+  color: #f8fafc;
+}
+
+:root[data-theme="dark"] .carousel-control-prev,
+:root[data-theme="dark"] .carousel-control-next {
+  opacity: 0.9;
+}
+
 .card,
 .panel,
 .thumbnail,
@@ -114,6 +246,38 @@ section,
   background-color: var(--sac-surface) !important;
   color: var(--sac-text) !important;
   border-color: var(--sac-border) !important;
+}
+
+:root[data-theme="dark"] .btn-outline-primary {
+  color: #93c5fd !important;
+  border-color: #60a5fa !important;
+}
+
+:root[data-theme="dark"] .btn-outline-primary:hover,
+:root[data-theme="dark"] .btn-outline-primary:focus,
+:root[data-theme="dark"] .btn-outline-primary:active,
+:root[data-theme="dark"] .btn-outline-dark:hover,
+:root[data-theme="dark"] .btn-outline-dark:focus,
+:root[data-theme="dark"] .btn-outline-dark:active {
+  color: #0b1220 !important;
+  background-color: #93c5fd !important;
+  border-color: #93c5fd !important;
+}
+
+:root[data-theme="dark"] .btn-outline-secondary {
+  color: #cbd5e1 !important;
+  border-color: #94a3b8 !important;
+}
+
+:root[data-theme="dark"] .btn-outline-dark {
+  color: #dce4ee !important;
+  border-color: #94a3b8 !important;
+}
+
+:root[data-theme="dark"] .btn-dark {
+  color: #f8fafc !important;
+  background-color: #334155 !important;
+  border-color: #64748b !important;
 }
 
 /* Crisp natural light-theme colours matching homepage */
@@ -154,4 +318,42 @@ section,
 
 #footer a:not(.social-icons a) {
   color: var(--sac-accent) !important;
+}
+
+/* ==========================================================================
+   Subtle Fade-Up + Unblur Scroll Reveal (Inner Pages via js/sac-reveal.js)
+   ========================================================================== */
+.sac-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  filter: blur(4px);
+  will-change: opacity, transform, filter;
+  transition: opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sac-reveal.is-sac-visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+/* Release stacking context once animation finishes so hovers & modals stay clean */
+.sac-reveal.is-sac-settled {
+  transform: none;
+  filter: none;
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sac-reveal,
+  .sac-reveal.is-sac-visible,
+  .sac-reveal.is-sac-settled {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
 }

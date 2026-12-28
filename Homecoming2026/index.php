@@ -372,6 +372,12 @@ session_start();
 
     @media(max-width:992px) {
 
+        .hero-section .container {
+
+            padding: 28px 24px;
+
+        }
+
         .hero-content h1 {
 
             font-size: 48px;
@@ -405,6 +411,12 @@ session_start();
     }
 
     @media(max-width:576px) {
+
+        .hero-section .container {
+
+            padding: 20px 16px;
+
+        }
 
         .hero-content h1 {
 

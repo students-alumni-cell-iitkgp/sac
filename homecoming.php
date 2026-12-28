@@ -7,13 +7,17 @@
   <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
 
   <title>Students' Alumni Cell | Homecoming</title>
-  <link rel="stylesheet" type="text/css" href="css/homecoming.css">
+  <link rel="stylesheet" type="text/css" href="css/homecoming.css?v=7">
   <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@200&display=swap" rel="stylesheet">
   <style type="text/css">
    .img{
 	   background-image:url(img/hc22.jpg);
-	   background-size:100% 100%;
-	   height:700px
+	   background-size:contain;
+       background-position:center;
+       background-repeat:no-repeat;
+       width:100%;
+       height:auto;
+       aspect-ratio:3236 / 1295;
    }
    .padding{
 	   padding:0 9rem;
@@ -28,12 +32,11 @@
 	   padding:0 1rem;
    } 
    .img{
-	  height:330px;
 	  margin-bottom:0px;
    }
    .section-2{
-	   margin-top:-250px;
-	   margin-bottom:-100px;
+	   margin-top:0;
+	   margin-bottom:0;
    }
    .marleft{
 	margin-left:2.5rem;
@@ -41,7 +44,7 @@
    }
   </style>
 </head>
-<body>
+<body class="homecoming-page">
 <section class="section-1">
       <?php include'navbar.php' ?>
     <header>
@@ -51,13 +54,13 @@
   </section>
   
 
-    <section class="section-2 pt-0 pe-1" style="padding-bottom:10rem;">
+    <section class="section-2 pe-1 homecoming-about">
 	<div class="container-fluid" >
 		<div class="row">
 			<div class="col-md-7">
 				<h1 class="one">ABOUT US</h1>
 				<div class="row">
-					<div class="col-md-10 ml-4 col-12 ml-1 justify-content-left">
+					<div class="col-md-10 col-12">
 				<p class="pt-3 x">
 				We live our day to day lives oblivious to the beauty that surrounds us and by the time we do realise what
 				exactly it is that we've been blessed with, it's generally too late. However when the good ol' days call
@@ -202,7 +205,7 @@
 					<img src="img/homecomingc/compressed homecoming/group2.webp" class="img-fluid image__img">
 					<div class="image__overlay image__overlay--primary text-center">
 							<div class="image__title">Campus Tour</div>
-							<p class="image__description"> In the progressive world we live in, there are a lot of changes and yet a lot of constants and it’s a pleasure to see the 
+							<p class="image__description"> In the progressive world we live in, there are a lot of changes and yet a lot of constants and itâ€™s a pleasure to see the 
 							newer developments in harmony with the same old roads.</p>	
 				</div></div>
 			</div>
@@ -336,25 +339,6 @@
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-  
-  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-   <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
-	<script>
-		
-	var arr = document.getElementsByClassName("x");
-    for(var i=0; i<arr.length;i++)
-    {
-        gsap.from(arr[i], {
-        scrollTrigger: {
-        trigger: arr[i],
-        toggleActions: "play none none none"
-           },
-        opacity:0,
-        duration:1.5, 
-		y:50 
-         });  
-}  
-
-	</script>
+	
   </body>
   </html>

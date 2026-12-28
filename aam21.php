@@ -7,23 +7,23 @@
 
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
 	<title>Students' Alumni Cell | Annual Alumni Meet</title>
-	<link rel="stylesheet" type="text/css" href="css/AAM.css">
+	<link rel="stylesheet" type="text/css" href="css/AAM.css?v=4">
 	<script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
 	<link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@200&display=swap" rel="stylesheet">
 	<style type="text/css">
 		.img {
 			background-image: url('webcover21.jpg');
-			background-size: 100% 100%;
+			background-size: cover;
 		}
 
 		.padding {
-			padding: 5rem 9rem;
+			padding: clamp(2rem, 5vw, 4rem) clamp(1rem, 5vw, 3rem);
 		}
 
 
 		.c {
-			margin-left: 23px;
-			margin-right: 80px;
+			margin-left: clamp(0.5rem, 3vw, 1.5rem);
+			margin-right: clamp(0.5rem, 3vw, 1.5rem);
 			color: darkblue;
 			font-weight: bold;
 		}
@@ -47,10 +47,10 @@
 			<div class="img">
 			</div>
 		</header> -->
-        <div class="carousel-container"><img src="webcover21.jpg" alt="Alumni Meet Banner" style="width:100vw; height:40vh"></div>
+        <div class="carousel-container"><img src="webcover21.jpg" alt="Alumni Meet Banner" style="display:block; width:100%; height:auto"></div>
 
 	</section>
-	<section class="section-2 pt-0" style="padding-bottom:10rem;">
+	<section class="section-2 pt-0" style="padding-bottom:clamp(2rem, 4vw, 4rem);">
 		<div class="padding">
 			<div class="row">
 
@@ -333,7 +333,7 @@
                                         <div class="image__overlay image__overlay--primary text-center">
                                             <div class="image__title">Campus Tour</div>
                                             <p class="image__description">In the progressive world we live in, there are a lot of changes and yet a lot of constants
-                                                and it’s a pleasure to see the newer developments in harmony with the same old roads.</p>
+                                                and itâ€™s a pleasure to see the newer developments in harmony with the same old roads.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -526,22 +526,9 @@
 
 	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-	<script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollTrigger/1.0.5/ScrollTrigger.min.js" integrity="sha512-m/n857VfrPYUcRvzCfqfrC9aMT06TQA2V0DcX/Ovovrhswa3038FfYmHlB0l/ZMukVyKWmiwZI4Pnnd7v3FwFQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 	<script>
-		var arr = document.getElementsByClassName("x");
-		for (var i = 0; i < arr.length; i++) {
-			gsap.from(arr[i], {
-				scrollTrigger: {
-					trigger: arr[i],
-					toggleActions: "play none none none"
-				},
-				opacity: 0,
-				duration: 1.5,
-				y: 50
-			});
-		}
+		
 		$(window).on('load', function() {
 			if ($('#preloader').length) {
 				$('#preloader').delay(100).fadeOut('fast', function() {

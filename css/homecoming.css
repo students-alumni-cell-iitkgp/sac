@@ -42,7 +42,7 @@ section{
 overflow-x:hidden;
 }
 .section-1{
-	height:120vh;
+	height:auto;
 }	
 
 .img{
@@ -83,7 +83,7 @@ overflow-x:hidden;
 	font-family:sans-serif;
   }
   .section-2 .container-fluid{
-    padding:0 5rem 0 5rem;
+    padding:0 clamp(1rem, 5vw, 3rem);
  } 
   .section-2 .one{
 	     padding:0 1.5rem;
@@ -100,11 +100,11 @@ overflow-x:hidden;
       padding:  0 1rem;
 	 }
 	 .section-2 .one{
-	     padding:0 2.5rem;
+	     padding:0 1rem;
 		 margin: 10px 0;
      }	
      .section-2{
-         padding: 0  1rem 0 0;
+         padding: 0;
      } 
 	 .section-2 h1 {
 		 padding: 0.35em 1rem;
@@ -112,7 +112,7 @@ overflow-x:hidden;
 	     font-size: 2.5em;
 	 }
      .section-2 .container-fluid{
-        padding:0 2rem 0 0rem;
+        padding:0 1rem;
      }  }
   
 .first,.second{
@@ -250,6 +250,97 @@ font-size:2.5em;
 	border-bottom:1px solid black;
 	margin-left:6rem;
 	margin-right:12rem;
+}
+
+.homecoming-about {
+  padding-top: clamp(3rem, 5vw, 4rem);
+  padding-bottom: clamp(2rem, 4vw, 4rem);
+}
+
+@media (max-width: 991.98px) {
+  .section-3 .container-fluid > div[style*="padding"] {
+    padding-left: clamp(0.75rem, 3vw, 1.5rem) !important;
+    padding-right: clamp(0.75rem, 3vw, 1.5rem) !important;
+  }
+}
+
+:root[data-theme="dark"] .homecoming-page .sac-header button.sac-mobile-menu-btn {
+  background-color: var(--sac-surface-raised);
+  border-color: var(--sac-control-border);
+}
+
+@media (max-width: 767px) {
+  .homecoming-page .section-2 {
+    padding-left: 0;
+  }
+
+  .homecoming-page .homecoming-about h1,
+  .homecoming-page .homecoming-about p,
+  .homecoming-page .section-3 h1,
+  .homecoming-page .section-3 h2,
+  .homecoming-page .section-3 p {
+    text-align: center;
+  }
+
+  .homecoming-page .homecoming-about .first {
+    left: 50%;
+    transform: translateX(-50%) rotate(-10deg);
+  }
+
+  .homecoming-page .homecoming-about .second {
+    left: 50%;
+    transform: translateX(-50%) rotate(10deg);
+  }
+
+  .homecoming-page .homecoming-about .third {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .homecoming-page .homecoming-about .first,
+  .homecoming-page .homecoming-about .second,
+  .homecoming-page .homecoming-about .third,
+  .homecoming-page .homecoming-about .img-2 {
+    width: min(330px, calc(100vw - 2rem));
+    height: auto;
+    aspect-ratio: 33 / 25;
+  }
+
+  .homecoming-page .sac-footer-brand,
+  .homecoming-page .sac-footer-heading,
+  .homecoming-page .sac-footer-tagline,
+  .homecoming-page .sac-footer-bottom {
+    text-align: center;
+  }
+
+  .homecoming-page .sac-footer-tagline {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .homecoming-page .sac-social-row {
+    justify-content: center;
+  }
+
+  .homecoming-page .sac-footer-list {
+    text-align: center;
+  }
+
+  .homecoming-page .sac-footer-link {
+    justify-content: center;
+  }
+
+  .homecoming-page .sac-contact-list {
+    align-items: center;
+  }
+
+  .homecoming-page .sac-contact-item {
+    justify-content: center;
+  }
+
+  .homecoming-page .sac-footer-bottom {
+    align-items: center;
+  }
 }
 
 /* ==========================================================================

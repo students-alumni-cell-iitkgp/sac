@@ -12,8 +12,8 @@
     <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
         integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
     <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
-    <link rel="stylesheet" href="css/SAMP_style.css" />
-    <link rel="stylesheet" href="css/SAMP_mobile-style.css">
+    <link rel="stylesheet" href="css/SAMP_style.css?v=3" />
+    <link rel="stylesheet" href="css/SAMP_mobile-style.css?v=2">
     <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon">
     <style>
     .btn-outline-primary:hover, .btn-outline-primary:active, .btn-outline-primary:visited {
@@ -43,17 +43,7 @@
 <body>
     <?php include 'navbar.php' ?>
     <header>
-        <div class="container text-center">
-            <div class="row">
-                <div class="col-md-7 col-sm-12  text-white">
-
-                    <h1></h1>
-                    
-                    <h1 style="text-align: left;"></h1>
-
-                </div>
-            </div>
-        </div>
+        <img class="page-hero-image" src="img/mentorship.webp" alt="Students and alumni during a mentorship session">
     </header>
 
     <main>
@@ -172,91 +162,8 @@
         <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
             integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous">
             </script>
-        <script src="js/SAMP.js"></script>
-        <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-        <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
-        <script>
-			$( "#one,#two,#three,#four").each(function( ) {
-   $(this).addClass("progress-bar-purple");
-});
-function mentorship(){
-    window.location.href = "https://sac.iitkgp.ac.in/mentorship/";
-}
-gsap.from('header', { opacity: 0, duration: 1 })
-    gsap.from('header h1', { opacity: 0, duration: 2, x: -200 })
-    gsap.from('header h6', { opacity: 0, duration: 2, x: -500 })
-
-
-    gsap.from('.nav-item', {
-      scrollTrigger: {
-        trigger: '.nav-item',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1,
-      x: -200
-    });
-
-
-    gsap.from('.section-1 h1', {
-      scrollTrigger: {
-        trigger: '.section-1 h1',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1,
-      x: -200
-    });
-
-    gsap.from('.section-1 p', {
-      scrollTrigger: {
-        trigger: '.section-1 p',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 2.0,
-    });
-
-    gsap.from('.section-1 img', {
-      scrollTrigger: {
-        trigger: '.section-1 img',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1.5,
-      x: 200
-    });
-
-    var arr = document.getElementsByClassName("x");
-    for (var i = 0; i < arr.length; i++) {
-
-      gsap.from(arr[i], {
-        scrollTrigger: {
-          trigger: arr[i],
-          toggleActions: "play none none none"
-        },
-        opacity: 0,
-        duration: 1.5,
-        x: -200
-      });
-
-    }
-    var img_arr = document.getElementsByClassName("image");
-    for (var i = 0; i < img_arr.length; i++) {
-
-      gsap.from(img_arr[i], {
-        scrollTrigger: {
-          trigger: img_arr[i],
-          toggleActions: "play none none none",
-          start: "top center"
-        },
-        opacity: 0,
-        duration: 1.5,
-      });
-
-    }
-
-        </script>
+        <script src="js/SAMP.js?v=2"></script>
+        <script>$("#one,#two,#three,#four").addClass("progress-bar-purple"); function mentorship() { window.location.href = "https://sac.iitkgp.ac.in/mentorship/"; }</script>
 </body>
 
 </html>

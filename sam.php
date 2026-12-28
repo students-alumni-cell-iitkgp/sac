@@ -5,10 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Students' Alumni Cell | Student Alumni Meet</title>
-  <link rel="stylesheet" href="css/SAM_style.css">
+  <link rel="stylesheet" href="css/SAM_style.css?v=2">
   <link rel="shortcut icon" href="..\img\favicon_io\Logo2.2.ico" type="image/x-icon" />
 
-  <link rel="stylesheet" href="css/SAM_mobile_style.css">
+  <link rel="stylesheet" href="css/SAM_mobile_style.css?v=2">
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
     integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
   <!-- CSS only -->
@@ -30,15 +30,18 @@
   <style>
     .img{
 	   background-image:url(img/sam3.webp);
-	   background-size:100% 100%;
-       height:600px;
+	   background-size:contain;
+       background-position:center;
+       background-repeat:no-repeat;
+       width:100%;
+       height:auto;
+       aspect-ratio:1200 / 400;
    }
    
 
    @media only screen and (max-width:500px){
 
    .img{
-	  height:300px;
 	  margin-bottom:0px;
    }
 
@@ -345,103 +348,10 @@
   <?php include 'footer.php' ?>
   <!-- 	Footer end	 -->
 	<!-- <?php include 'preloader.php' ?> -->
-
-  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-  <script>
-  $(function() { 
-   $("#one,#two,#three,#four,#five,#six,#seven").addClass("progress-bar-purple");
-});
-    gsap.from('header', { opacity: 0, duration: 1 })
-    gsap.from('header h1', { opacity: 0, duration: 2, x: -200 })
-    gsap.from('header h6', { opacity: 0, duration: 2, x: -500 })
-
-
-    gsap.from('.nav-item', {
-      scrollTrigger: {
-        trigger: '.nav-item',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1,
-      x: -200
-    });
-
-
-    gsap.from('.section-1 h1', {
-      scrollTrigger: {
-        trigger: '.section-1 h1',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1,
-      x: -200
-    });
-
-    gsap.from('.section-1 p', {
-      scrollTrigger: {
-        trigger: '.section-1 p',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 2.0,
-    });
-
-    gsap.from('.section-1 img', {
-      scrollTrigger: {
-        trigger: '.section-1 img',
-        toggleActions: "play none none none"
-      },
-      opacity: 0,
-      duration: 1.5,
-      x: 200
-    });
-
-    var arr = document.getElementsByClassName("x");
-    for (var i = 0; i < arr.length; i++) {
-
-      gsap.from(arr[i], {
-        scrollTrigger: {
-          trigger: arr[i],
-          toggleActions: "play none none none"
-        },
-        opacity: 0,
-        duration: 1.5,
-        x: -200
-      });
-
-    }
-    var img_arr = document.getElementsByClassName("image");
-    for (var i = 0; i < img_arr.length; i++) {
-
-      gsap.from(img_arr[i], {
-        scrollTrigger: {
-          trigger: img_arr[i],
-          toggleActions: "play none none none",
-          start: "top center"
-        },
-        opacity: 0,
-        duration: 1.5,
-      });
-
-    }
-
-    gsap.registerPlugin(ScrollTrigger);
-
-    gsap.utils.toArray('#panel').forEach((panel, i) => {
-      ScrollTrigger.create({
-        trigger: panel,
-        start: "top top",
-        pin: true,
-        pinSpacing: false
-      });
-    });
-	
-	
-  </script>
+  <script>$("#one,#two,#three,#four,#five,#six,#seven").addClass("progress-bar-purple");</script>
 </body>
 
 </html>

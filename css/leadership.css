@@ -347,7 +347,7 @@ main{
   
   .card img{
     height: 36vh;
-    object-fit: center;
+    object-fit: cover;
   }
   
   .card-text{
@@ -396,7 +396,7 @@ main{
     .card-img {
         height: 200px;
         width: 100%;
-        object-fit: center;
+        object-fit: cover;
     }
     .icon1{
       height: 0;

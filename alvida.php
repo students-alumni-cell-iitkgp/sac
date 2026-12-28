@@ -15,8 +15,6 @@
 	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
         integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-	<script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
 
 
 <!-- Vendor CSS Files -->
@@ -27,18 +25,15 @@
 
 <body>
     <?php include 'navbar.php' ?>
-    <!--<div class = "header" style="background-image: url(img/indexslider/alvida.webp);">-->
-    <div class = "header" style="background-image: url(img/Alvida/Alvida_2024/alvida_cover.webp);">
-        <div class="container text-center">
-            <div class="row">
-                <div class="col-md-7 col-sm-12  text-white">
-                  
-                    <h1 style="text-align: left;"></h1>
-                    <br>
-                    <h6 style="text-align: left;"></h6>
-                </div>
-            </div>
-        </div>
+    <div class="header">
+        <img
+            class="alvida-cover alvida-cover-light"
+            src="img/Alvida/Alvida_2026/ALVIDA_2026_Light_Web_Cover_2x.webp"
+            alt="Alvida 2026 â€” Together Towards What's Next">
+        <img
+            class="alvida-cover alvida-cover-dark"
+            src="img/Alvida/Alvida_2026/ALVIDA_2026_Dark_Web_Cover_2x.webp"
+            alt="Alvida 2026 â€” Together Towards What's Next">
     </div>
     <main>
         <section class="section-2">
@@ -526,95 +521,7 @@
     <script src="vendor/jquery/jquery.min.js"></script>
     <script src="vendor/venobox/venobox.min.js"></script>
     <script src="https://use.fontawesome.com/releases/v5.0.10/js/all.js"></script>
-    <script>
-		$( "#one,#two,#three,#four,#five").each(function( ) {
-   $(this).addClass("progress-bar-purple");
-});
-        gsap.from('header', { opacity: 0, duration: 1 })
-        gsap.from('header h1', { opacity: 0, duration: 2, x: -200 })
-        gsap.from('header h6', { opacity: 0, duration: 2, x: -500 })
-
-
-        gsap.from('.nav-item', {
-            scrollTrigger: {
-                trigger: '.nav-item',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1,
-            x: -200
-        });
-
-
-        gsap.from('.section-1 h1', {
-            scrollTrigger: {
-                trigger: '.section-1 h1',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1,
-            x: -200
-        });
-
-        gsap.from('.section-1 p', {
-            scrollTrigger: {
-                trigger: '.section-1 p',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 2.0,
-        });
-
-        gsap.from('.section-1 img', {
-            scrollTrigger: {
-                trigger: '.section-1 img',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: 200
-        });
-
-        var arr = document.getElementsByClassName("x");
-        for (var i = 0; i < arr.length; i++) {
-
-            gsap.from(arr[i], {
-                scrollTrigger: {
-                    trigger: arr[i],
-                    toggleActions: "play none none none"
-                },
-                opacity: 0,
-                duration: 1.5,
-                x: -200
-            });
-
-        }
-        var img_arr = document.getElementsByClassName("image");
-        for (var i = 0; i < img_arr.length; i++) {
-
-            gsap.from(img_arr[i], {
-                scrollTrigger: {
-                    trigger: img_arr[i],
-                    toggleActions: "play none none none",
-                    start: "top center"
-                },
-                opacity: 0,
-                duration: 0.5,
-            });
-
-        }
-
-        gsap.registerPlugin(ScrollTrigger);
-
-        gsap.utils.toArray('#panel').forEach((panel, i) => {
-            ScrollTrigger.create({
-                trigger: panel,
-                start: "top top",
-                pin: true,
-                pinSpacing: false
-            });
-        });
-    </script>
+    <script>$("#one,#two,#three,#four,#five").addClass("progress-bar-purple");</script>
 
     <script>
         $(document).ready(function () {

@@ -5,8 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Students' Alumni Cell | Yearbook</title>
-    <link rel="stylesheet" href="css\yearbook.css">
-    <link rel="stylesheet" href="css/SAM_mobile-style.css">
+    <link rel="stylesheet" href="css/yearbook.css?v=3">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
 
     <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
@@ -45,7 +44,6 @@
         }
 
         .swiper-slide {
-            width: 300px;
             height: 350px;
             display: flex;
             flex-direction: column;
@@ -82,6 +80,14 @@
             border-radius: 10px;
         }
 
+        .swiper-slide > img.image {
+            display: block;
+            width: 100%;
+            max-height: 260px;
+            height: auto;
+            object-fit: contain;
+        }
+
         .swiper-pagination {
             position: relative;
             top: 40px;
@@ -112,6 +118,15 @@
         .swiper-slide:not(.swiper-slide-active):not(.swiper-slide-prev):not(.swiper-slide-next) {
             opacity: 0;
             transform: scale(0.8);
+        }
+
+        @media screen and (max-width: 767.98px) {
+            .swiper-slide-prev,
+            .swiper-slide-next {
+                visibility: hidden;
+                opacity: 0;
+                pointer-events: none;
+            }
         }
 
         @media screen and (max-width: 426px) {
@@ -204,12 +219,8 @@
                     <div class="swiper-wrapper">
                         <?php foreach ($slides2 as $slide): ?>
                             <div class="swiper-slide" style="cursor: pointer;">
-                                <img class="image" width="100%" height="260px"
-                                    src="<?php echo $slide['img']; ?>"
-                                    frameborder="0"
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                    allowfullscreen>
-                                >
+                                <img class="image" src="<?php echo $slide['img']; ?>"
+                                    alt="Yearbook <?php echo $slide['year']; ?>">
                                 <h2 class="text-center" style="font-size: 20px;">Yearbook <?php echo $slide['year']; ?>....</h2>
                                 <div class="row ">
                                     <div class="img-txt ">
@@ -543,24 +554,12 @@
     <?php include 'footer.php' ?>
     <!-- <?php include 'preloader.php' ?> -->
     <!--        Footer end -->
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
     <script>
         const swiper = new Swiper('.swiper', {
-            slidesPerView: 3, // Show 3 slides at a time
+            slidesPerView: 1,
             spaceBetween: 16, // Space between slides
             centeredSlides: true, // Center the active slide
             breakpoints: {
-                
-                320: {
-                    slidesPerView: 2,
-                    spaceBetween: 20
-                },
-                
-                425: {
-                    slidesPerView: 1,
-                    spaceBetween: 30
-                },
                 768:{
                     slidesPerView: 2,
                     spaceBetween: 30,
@@ -591,111 +590,7 @@
     </script>
 
 
-    <script>
-        $("#one,#two").each(function() {
-            $(this).addClass("progress-bar-purple");
-        });
-        gsap.from('header', {
-            opacity: 0,
-            duration: 1
-        })
-        gsap.from('header h1', {
-            opacity: 0,
-            duration: 2,
-            x: -200
-        })
-        gsap.from('header h6', {
-            opacity: 0,
-            duration: 2,
-            x: -500
-        })
-
-
-        gsap.from('.nav-item', {
-            scrollTrigger: {
-                trigger: '.nav-item',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1,
-            x: -200
-        });
-
-
-        gsap.from('.section-1 h1', {
-            scrollTrigger: {
-                trigger: '.section-1 h1',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1,
-            x: -200
-        });
-
-        gsap.from('.section-1 p', {
-            scrollTrigger: {
-                trigger: '.section-1 p',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 2.0,
-        });
-
-        gsap.from('.section-1 img', {
-            scrollTrigger: {
-                trigger: '.section-1 img',
-                toggleActions: "play none none none"
-            },
-            opacity: 0,
-            duration: 1.5,
-            x: 200
-        });
-
-        var img_txt = document.getElementsByClassName("img-txt");
-        var card = document.getElementsByClassName("card");
-
-        for (let i = 0; i < card.length; i++) {
-            gsap.from(card[i], {
-                scrollTrigger: {
-                    trigger: card[i],
-                    toggleActions: "play none none none"
-                },
-                opacity: 0,
-                duration: 1.5,
-                x: -200
-            });
-            $(card[i]).on('mouseenter', function(e) {
-                for (let j = 0; j < 3; j++) {
-                    gsap.to($(img_txt[i * 3 + j]), 1, {
-                        opacity: 1,
-                        ease: Sine.easeInOut
-                    });
-                }
-            });
-            $(card[i]).on('mouseleave', function(e) {
-                for (let j = 0; j < 3; j++) {
-                    gsap.to($(img_txt[i * 3 + j]), 1, {
-                        opacity: 0,
-                        ease: Sine.easeInOut
-                    });
-                }
-            });
-        }
-        for (let i = 0; i < img_txt.length; i++) {
-            $(img_txt[i]).on('mouseenter', function(e) {
-                gsap.to($(img_txt[i]), 0.5, {
-                    y: -8,
-                    ease: Sine.easeInOut
-                });
-            });
-            $(img_txt[i]).on('mouseleave', function(e) {
-                gsap.to($(img_txt[i]), 1, {
-                    y: 0,
-                    ease: Sine.easeInOut
-                });
-            });
-        }
-    </script>
+    <script>$("#one,#two").addClass("progress-bar-purple");</script>
 </body>
 
 </html>

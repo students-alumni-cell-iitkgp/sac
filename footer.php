@@ -1,250 +1,183 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
+<?php
+if (!function_exists('sac_footer_escape')) {
+    function sac_footer_escape($value) {
+        return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
+    }
+}
 
-<head>
-    <meta charset="utf-8">
-    <title>Students' Alumni Cell, IIT Kharagpur</title>
+if (!function_exists('sac_footer_icon')) {
+    function sac_footer_icon($name, $size = 17) {
+        $paths = [
+            'mail' => '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
+            'phone' => '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>',
+            'map-pin' => '<path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/>',
+            'globe' => '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+            'instagram' => '<rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>',
+            'facebook' => '<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',
+            'linkedin' => '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>',
+            'youtube' => '<path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/>',
+            'x-social' => '<path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/>',
+        ];
+        $size = (int) $size;
+        $inner = isset($paths[$name]) ? $paths[$name] : '';
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+        return '<svg class="sac-icon" width="' . $size . '" height="' . $size . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $inner . '</svg>';
+    }
+}
 
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
-        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+$sac_footer_nav = [
+    ['label' => 'Home', 'href' => 'index.php'],
+    ['label' => 'Events', 'href' => 'aam22.php'],
+    ['label' => 'Initiatives', 'href' => 'mentorship.php'],
+    ['label' => 'Publications', 'href' => 'yearbook.php'],
+    ['label' => 'The Team', 'href' => 'team.php'],
+    ['label' => 'Sponsors', 'href' => 'sponsors2026.php'],
+];
 
-    <!-- Font Awesome -->
-    <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
+$sac_footer_socials = [
+    ['label' => 'Instagram', 'icon' => 'instagram', 'href' => 'https://www.instagram.com/sac.iitkgp/?hl=en'],
+    ['label' => 'Facebook', 'icon' => 'facebook', 'href' => 'https://www.facebook.com/iitkgp.alumnicell'],
+    ['label' => 'LinkedIn', 'icon' => 'linkedin', 'href' => 'https://www.linkedin.com/company/sac-iitkgp/mycompany/'],
+    ['label' => 'YouTube', 'icon' => 'youtube', 'href' => 'https://www.youtube.com/c/StudentsAlumniCellIITKharagpur'],
+    ['label' => 'X (Twitter)', 'icon' => 'x-social', 'href' => 'https://x.com/IITKgpAlumni'],
+    ['label' => 'Medium', 'icon' => 'medium', 'href' => 'https://studentsalumnicell-iitkgp.medium.com/'],
+];
+?>
+<footer class="sac-footer">
+    <div class="sac-footer-container">
+        <div class="sac-footer-grid">
+            <section class="sac-footer-brand" aria-label="About SAC">
+                <div class="sac-footer-mark">SAC</div>
+                <div class="sac-footer-sub">Students' Alumni Cell</div>
+                <div class="sac-footer-sub">IIT Kharagpur</div>
+                <p class="sac-footer-tagline">
+                    Connecting the KGP community across generations, borders, and time.
+                </p>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            width: 100%;
-            height:auto;
-            font-family: 'Poppins', sans-serif;
-        }
-
-        #footer {
-            background: #222;
-            padding: 3rem 0;
-            color: #bbb;
-            font-size: 1rem;
-            position: relative;
-            /* bottom: 0; */
-            height:auto;
-        }
-
-        #footer h5 {
-            font-size: 1.6rem;
-            margin-top: 3rem;
-            margin-bottom: 1rem;
-            font-weight: 700;
-            color: #fff;
-            text-transform: uppercase;
-        }
-
-        #footer a {
-            color: #ffdf00;
-            transition: all 0.3s ease;
-        }
-
-        #footer a:hover {
-            color: #fff;
-        }
-
-        #footer p,
-        #footer a {
-            font-size: 1.3rem;
-        }
-
-        /* Social Media Icons */
-        .social-icons a {
-            font-size: 5.6rem;
-            margin: 0 10px;
-            color: #bbb;
-            transition: transform 0.3s ease, color 0.3s ease;
-        }
-
-        .social-icons a:hover {
-            transform: scale(1.2);
-        }
-
-        /* Contact Details */
-        .contact-details i {
-            margin-right: 10px;
-            color: #ffdf00;
-        }
-
-        /* Embedded Map */
-        #map {
-            height: 300px;
-            width: 100%;
-            margin-top: 20px;
-            border: 0;
-        }
-
-        /* .divider {
-            height: 1px;
-            background-color: #444;
-            margin: 1.5rem 0;
-        } */
-
-        /* Center Footer Quote */
-        /* #footer-quote {
-            text-align: center;
-            font-size: 1.2rem;
-            color: #fff;
-            margin-bottom: 2rem;
-        } */
-
-        /* Copyright at Bottom */
-        .copyright {
-            text-align: center;
-            margin:0;
-            color: #bbb;
-            background-color: #222222;
-            position: relative;
-            margin: 0 0 0;
-        }
-
-        /* Back to Top Button */
-        #back-to-top {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background-color: #ffdf00;
-            color: #222;
-            font-size: 20px;
-            padding: 10px 15px;
-            border-radius: 50px;
-            cursor: pointer;
-            transition: background-color 0.3s ease, transform 0.3s ease;
-            z-index: 999;
-            display: none;
-        }
-
-        #back-to-top:hover {
-            background-color: #fff;
-            transform: scale(1.1);
-        }
-        .content{
-            font-size: 18px;
-            padding-left: 5px;
-            margin-left:5px;
-        }
-
-        /* Adjust the layout for small screens */
-        @media (min-width: 768px) {
-            .footer-content {
-                display: flex;
-                justify-content: space-between;
-                align-items: flex-start;
-            }
-
-            #map {
-                width: 48%;
-            }
-
-            .social-contact {
-                width: 48%;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-    <!-- Footer -->
-    <div id="footer" style="height:100%">
-        <div class="container">
-            <div class="footer-content">
-                <!-- Social Media Section -->
-                <div class="social-contact">
-                    <h5>Get Social With Us</h5>
-                    <div class="social-icons">
-                        <a href="https://www.facebook.com/iitkgp.alumnicell" target="_blank"><i
-                                class="fab fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/sac.iitkgp/?hl=en" target="_blank"><i
-                                class="fab fa-instagram"></i></a>
-                        <a href="https://x.com/IITKgpAlumni" target="_blank"><i class="fab fa-twitter"></i></a>
-                        <a href="https://studentsalumnicell-iitkgp.medium.com/" target="_blank"><i
-                                class="fab fa-medium"></i></a>
-                        <a href="https://www.linkedin.com/company/sac-iitkgp/mycompany/" target="_blank"><i
-                                class="fab fa-linkedin"></i></a>
-                        <a href="https://www.youtube.com/c/StudentsAlumniCellIITKharagpur" target="_blank"><i
-                                class="fab fa-youtube"></i></a>
+                <div class="sac-footer-social">
+                    <h4 class="sac-footer-heading">Follow SAC</h4>
+                    <div class="sac-social-row">
+                        <?php foreach ($sac_footer_socials as $social): ?>
+                            <a
+                                class="sac-social-link"
+                                href="<?php echo sac_footer_escape($social['href']); ?>"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="<?php echo sac_footer_escape($social['label']); ?>"
+                                title="<?php echo sac_footer_escape($social['label']); ?>"
+                            >
+                                <?php if ($social['icon'] === 'medium'): ?>
+                                    <i class="fab fa-medium sac-medium-icon" aria-hidden="true"></i>
+                                <?php else: ?>
+                                    <?php echo sac_footer_icon($social['icon']); ?>
+                                <?php endif; ?>
+                            </a>
+                        <?php endforeach; ?>
                     </div>
-
-                    <!-- Contact Section -->
-                    <h5>Contact Us</h5>
-                    <p class="contact-details">
-                        <i class="fas fa-map-marker-alt"></i><span class="content">Office of Alumni Affairs, IIT Kharagpur, 
-                            Pin-721302,
-                        West Bengal, India</span><br>
-                        <i class="fas fa-phone"></i> <span class="content"> Ph: 03222-281860<br></span>
-                        <i class="fas fa-envelope"></i> <span class="content"> Email: <a href="mailto:aao@hijli.iitkgp.ac.in">aao@hijli.iitkgp.ac.in</a><span>
-                    </p>
                 </div>
+            </section>
 
-                <!-- Embedded Google Map using iFrame -->
-                <iframe id="map"
+            <section>
+                <h4 class="sac-footer-heading">Navigation</h4>
+                <ul class="sac-footer-list">
+                    <?php foreach ($sac_footer_nav as $nav_link): ?>
+                        <li>
+                            <a class="sac-footer-link" href="<?php echo sac_footer_escape($nav_link['href']); ?>">
+                                <?php echo sac_footer_escape($nav_link['label']); ?>
+                            </a>
+                        </li>
+                    <?php endforeach; ?>
+                </ul>
+            </section>
+
+            <section>
+                <h4 class="sac-footer-heading">Contact SAC</h4>
+                <div class="sac-contact-list">
+                    <a class="sac-contact-item" href="mailto:aao@hijli.iitkgp.ac.in">
+                        <?php echo sac_footer_icon('mail', 15); ?>
+                        <span>aao@hijli.iitkgp.ac.in</span>
+                    </a>
+                    <a class="sac-contact-item" href="tel:+913222281860">
+                        <?php echo sac_footer_icon('phone', 15); ?>
+                        <span>03222-281860</span>
+                    </a>
+                    <div class="sac-contact-item">
+                        <?php echo sac_footer_icon('map-pin', 15); ?>
+                        <span>Office of Alumni Affairs, IIT Kharagpur,<br>West Bengal &mdash; 721302, India</span>
+                    </div>
+                    <a
+                        class="sac-contact-item"
+                        href="https://www.iitkgp.ac.in"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <?php echo sac_footer_icon('globe', 15); ?>
+                        <span>iitkgp.ac.in</span>
+                    </a>
+                </div>
+            </section>
+
+            <div
+                class="sac-footer-map"
+                role="region"
+                aria-label="Map to the Office of Alumni Affairs"
+            >
+                <iframe
+                    title="Map to the Office of Alumni Affairs, IIT Kharagpur"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1775.2760083536493!2d87.30775674853604!3d22.314068267200664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1d4522a211b131%3A0xa841704d3326681b!2sAlumni%20Affairs%20%26%20International%20Relations!5e0!3m2!1sen!2sin!4v1729339099517!5m2!1sen!2sin"
-                    height = "500" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
             </div>
-
-            <!-- Divider and Footer Quote -->
-            <div class="divider"></div>
-            <!-- <div id="footer-quote">
-                "The best way to predict the future is to create it."
-            </div> -->
-
-            <!-- <div class="divider"></div> -->
-            <!-- Copyright positioned at the bottom -->
         </div>
 
+        <div class="sac-footer-bottom">
+            <p>&copy; <?php echo date('Y'); ?> Students' Alumni Cell, IIT Kharagpur. All rights reserved.</p>
+            <p>Office of Alumni Affairs &amp; International Relations</p>
+        </div>
     </div>
-    <p class="copyright">&copy; 2024 Students' Alumni Cell</p>
+</footer>
+<button
+    type="button"
+    class="sac-back-to-top"
+    id="sacBackToTop"
+    aria-label="Back to top"
+    title="Back to top"
+>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m18 15-6-6-6 6"/>
+    </svg>
+</button>
+<script>
+    (function () {
+        var btn = document.getElementById("sacBackToTop");
+        if (!btn) return;
 
+        var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var ticking = false;
 
-
-    <!-- Back to Top Button -->
-    <div id="back-to-top" onclick="scrollToTop()">&#8679;</div>
-
-    <!-- Scripts -->
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-        integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous">
-    </script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
-        integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9yZV+mxhr9I2D9XsIUQekYT3RZ5fnG8/A8p5U" crossorigin="anonymous">
-    </script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
-        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous">
-    </script>
-
-    <script>
-        // Show/Hide Back to Top Button
-        window.onscroll = function () {
-            var topButton = document.getElementById("back-to-top");
-            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
-                topButton.style.display = "block";
-            } else {
-                topButton.style.display = "none";
-            }
-        };
-
-        // Scroll to Top Functionality
-        function scrollToTop() {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+        function updateVisibility() {
+            var y = window.scrollY || document.documentElement.scrollTop || 0;
+            btn.classList.toggle("is-visible", y > 300);
+            ticking = false;
         }
-    </script>
 
-</body>
+        window.addEventListener("scroll", function () {
+            if (!ticking) {
+                window.requestAnimationFrame(updateVisibility);
+                ticking = true;
+            }
+        }, { passive: true });
 
-</html>
+        btn.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: reducedMotion ? "auto" : "smooth"
+            });
+        });
+
+        updateVisibility();
+    })();
+</script>
+<script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>

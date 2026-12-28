@@ -1,327 +1,561 @@
-@import url("https://fonts.googleapis.com/css?family=Acme|Lobster|Patua+One|Rubik|Sniglet");
-@import url("https://fonts.googleapis.com/css2?family=Raleway:wght@900&display=swap");
-/* 
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap");
+
 * {
   box-sizing: border-box;
-} */
-* {
   margin: 0;
   padding: 0;
 }
+
 html {
   scroll-behavior: smooth;
 }
+
 body {
   width: 100%;
+  font-family: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
+
 .container-fluid {
   padding-right: 0;
   padding-left: 0;
 }
-.header,
+
 section {
   overflow-x: hidden;
 }
+
 :root {
-  --Sniglet-font: "Sniglet", cursive;
-  --Rubik: "Rubik", cursive;
-  --Patua: "Patua One", cursive;
-  --Lobster: "lobster", cursive;
-  --light-black: #2e2c2caf;
-  --bggradient: linear-gradient(to bottom, #3fcef1, #e9e3e3);
-  --light-gray: rgba(255, 255, 255, 0.877);
+  --Rubik: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --talk-panel-bg: #ffffff;
+  --talk-card-bg: #f8fafc;
+  --talk-card-border: rgba(15, 23, 42, 0.08);
+  --talk-card-shadow: 0 4px 16px rgba(15, 23, 42, 0.07);
+  --talk-card-shadow-hover: 0 10px 26px rgba(15, 23, 42, 0.13);
+  --talk-heading: #0f172a;
+  --talk-muted: #475569;
+  --talk-accent: #00416d;
+  --talk-img-bg: #e2e8f0;
 }
-.header a {
-  font-family: "Sniglet", cursive;
-  font-size: 0.9em;
-  color: whitesmoke;
+
+:root[data-theme="dark"] {
+  --talk-panel-bg: #0f172a;
+  --talk-card-bg: rgba(30, 41, 59, 0.8);
+  --talk-card-border: rgba(148, 163, 184, 0.18);
+  --talk-card-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  --talk-card-shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.42);
+  --talk-heading: #f8fafc;
+  --talk-muted: #cbd5e1;
+  --talk-accent: #60a5fa;
+  --talk-img-bg: #1e293b;
 }
-.navbar {
-  font-size: 1.1rem;
-}
-.nav-link {
-  padding-right: 20px !important;
-  padding-left: 20px !important;
-}
-.navbar-brand img {
-  height: 4.5rem;
-  width: 11rem;
-}
-.nav-item:hover .nav-link {
-  background-color: gray;
-  border-radius: 2px;
-}
-.dropdown:hover .dropdown-menu {
+
+.page-hero-image {
   display: block;
-  margin-top: 0;
-}
-.dropdown-item {
-  text-align: center !important;
-  padding-bottom: 20px !important;
-}
-.dropdown-content {
-  display: none;
-  position: absolute;
-  background-color: #f1f1f1;
-  min-width: 160px;
-  box-shadow: 0px 2px 15px 0px rgba(0, 0, 0, 0.2);
-  z-index: 1;
-}
-.dropdown-content a {
-  color: black;
-  padding: 12px 16px;
-  text-decoration: none;
-  display: block;
-}
-.dropdown-content a:hover {
-  background-color: #ddd;
-}
-
-.dropdown:hover .dropdown-content {
-  display: block;
-}
-
-.header .nav-item:last-child {
-  padding-right: 10.5em;
-}
-
-.header .nav-item {
-  padding: 0.9em;
-}
-
-.header .navbar-brand {
-  padding-left: 8rem;
-}
-
-.header .nav-link:hover {
-  color: black;
-}
-
-.header .row .col-md-7 {
-  padding: 22vmin 1vmin;
-  padding-bottom: 35vmin;
-}
-
-.header .row .col-md-5 {
-  padding: 4.2vmin 1vmin;
-}
-
-.header .row .col-md-5 img {
-  width: 90%;
-}
-.header {
-  /* fallback for old browsers */
-  background-image: url(/img/talks.jpg);
-  background-size: cover;
-  background-position: center;
-}
-
-.header .container .col-md-7 {
-  font-family: "Raleway", sans-serif;
-}
-
-.header .container .col-md-7 h6 {
-  padding: 1vmin;
-  letter-spacing: 3px;
-}
-
-.header .container .col-md-7 h1 {
-  font-size: 8.5vmin;
-  font-weight: bolder;
-  padding: 0.1em 0em;
-}
-
-.header .container .col-md-7 p {
-  padding: 1vmin 5vmin;
-}
-
-.primary-btn {
-  border-radius: 30px;
-  font-weight: bold;
+  width: 100%;
+  height: auto;
 }
 
 .progress-bar-purple {
   background-color: #00416d !important;
-  height: 0.7rem;
+  height: 0.35rem;
 }
 
-.section-1 {
-  padding: 5vmin 0vmin;
-}
-
-.section-1 .panel {
-  top: 7vmin;
-  left: -18vmin;
-  background: whitesmoke;
-  border-radius: 3px;
-  text-align: left;
-  padding: 5vmin 5vmin 5vmin 5vmin;
-  box-shadow: 0px 25px 42px rgba(0, 0, 0, 0.2);
-  font-family: var(--Rubik);
-  z-index: 1;
-}
-
-.section-1 .panel h1 {
-  font-weight: bold;
-  font-family: "Raleway", sans-serif;
-  padding: 0.4em 0;
-  font-size: 3em;
-}
-
-.section-1 .panel p {
-  font-size: 0.9em;
-  color: rgba(0, 0, 0, 0.5);
-}
-.section-1 {
-  padding: 0.5vmin 0vmin;
-}
-.section-1 .row .col-md-6 img {
-  width: 100%;
-  border-radius: 0.2em;
-}
-#padding {
-  padding: 4vmin;
-}
-.section-1 .row .col-md-6:last-child {
-  position: relative;
-}
-.section-1 .row .col-md-6 .panel {
-  background: white;
-  border-radius: 3px;
-  text-align: center;
-  padding: 4vmin;
-  box-shadow: 0px 25px 42px rgba(0, 0, 0, 0.2);
-  font-family: var(--Rubik);
-  z-index: 1;
-}
-.section-1 .row .col-md-6 .panel h1 {
-  font-weight: bold;
-  font-family: "Raleway", sans-serif;
-  padding: 0.4em 0;
-  font-size: 3em;
-}
-.section-1 .row .col-md-6 .panel p {
-  font-size: 0.9em;
-  color: rgba(0, 0, 0, 0.5);
-}
 .section-2 {
-  padding: 5vmin 0vmin;
+  padding: 2.25rem 0;
   background-color: transparent;
 }
-.section-2 .container .row .col-md-12 .pray img {
-  opacity: 0.8;
-  width: 100%;
-  border-radius: 0.2em;
-}
-.img-fluid {
-  padding: 5%;
-}
-.section-2 .row .col-md-12:last-child {
-  position: relative;
-}
-.section-2 .row .col-md-12 .panel {
-  top: 7vmin;
-  left: -18vmin;
-  background: whitesmoke;
-  border-radius: 3px;
-  text-align: left;
-  padding: 5vmin 5vmin 5vmin 5vmin;
-  box-shadow: 0px 25px 42px rgba(0, 0, 0, 0.2);
+
+.section-2 .panel {
+  background: var(--talk-panel-bg);
+  border: 1px solid var(--talk-card-border);
+  border-radius: 14px;
+  text-align: center;
+  padding: 2.25rem 2rem;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
   font-family: var(--Rubik);
-  z-index: 1;
-}
-.section-2 .row .col-md-12 .panel h1 {
-  font-weight: bold;
-  font-family: "Raleway", sans-serif;
-  padding: 0;
-  font-size: 3em;
-}
-.section-2 .row .col-md-12 .panel p {
-  font-size: 0.9em;
-  color: rgba(0, 0, 0, 0.5);
 }
 
-.prev1 {
-  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23000' viewBox='0 0 8 8'%3E%3Cpath d='M5.25 0l-4 4 4 4 1.5-1.5-2.5-2.5 2.5-2.5-1.5-1.5z'/%3E%3C/svg%3E") !important;
+.section-2 .panel h1 {
+  font-weight: 700;
+  font-family: "Cinzel", Georgia, "Times New Roman", serif;
+  padding: 0;
+  margin-bottom: 0.6rem;
+  font-size: clamp(1.65rem, 2.8vw, 2.4rem);
+  color: var(--talk-heading);
 }
-.next1 {
-  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23000' viewBox='0 0 8 8'%3E%3Cpath d='M2.75 0l-1.5 1.5 2.5 2.5-2.5 2.5 1.5 1.5 4-4-4-4z'/%3E%3C/svg%3E") !important;
+
+.section-2 .panel p {
+  font-size: 0.97rem;
+  line-height: 1.72;
+  color: var(--talk-muted);
+  margin-bottom: 0;
 }
-.row {
-  display: -ms-flexbox; /* IE10 */
-  display: flex;
-  -ms-flex-wrap: wrap; /* IE10 */
-  flex-wrap: wrap;
-  padding: 0 4px;
+
+.section-2 .progress {
+  max-width: 14rem;
+  margin: 0 auto 1.35rem;
+  height: 0.32rem !important;
+  border-radius: 999px;
+  overflow: hidden;
+  background-color: rgba(100, 116, 139, 0.22);
 }
-/* Create four equal columns that sits next to each other */
-.column {
-  -ms-flex: 25%; /* IE10 */
-  flex: 25%;
-  max-width: 25%;
-  padding: 0 4px;
+
+.talk-slide-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--talk-accent);
+  margin: 0 auto 0.25rem;
 }
-.column img {
-  margin-top: 8px;
-  vertical-align: middle;
-  width: 100%;
-}
-.img-fluid {
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-}
-#footer {
-  background-color: #23232b;
-  height: 20rem;
-}
-.footer-top-left {
-  height: 12rem;
-  background-image: linear-gradient(to bottom right, #283949, #342b2d);
-  color: white;
-  padding-top: 1.8rem;
-}
-.footer-top-right {
-  padding: 1.8rem;
-  color: #eef0ef;
-}
-.dots {
-  font-size: 2em;
-  position: relative;
-  bottom: 2.5rem;
-}
-.bar {
-  font-size: 3em;
-  color: white;
-  position: absolute;
-  top: -2.8rem;
-  left: 2rem;
-}
-.icon {
-  font-size: 2em;
-  color: white;
-  position: absolute;
-  top: -1rem;
-}
-#copyright {
-  background-color: black;
-  text-align: center;
-  color: grey;
+
+.talk-slide-title {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.02rem, 1.7vw, 1.3rem);
+  color: var(--talk-heading);
+  margin: 0 auto 1.5rem;
+  max-width: 44rem;
+  line-height: 1.38;
+  padding: 0 0.5rem;
 }
 
 /* ==========================================================================
-   Theme Visibility Fix — Alumni Talks (alumni_talks.php)
-   Sharpens Light Mode heading & description contrast.
+   Uniform Speaker Card Grid (Identical Width & Height Across Every Slide)
    ========================================================================== */
-:root:not([data-theme="dark"]) .section-1 .panel h1,
-:root:not([data-theme="dark"]) .section-1 .row .col-md-6 .panel h1,
-:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel h1 {
-  color: #111418 !important;
+.talk-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  row-gap: 1.5rem;
+  margin-left: -0.75rem;
+  margin-right: -0.75rem;
 }
 
-:root:not([data-theme="dark"]) .section-1 .panel p,
-:root:not([data-theme="dark"]) .section-1 .row .col-md-6 .panel p,
-:root:not([data-theme="dark"]) .section-2 .row .col-md-12 .panel p {
-  color: #2d3748 !important;
+.talk-grid > [class*="col-"] {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.speaker-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 245px;
+  height: 100%;
+  background-color: var(--talk-card-bg);
+  border: 1px solid var(--talk-card-border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--talk-card-shadow);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.speaker-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--talk-card-shadow-hover);
+}
+
+.speaker-card-media {
+  position: relative;
+  flex: 0 0 auto;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-color: var(--talk-img-bg);
+  overflow: hidden;
+}
+
+.speaker-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  padding: 0;
+  transition: transform 0.3s ease;
+}
+
+.speaker-card:hover .speaker-card-media img {
+  transform: scale(1.035);
+}
+
+/* Consistent body height so 0-, 1-, 2-, and 3-line roles match */
+.speaker-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1 1 auto;
+  min-height: 5.75rem;
+  padding: 0.85rem 0.75rem 0.95rem;
+  text-align: center;
+}
+
+.speaker-card-name {
+  font-family: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--talk-heading);
+  margin: 0 0 0.25rem;
+}
+
+.speaker-card-role {
+  font-size: 0.82rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--talk-muted);
+  margin: 0;
+}
+
+/* Uniform Photo Gallery Grid */
+.photo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 1.25rem;
+  margin-left: -0.625rem;
+  margin-right: -0.625rem;
+}
+
+.photo-grid > [class*="col-"] {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+
+.photo-card {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--talk-card-border);
+  background-color: var(--talk-img-bg);
+  box-shadow: var(--talk-card-shadow);
+  aspect-ratio: 4 / 3;
+}
+
+.photo-card--wide {
+  aspect-ratio: 16 / 10;
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  padding: 0;
+  transition: transform 0.3s ease;
+}
+
+.photo-card:hover img {
+  transform: scale(1.03);
+}
+
+/* Uniform 16:9 Videos Grid */
+.video-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 1.25rem;
+  margin-left: -0.625rem;
+  margin-right: -0.625rem;
+}
+
+.video-grid > [class*="col-"] {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+
+.video-card {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--talk-card-border);
+  background-color: #0f172a;
+  box-shadow: var(--talk-card-shadow);
+}
+
+.video-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.img-fluid {
+  width: 100%;
+  height: auto;
+  padding: 0;
+}
+
+/* ==========================================================================
+   Equal-Height Crossfade Carousel (Zero Height Jump, Zero Flicker)
+   All slides stack in CSS Grid cell 1/1 so container height stays locked.
+   ========================================================================== */
+.prev1 {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23000' viewBox='0 0 8 8'%3E%3Cpath d='M5.25 0l-4 4 4 4 1.5-1.5-2.5-2.5 2.5-2.5-1.5-1.5z'/%3E%3C/svg%3E") !important;
+}
+
+.next1 {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23000' viewBox='0 0 8 8'%3E%3Cpath d='M2.75 0l-1.5 1.5 2.5 2.5-2.5 2.5 1.5 1.5 4-4-4-4z'/%3E%3C/svg%3E") !important;
+}
+
+.alumni-talks-carousel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.alumni-talks-carousel .carousel-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  order: 1;
+  width: 100%;
+  padding: 0.35rem 0 0.75rem;
+  overflow: visible;
+}
+
+.alumni-talks-carousel .carousel-inner::after {
+  display: none;
+}
+
+/* Base inactive slide: keeps its space in grid cell 1/1, completely hidden */
+.alumni-talks-carousel.carousel-fade .carousel-inner > .carousel-item {
+  grid-area: 1 / 1;
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  float: none !important;
+  width: 100%;
+  height: 100%;
+  margin-right: 0 !important;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 0;
+  transform: none !important;
+  transition: opacity 0.28s ease !important;
+}
+
+/* Resting active slide */
+.alumni-talks-carousel.carousel-fade .carousel-inner > .carousel-item.active {
   opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 2;
+}
+
+/* Entering slide before reflow starts */
+.alumni-talks-carousel.carousel-fade .carousel-inner > .carousel-item-next:not(.carousel-item-left),
+.alumni-talks-carousel.carousel-fade .carousel-inner > .carousel-item-prev:not(.carousel-item-right) {
+  opacity: 0;
+  visibility: visible;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Entering slide animating in */
+.alumni-talks-carousel.carousel-fade .carousel-inner > .carousel-item-next.carousel-item-left,
+.alumni-talks-carousel.carousel-fade .carousel-inner > .carousel-item-prev.carousel-item-right {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 2;
+}
+
+/* Outgoing slide animating out smoothly (overrides Bootstrap's buggy 0.6s delay) */
+.alumni-talks-carousel.carousel-fade .carousel-inner > .active.carousel-item-left,
+.alumni-talks-carousel.carousel-fade .carousel-inner > .active.carousel-item-right {
+  opacity: 0;
+  visibility: visible;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.alumni-talks-carousel .carousel-indicators {
+  position: static;
+  order: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 0.15rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.alumni-talks-carousel .carousel-indicators li {
+  width: 1.4rem;
+  height: 0.28rem;
+  margin: 0 0.25rem;
+  border: 0;
+  border-radius: 999px;
+  background-color: #64748b;
+  opacity: 0.4;
+  cursor: pointer;
+  transition: width 0.22s ease, background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.alumni-talks-carousel .carousel-indicators li.active {
+  width: 2.2rem;
+  background-color: #2563eb;
+  opacity: 1;
+}
+
+.alumni-talks-carousel .carousel-navigation {
+  order: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.alumni-talks-carousel .carousel-control-prev,
+.alumni-talks-carousel .carousel-control-next {
+  position: static;
+  display: flex;
+  flex: 0 0 2.6rem;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 50%;
+  background-color: #f8fafc;
+  opacity: 1;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.alumni-talks-carousel .carousel-control-prev:hover,
+.alumni-talks-carousel .carousel-control-next:hover {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+  transform: scale(1.06);
+}
+
+.alumni-talks-carousel .carousel-control-prev:focus-visible,
+.alumni-talks-carousel .carousel-control-next:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Smooth IntersectionObserver section reveal (never stuck invisible) */
+.reveal-section .panel {
+  opacity: 1;
+  transform: none;
+  filter: none;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.js-reveal .reveal-section .panel {
+  opacity: 0;
+  transform: translateY(14px);
+  filter: blur(4px);
+}
+
+.js-reveal .reveal-section.is-visible .panel {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+/* Light & Dark Mode Contrast */
+:root:not([data-theme="dark"]) .section-2 .panel h1,
+:root:not([data-theme="dark"]) .talk-slide-title,
+:root:not([data-theme="dark"]) .speaker-card-name {
+  color: #0f172a !important;
+}
+
+:root:not([data-theme="dark"]) .section-2 .panel p,
+:root:not([data-theme="dark"]) .speaker-card-role {
+  color: #475569 !important;
+  opacity: 1;
+}
+
+:root[data-theme="dark"] .alumni-talks-carousel .carousel-indicators li {
+  background-color: #94a3b8;
+}
+
+:root[data-theme="dark"] .alumni-talks-carousel .carousel-indicators li.active {
+  background-color: #60a5fa;
+}
+
+:root[data-theme="dark"] .alumni-talks-carousel .carousel-control-prev,
+:root[data-theme="dark"] .alumni-talks-carousel .carousel-control-next {
+  border-color: var(--sac-border);
+  background-color: var(--sac-surface);
+  opacity: 1;
+}
+
+:root[data-theme="dark"] .alumni-talks-carousel .carousel-control-prev:hover,
+:root[data-theme="dark"] .alumni-talks-carousel .carousel-control-next:hover {
+  border-color: #60a5fa;
+  background-color: #334155;
+}
+
+/* Mobile Refinements */
+@media (max-width: 767.98px) {
+  .section-2 {
+    padding: 1.25rem 0;
+  }
+
+  .section-2 .panel {
+    padding: 1.35rem 0.9rem;
+    border-radius: 12px;
+  }
+
+  .speaker-card {
+    max-width: 240px;
+  }
+
+  .speaker-card-body {
+    min-height: 5.2rem;
+    padding: 0.7rem 0.65rem 0.8rem;
+  }
+
+  .photo-card {
+    max-width: 260px;
+    margin: 0 auto;
+  }
+
+  .alumni-talks-carousel .carousel-control-prev,
+  .alumni-talks-carousel .carousel-control-next {
+    flex: 0 0 2.4rem;
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .speaker-card,
+  .speaker-card-media img,
+  .photo-card img,
+  .alumni-talks-carousel.carousel-fade .carousel-inner > .carousel-item,
+  .alumni-talks-carousel .carousel-control-prev,
+  .alumni-talks-carousel .carousel-control-next,
+  .reveal-section .panel {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .js-reveal .reveal-section .panel {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
 }

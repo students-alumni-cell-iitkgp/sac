@@ -112,7 +112,7 @@ space in that '* /' closer.
             <li data-target="#carouselExampleIndicators" data-slide-to="5"></li>
             <li data-target="#carouselExampleIndicators" data-slide-to="6"></li>-->
         </ol>
-        <div class="carousel-container"><img src="./img/aam22/webcoverOld.jpg" alt="Alumni Meet Banner" style="width:100vw; height:40vh"></div>
+        <div class="carousel-container"><img src="./img/aam22/webcoverOld.jpg" alt="Alumni Meet Banner" style="display:block; width:100%; height:auto"></div>
         <!-- <div class="carousel-inner" style="width:100vw; height:40vh">
             <div class="carousel-item active">
                 <div class="carousel-image" style="background-image:url('./img/aam22/webcoverOld.jpg');background-size:100% 50%"></div> -->
@@ -842,23 +842,6 @@ $sac_stories = [
     ],
 ];
 
-$sac_footer_nav = [
-    ['label' => 'Home', 'href' => 'index.php'],
-    ['label' => 'Events', 'href' => 'aam22.php'],
-    ['label' => 'Initiatives', 'href' => 'mentorship.php'],
-    ['label' => 'Publications', 'href' => 'yearbook.php'],
-    ['label' => 'The Team', 'href' => 'team.php'],
-    ['label' => 'Sponsors', 'href' => 'sponsors2026.php'],
-];
-
-$sac_socials = [
-    ['label' => 'Instagram', 'icon' => 'instagram', 'href' => 'https://www.instagram.com/sac.iitkgp/?hl=en'],
-    ['label' => 'Facebook', 'icon' => 'facebook', 'href' => 'https://www.facebook.com/iitkgp.alumnicell'],
-    ['label' => 'LinkedIn', 'icon' => 'linkedin', 'href' => 'https://www.linkedin.com/company/sac-iitkgp/mycompany/'],
-    ['label' => 'YouTube', 'icon' => 'youtube', 'href' => 'https://www.youtube.com/c/StudentsAlumniCellIITKharagpur'],
-    ['label' => 'X (Twitter)', 'icon' => 'x-social', 'href' => 'https://x.com/IITKgpAlumni'],
-];
-
 function sac_esc($value) {
     return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
 }
@@ -914,7 +897,7 @@ function sac_icon($name, $size = 18) {
     </script>
 
     <!-- Isolated Homepage Stylesheet -->
-    <link rel="stylesheet" href="css/sac-home.css?v=9">
+    <link rel="stylesheet" href="css/sac-home.css?v=13">
 </head>
 <body class="sac-home">
     <a class="sac-skip-link" href="#main-content">Skip to main content</a>
@@ -1190,83 +1173,7 @@ function sac_icon($name, $size = 18) {
         </section>
     </main>
 
-    <!-- ======================== FOOTER ======================== -->
-    <footer class="sac-footer">
-        <div class="sac-container">
-            <div class="sac-footer-grid">
-                <div>
-                    <div class="sac-footer-mark">SAC</div>
-                    <div class="sac-footer-sub">Students' Alumni Cell</div>
-                    <div class="sac-footer-sub">IIT Kharagpur</div>
-                    <p class="sac-footer-tagline">
-                        Connecting the KGP community across generations, borders, and time.
-                    </p>
-                </div>
-
-                <div>
-                    <h4 class="sac-footer-heading">Navigation</h4>
-                    <ul class="sac-footer-list">
-                        <?php foreach ($sac_footer_nav as $nav_link): ?>
-                            <li>
-                                <a class="sac-footer-link" href="<?php echo sac_esc($nav_link['href']); ?>">
-                                    <?php echo sac_esc($nav_link['label']); ?>
-                                </a>
-                            </li>
-                        <?php endforeach; ?>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="sac-footer-heading">Contact SAC</h4>
-                    <div class="sac-contact-list">
-                        <a class="sac-contact-item" href="mailto:aao@hijli.iitkgp.ac.in">
-                            <?php echo sac_icon('mail', 15); ?>
-                            <span>aao@hijli.iitkgp.ac.in</span>
-                        </a>
-                        <a class="sac-contact-item" href="tel:+913222281860">
-                            <?php echo sac_icon('phone', 15); ?>
-                            <span>03222-281860</span>
-                        </a>
-                        <div class="sac-contact-item">
-                            <?php echo sac_icon('map-pin', 15); ?>
-                            <span>Office of Alumni Affairs, IIT Kharagpur,<br>West Bengal &mdash; 721302, India</span>
-                        </div>
-                        <a
-                            class="sac-contact-item"
-                            href="https://www.iitkgp.ac.in"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <?php echo sac_icon('globe', 15); ?>
-                            <span>iitkgp.ac.in</span>
-                        </a>
-                    </div>
-                </div>
-
-                <div>
-                    <h4 class="sac-footer-heading">Follow SAC</h4>
-                    <div class="sac-social-row">
-                        <?php foreach ($sac_socials as $social): ?>
-                            <a
-                                class="sac-social-link"
-                                href="<?php echo sac_esc($social['href']); ?>"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label="<?php echo sac_esc($social['label']); ?>"
-                            >
-                                <?php echo sac_icon($social['icon'], 17); ?>
-                            </a>
-                        <?php endforeach; ?>
-                    </div>
-                </div>
-            </div>
-
-            <div class="sac-footer-bottom">
-                <p>&copy; <?php echo date('Y'); ?> Students' Alumni Cell, IIT Kharagpur. All rights reserved.</p>
-                <p>Office of Alumni Affairs &amp; International Relations</p>
-            </div>
-        </div>
-    </footer>
+    <?php include 'footer.php'; ?>
 
     <!-- Isolated Homepage Carousels Script -->
     <script src="js/sac-home.js?v=3" defer></script>

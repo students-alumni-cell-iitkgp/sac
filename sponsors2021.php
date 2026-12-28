@@ -15,9 +15,7 @@
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
         integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-	        <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
-        <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js"></script>
-  <link rel="stylesheet" href="css/sponsors.css">
+  <link rel="stylesheet" href="css/sponsors.css?v=2">
   <style>
     h2{
       font-family: Palatino, "Palatino Linotype";
@@ -383,19 +381,6 @@
         <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
             integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous">
             </script>
-
-    <script type="text/javascript" charset="utf-8">
-        
-        function LeadershipSummit() {
-    
-          gsap.registerPlugin(ScrollTrigger);
-          for (var i = 29; i < 46; i++) {
-            gsap.from(".s-" + i + " h2", { scrollTrigger: ".s-" + i + " h2", x: -300, duration: 1.5, opacity: 0.2 });
-              gsap.from(".s-" + i , { scrollTrigger: ".s-" + i , x: -300, duration: 1.5, opacity: 0.2 });
-          }
-        }
-        LeadershipSummit();
-  </script>
   
 </body>
 
